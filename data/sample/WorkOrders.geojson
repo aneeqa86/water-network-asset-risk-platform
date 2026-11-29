@@ -3,6 +3,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{2A826909-3F40-56A6-95A5-A9207CF7ACFC}",
     "asset_guid": "{4B8BC682-2067-5B3F-9406-914BDC64133F}",
     "asset_id": "HYDR-000109",
     "asset_type": "HYDRANT",
@@ -10,10 +11,13 @@
     "created_on": 1749340800000,
     "description": "Repair defects found at inspection.",
     "due_on": 1751932800000,
+    "hydrant_guid": "{4B8BC682-2067-5B3F-9406-914BDC64133F}",
     "inspection_id": "INS-000991",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000001"
    },
    "type": "Feature"
@@ -21,6 +25,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8EF8637F-FF97-5FC7-BB97-8CCE5068DAA6}",
     "asset_guid": "{614AF01B-41C5-5070-9AEC-496EEF0EDE67}",
     "asset_id": "VALV-000776",
     "asset_type": "VALVE",
@@ -28,10 +33,13 @@
     "created_on": 1749427200000,
     "description": "Repair defects found at inspection.",
     "due_on": 1752019200000,
+    "hydrant_guid": null,
     "inspection_id": "INS-000993",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{614AF01B-41C5-5070-9AEC-496EEF0EDE67}",
     "workorder_id": "WO-000002"
    },
    "type": "Feature"
@@ -39,6 +47,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{B4CEE6AA-8C1F-5EA0-9BD4-2CC9BB23A667}",
     "asset_guid": "{E12895A3-ABB9-5DFE-BD70-8124686B30A4}",
     "asset_id": "PIPE-000056",
     "asset_type": "PIPE",
@@ -46,10 +55,13 @@
     "created_on": 1749513600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1750118400000,
+    "hydrant_guid": null,
     "inspection_id": "INS-000992",
+    "pipe_guid": "{E12895A3-ABB9-5DFE-BD70-8124686B30A4}",
     "priority": "P2",
     "status": "CANCELLED",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000003"
    },
    "type": "Feature"
@@ -57,6 +69,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{9B92F730-3C1C-53A6-A93A-D64FEE4B0B14}",
     "asset_guid": "{51E1AD11-47EC-5E52-A682-8C21E9EFEB5A}",
     "asset_id": "VALV-000278",
     "asset_type": "VALVE",
@@ -64,10 +77,13 @@
     "created_on": 1749513600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1749600000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-000996",
+    "pipe_guid": null,
     "priority": "P1",
     "status": "ON_HOLD",
     "type": "REPAIR",
+    "valve_guid": "{51E1AD11-47EC-5E52-A682-8C21E9EFEB5A}",
     "workorder_id": "WO-000004"
    },
    "type": "Feature"
@@ -75,6 +91,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{28309821-00F7-5C13-A9CF-5793D7C869AB}",
     "asset_guid": "{949AE621-6513-559B-995F-1F05AD45CE1B}",
     "asset_id": "HYDR-000009",
     "asset_type": "HYDRANT",
@@ -82,10 +99,13 @@
     "created_on": 1749600000000,
     "description": "Repair defects found at inspection.",
     "due_on": 1752192000000,
+    "hydrant_guid": "{949AE621-6513-559B-995F-1F05AD45CE1B}",
     "inspection_id": "INS-000995",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000005"
    },
    "type": "Feature"
@@ -93,6 +113,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{A26FCB6B-5136-5834-9081-EA88CB3FD781}",
     "asset_guid": "{1C99520E-4595-5BD2-ACB0-43CB1CC1EA79}",
     "asset_id": "HYDR-000184",
     "asset_type": "HYDRANT",
@@ -100,10 +121,13 @@
     "created_on": 1749945600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1750550400000,
+    "hydrant_guid": "{1C99520E-4595-5BD2-ACB0-43CB1CC1EA79}",
     "inspection_id": "INS-000999",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "ON_HOLD",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000006"
    },
    "type": "Feature"
@@ -111,6 +135,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{BE5634A8-9A79-516F-BB12-9698E62EDB92}",
     "asset_guid": "{8E1FA48E-E103-5E9E-ADAE-269673BC6FB2}",
     "asset_id": "VALV-000184",
     "asset_type": "VALVE",
@@ -118,10 +143,13 @@
     "created_on": 1750032000000,
     "description": "Repair defects found at inspection.",
     "due_on": 1752624000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001000",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{8E1FA48E-E103-5E9E-ADAE-269673BC6FB2}",
     "workorder_id": "WO-000007"
    },
    "type": "Feature"
@@ -129,6 +157,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{FAF88953-E1B8-5340-AAAB-9C6BB3871042}",
     "asset_guid": "{5FD5BEFF-D9D8-5C78-899E-0C3D5FB8F89B}",
     "asset_id": "HYDR-000335",
     "asset_type": "HYDRANT",
@@ -136,10 +165,13 @@
     "created_on": 1750723200000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753315200000,
+    "hydrant_guid": "{5FD5BEFF-D9D8-5C78-899E-0C3D5FB8F89B}",
     "inspection_id": "INS-001005",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000008"
    },
    "type": "Feature"
@@ -147,6 +179,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{380A645F-F49B-5F3D-9942-D73C7F317962}",
     "asset_guid": "{95434981-F01F-5E86-935E-317EDC202DBB}",
     "asset_id": "VALV-000256",
     "asset_type": "VALVE",
@@ -154,10 +187,13 @@
     "created_on": 1750723200000,
     "description": "Repair defects found at inspection.",
     "due_on": 1751328000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001004",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{95434981-F01F-5E86-935E-317EDC202DBB}",
     "workorder_id": "WO-000009"
    },
    "type": "Feature"
@@ -165,6 +201,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{E35A521A-A25D-5170-9015-1A64C82A2B6C}",
     "asset_guid": "{9C9D60E0-53E6-501A-81D6-0C5C60ED1051}",
     "asset_id": "VALV-000360",
     "asset_type": "VALVE",
@@ -172,10 +209,13 @@
     "created_on": 1750723200000,
     "description": "Replace asset, condition very poor.",
     "due_on": 1751328000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001002",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "DONE",
     "type": "REPLACE",
+    "valve_guid": "{9C9D60E0-53E6-501A-81D6-0C5C60ED1051}",
     "workorder_id": "WO-000010"
    },
    "type": "Feature"
@@ -183,6 +223,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{845EA490-88AC-5831-A93F-D38844DDC04D}",
     "asset_guid": "{E5E85D4C-263B-52A5-9DB6-B4BCB1831D60}",
     "asset_id": "HYDR-000094",
     "asset_type": "HYDRANT",
@@ -190,10 +231,13 @@
     "created_on": 1750809600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753401600000,
+    "hydrant_guid": "{E5E85D4C-263B-52A5-9DB6-B4BCB1831D60}",
     "inspection_id": "INS-001003",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000011"
    },
    "type": "Feature"
@@ -201,6 +245,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{E2DAA525-7083-5EBE-A296-970C24D40164}",
     "asset_guid": "{8C8BCD7F-D089-50F6-A439-3B6F4C493C58}",
     "asset_id": "VALV-000134",
     "asset_type": "VALVE",
@@ -208,10 +253,13 @@
     "created_on": 1751155200000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753747200000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001006",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{8C8BCD7F-D089-50F6-A439-3B6F4C493C58}",
     "workorder_id": "WO-000012"
    },
    "type": "Feature"
@@ -219,6 +267,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{9D114FD8-AFA9-5B98-B988-21D2AE71B117}",
     "asset_guid": "{0D30CEE6-4967-56DF-BAED-3E17FF0AE40D}",
     "asset_id": "VALV-000230",
     "asset_type": "VALVE",
@@ -226,10 +275,13 @@
     "created_on": 1751155200000,
     "description": "Replace asset, condition very poor.",
     "due_on": 1751760000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001011",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "DONE",
     "type": "REPLACE",
+    "valve_guid": "{0D30CEE6-4967-56DF-BAED-3E17FF0AE40D}",
     "workorder_id": "WO-000013"
    },
    "type": "Feature"
@@ -237,6 +289,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{1487110F-631D-5768-A35C-1AE65485BC79}",
     "asset_guid": "{D09D4040-5F6F-568E-9C3B-53DD8B662F5B}",
     "asset_id": "HYDR-000296",
     "asset_type": "HYDRANT",
@@ -244,10 +297,13 @@
     "created_on": 1751241600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753833600000,
+    "hydrant_guid": "{D09D4040-5F6F-568E-9C3B-53DD8B662F5B}",
     "inspection_id": "INS-001007",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000014"
    },
    "type": "Feature"
@@ -255,6 +311,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{C3C6495C-D2D1-55DA-B331-8AA7103B165E}",
     "asset_guid": "{364F56E5-26EC-5E33-8E53-3DA7C57027C9}",
     "asset_id": "VALV-000131",
     "asset_type": "VALVE",
@@ -262,10 +319,13 @@
     "created_on": 1751241600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753833600000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001008",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{364F56E5-26EC-5E33-8E53-3DA7C57027C9}",
     "workorder_id": "WO-000015"
    },
    "type": "Feature"
@@ -273,6 +333,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{71F306DA-723C-5A9B-9454-FEAB651DA2CD}",
     "asset_guid": "{55D22B55-E627-5ABF-9883-9A23D69E3A27}",
     "asset_id": "VALV-000550",
     "asset_type": "VALVE",
@@ -280,10 +341,13 @@
     "created_on": 1751241600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753833600000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001012",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{55D22B55-E627-5ABF-9883-9A23D69E3A27}",
     "workorder_id": "WO-000016"
    },
    "type": "Feature"
@@ -291,6 +355,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8F16FE39-FD99-5795-87DC-E14BD8161B9D}",
     "asset_guid": "{858946BA-8B65-579A-A072-8CA501147CB1}",
     "asset_id": "VALV-000228",
     "asset_type": "VALVE",
@@ -298,10 +363,13 @@
     "created_on": 1751328000000,
     "description": "Repair defects found at inspection.",
     "due_on": 1753920000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001017",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{858946BA-8B65-579A-A072-8CA501147CB1}",
     "workorder_id": "WO-000017"
    },
    "type": "Feature"
@@ -309,6 +377,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{7C0C1DBD-78BD-56E6-ABDD-03BF52B7D1F3}",
     "asset_guid": "{9C94369F-A443-5A08-9624-DACEC920DFF1}",
     "asset_id": "HYDR-000152",
     "asset_type": "HYDRANT",
@@ -316,10 +385,13 @@
     "created_on": 1751414400000,
     "description": "Repair defects found at inspection.",
     "due_on": 1751500800000,
+    "hydrant_guid": "{9C94369F-A443-5A08-9624-DACEC920DFF1}",
     "inspection_id": "INS-001013",
+    "pipe_guid": null,
     "priority": "P1",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000018"
    },
    "type": "Feature"
@@ -327,6 +399,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{83382496-3662-5A12-A45B-42334B142B81}",
     "asset_guid": "{05CF2139-C655-57A2-9570-7A30CA2D34B8}",
     "asset_id": "VALV-000446",
     "asset_type": "VALVE",
@@ -334,10 +407,13 @@
     "created_on": 1751414400000,
     "description": "Repair defects found at inspection.",
     "due_on": 1754006400000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001015",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{05CF2139-C655-57A2-9570-7A30CA2D34B8}",
     "workorder_id": "WO-000019"
    },
    "type": "Feature"
@@ -345,6 +421,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{DDE26C40-51CD-5F1C-9E16-61C89C388671}",
     "asset_guid": "{214E3477-E7A6-57B9-8377-0DF5139C349C}",
     "asset_id": "HYDR-000080",
     "asset_type": "HYDRANT",
@@ -352,10 +429,13 @@
     "created_on": 1751500800000,
     "description": "Replace asset, condition very poor.",
     "due_on": 1752105600000,
+    "hydrant_guid": "{214E3477-E7A6-57B9-8377-0DF5139C349C}",
     "inspection_id": "INS-001010",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "DONE",
     "type": "REPLACE",
+    "valve_guid": null,
     "workorder_id": "WO-000020"
    },
    "type": "Feature"
@@ -363,6 +443,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{3734C2FB-FD7E-59BC-B89A-21AA57815917}",
     "asset_guid": "{6C885506-8A3A-555B-A254-6FD09C732487}",
     "asset_id": "HYDR-000093",
     "asset_type": "HYDRANT",
@@ -370,10 +451,13 @@
     "created_on": 1751673600000,
     "description": "Replace asset, condition very poor.",
     "due_on": 1752278400000,
+    "hydrant_guid": "{6C885506-8A3A-555B-A254-6FD09C732487}",
     "inspection_id": "INS-001018",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "DONE",
     "type": "REPLACE",
+    "valve_guid": null,
     "workorder_id": "WO-000021"
    },
    "type": "Feature"
@@ -381,6 +465,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{2891C3F6-89B7-559C-83F7-6D244653F7F9}",
     "asset_guid": "{F323644A-B448-5DA7-82B9-E13063307098}",
     "asset_id": "VALV-000132",
     "asset_type": "VALVE",
@@ -388,10 +473,13 @@
     "created_on": 1751673600000,
     "description": "Repair defects found at inspection.",
     "due_on": 1751760000000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001020",
+    "pipe_guid": null,
     "priority": "P1",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": "{F323644A-B448-5DA7-82B9-E13063307098}",
     "workorder_id": "WO-000022"
    },
    "type": "Feature"
@@ -399,6 +487,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{AB132575-4152-5C1D-B55C-B8E9D90744EB}",
     "asset_guid": "{92564F62-451B-5F5B-945C-6816BCAB6D5A}",
     "asset_id": "HYDR-000048",
     "asset_type": "HYDRANT",
@@ -406,10 +495,13 @@
     "created_on": 1751760000000,
     "description": "Repair defects found at inspection.",
     "due_on": 1754352000000,
+    "hydrant_guid": "{92564F62-451B-5F5B-945C-6816BCAB6D5A}",
     "inspection_id": "INS-001025",
+    "pipe_guid": null,
     "priority": "P3",
     "status": "CANCELLED",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000023"
    },
    "type": "Feature"
@@ -417,6 +509,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{B3428AE1-AD18-5781-AA78-CB604686622A}",
     "asset_guid": "{28467278-EAF5-51C6-B189-48221900EAB6}",
     "asset_id": "HYDR-000099",
     "asset_type": "HYDRANT",
@@ -424,10 +517,13 @@
     "created_on": 1751760000000,
     "description": "Repair defects found at inspection.",
     "due_on": 1752364800000,
+    "hydrant_guid": "{28467278-EAF5-51C6-B189-48221900EAB6}",
     "inspection_id": "INS-001022",
+    "pipe_guid": null,
     "priority": "P2",
     "status": "DONE",
     "type": "REPAIR",
+    "valve_guid": null,
     "workorder_id": "WO-000024"
    },
    "type": "Feature"
@@ -435,6 +531,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{CFA29A7D-6F89-5047-9B7A-C4DFBC8B7DC5}",
     "asset_guid": "{37D87ED0-4636-541B-947E-8D85910D939F}",
     "asset_id": "VALV-000239",
     "asset_type": "VALVE",
@@ -442,10 +539,13 @@
     "created_on": 1751846400000,
     "description": "Replace asset, condition very poor.",
     "due_on": 1751932800000,
+    "hydrant_guid": null,
     "inspection_id": "INS-001028",
+    "pipe_guid": null,
     "priority": "P1",
     "status": "DONE",
     "type": "REPLACE",
+    "valve_guid": "{37D87ED0-4636-541B-947E-8D85910D939F}",
     "workorder_id": "WO-000025"
    },
    "type": "Feature"

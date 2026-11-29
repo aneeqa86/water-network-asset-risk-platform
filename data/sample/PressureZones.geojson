@@ -47,6 +47,7 @@
     "type": "MultiPolygon"
    },
    "properties": {
+    "GlobalID": "{CBF8A39A-5D33-5B59-BB15-C6B06422C81F}",
     "nominal_bar": 4.2,
     "zone_code": "PZ-NW",
     "zone_name": "Malqa North-West"
@@ -84,6 +85,7 @@
     "type": "MultiPolygon"
    },
    "properties": {
+    "GlobalID": "{CD6C8B44-8B8B-5999-8FC9-81FBDE3C1FC1}",
     "nominal_bar": 4.0,
     "zone_code": "PZ-NE",
     "zone_name": "Malqa North-East"
@@ -169,6 +171,7 @@
     "type": "MultiPolygon"
    },
    "properties": {
+    "GlobalID": "{15EC789C-C98F-5FA3-82AC-4DFF1AF96587}",
     "nominal_bar": 4.5,
     "zone_code": "PZ-SW",
     "zone_name": "Malqa South-West"
@@ -206,6 +209,7 @@
     "type": "MultiPolygon"
    },
    "properties": {
+    "GlobalID": "{7307052E-3329-5AF2-83F4-8FFF4D0723C7}",
     "nominal_bar": 3.8,
     "zone_code": "PZ-SE",
     "zone_name": "Malqa South-East"

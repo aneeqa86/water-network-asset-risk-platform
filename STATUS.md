@@ -10,37 +10,31 @@ Last updated 2026-11-29.
 | Data model and risk model | `docs/DATA-MODEL.md`, `data/schema/schema.json`, `docs/RISK-MODEL.md`, `config/risk-model.json` | contract test (doc vs schema), fixtures |
 | Risk model in Arcade, TypeScript, Python | one config, codegen, parity fixtures; the Arcade tests execute the real `.arcade` files with the `@arcgis/core` 5.1 Arcade executor | `pnpm test`, `pytest data/tests` |
 | Synthetic data | 4,415 pipes, 800 valves, 400 hydrants, 24 facilities, 4 zones, 797 breaks, 1,721 inspections, 612 work orders; deterministic | `pytest data/tests` (hash, schema, references) |
-| Publish script | layers, tables, 7 relationship classes, domains, public view, groups, two web maps with Arcade renderers and popups, manifest | `--dry-run` builds all JSON; builder tests. **Not run against the org (see below).** |
+| Published to `grel.maps.arcgis.com` (2026-11-29) | 2 private groups; editable hosted layer (5 layers, 3 tables, 7 relationship classes, 9,173 rows) shared with the groups only; public query-only view; public and editor web maps; registered Application item | `smoke_test_org.py`: **67 passed, 0 failed** (sharing, anonymous access, view fields, capabilities, relationships, row counts, web map) |
 | Widgets | Risk Matrix, Work Orders, Network Live, Risk KPIs; en and ar; settings panels for the three main widgets | ExB `tscheck`, ExB ESLint, Jest with `jimu-for-test` (12 tests), production build |
 | Shared logic | risk, matrix bucketing and filter SQL, telemetry, work-order validation, data-access selection, Survey123 links, KPIs, REST adapter, config validation | 212 Vitest tests |
 | Experience | three pages, header, About window, native and custom widgets, small-screen layouts; generated, placeholders only | `pytest scripts/tests` (layout and binding integrity) |
-| Packaging | `pnpm package:download` runs Esri's `zipApp()`; produced a 31 MB static site with all custom widgets compiled | ran locally with empty IDs (pipeline test) |
+| Packaging | `pnpm package:download` runs Esri's `zipApp()`; `deploy/site` is built with the real web map, portal URL and client ID, all four custom widgets compiled | package check (index, config, widget bundles) |
 | Portability | `build_experience.py`, `clone_to_org.py`, `smoke_test_org.py`, hard-coded-ID check in CI | unit tests for the pure parts |
 | Docs | README, all files in `docs/`, DATA-SOURCES, LICENSE | |
 
 ## Still manual for you
 
-1. **Publish to ArcGIS Online** (you chose "not now"). Sign ArcGIS Pro in to `https://grel.maps.arcgis.com`, then:
+1. **Create and deploy the Vercel project** from `deploy/site` (already built with this org's IDs; settings in [docs/DEPLOY.md](docs/DEPLOY.md), step 4).
+2. **Add the Vercel domain** as a redirect URI:
    ```powershell
-   & 'C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\python.exe' scripts\publish_content.py
+   & 'C:\Program Files\ArcGIS\Proin\Python\envsrcgispro-py3\python.exe' scriptsuild_experience.py --app-url https://<your-domain>
    ```
-   Storage only, about 10 MB. This writes `content-manifest.json`.
-2. **Register the app and build the experience:**
-   ```powershell
-   & 'C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\python.exe' scripts\build_experience.py
-   ```
-3. **Package:** `pnpm package:download`
-4. **Create and deploy the Vercel project** from `deploy/site` (settings in [docs/DEPLOY.md](docs/DEPLOY.md), step 4).
-5. **Add the Vercel domain** as a redirect URI: rerun `build_experience.py --app-url https://<your-domain>` (or add it in the item's Registered app settings).
-6. **Smoke test:** `scripts\smoke_test_org.py --app-url https://<your-domain>`.
-7. **Open the app in a browser once** and check each page. Nothing in this project has been rendered in a browser (see "Not verified").
-8. **Arabic review** by a native speaker: files listed in [docs/I18N.md](docs/I18N.md).
-9. **Optional:** add App 3's Survey123 form ID (`SURVEY123_FORM_ITEM_ID`), invite people to the two groups, build the Dashboard from [docs/DASHBOARD.md](docs/DASHBOARD.md), add media to the README.
+   (or add `<URL>` and `<URL>/` in the Application item > Settings > Registered app). The client ID does not change, so no repackage is needed.
+3. **Smoke test the deployed site:** `scripts\smoke_test_org.py --app-url https://<your-domain>`.
+4. **Open the app in a browser once** and check each page. Nothing in this project has been rendered in a browser (see "Not verified").
+5. **Arabic review** by a native speaker: files listed in [docs/I18N.md](docs/I18N.md).
+6. **Optional:** add App 3's Survey123 form ID (`SURVEY123_FORM_ITEM_ID`), invite people to the two groups, build the Dashboard from [docs/DASHBOARD.md](docs/DASHBOARD.md), add media to the README.
 
 ## Not verified (no browser, no org access in this session)
 
 - The experience has never been opened in the builder or a browser. The config follows the 1.21 schema and Esri's templates and is integrity-tested, but layout pixel positions, the About button's dialog link, the language switcher and the Table's map mode need a visual check. If the builder reports a config problem, open the app in the builder, fix it there, and copy the change into `experience/template_builder.py`.
-- Hosted content has not been created, so `publish_content.py`, `build_experience.py` (org part), `clone_to_org.py` and `smoke_test_org.py` have not run against a portal. Expect small API differences on the first run (for example folder and sharing helpers differ between `arcgis` 2.3 and 2.4; both paths are handled).
+- `publish_content.py`, `build_experience.py` and `smoke_test_org.py` have run against the org. Fixes found on that first run are committed (see "Publishing log").
 - `clone_to_org.py`: which items clone cleanly is untested (one org only).
 - Enterprise 12.x builds of the widgets (expectations are in DEPLOY.md).
 
@@ -61,6 +55,21 @@ Last updated 2026-11-29.
 - **pnpm 11.9.0** installed globally, as Esri requires for 1.21; `pytest` installed for the user's Python 3.14.
 - **Esri's open-source `arcgis-exb-widget-dev` skill** (from `esri/arcgis-experience-builder-sdk-resources`) was read and followed: function components, `sys` theme tokens, widget-prefixed translation keys, manifest `translatedLocales`, `jimu-for-test`, `npm run tscheck` as the finishing check.
 - **WAB migration guide dates** come from Esri's pages as indexed by search; those sites refused automated reading. Please confirm the dates by opening the links in the guide before quoting them.
+
+## Publishing log (2026-11-29)
+
+First real run against `grel.maps.arcgis.com` with ArcGIS Pro sign-in (arcgis 2.4.2). Problems found and fixed:
+
+- `create_service` in 2.4 takes `wkid`/`create_params`, not `spatial_reference`; `create_params` must repeat the service name.
+- ArcGIS Online rejects relationships in the same `addToDefinition` call as the layers they reference: layers are now added first, relationships second (resumable).
+- **Data model change (schema 1.1.0):** ArcGIS Online enforces each relationship class as a foreign key, so one `asset_guid` key cannot serve three origin layers. Inspections and WorkOrders now carry `pipe_guid`, `valve_guid` and `hydrant_guid`. App 3 must use the same fields ([docs/DATA-MODEL.md](docs/DATA-MODEL.md)).
+- Generator bug: valves and hydrants had infinite facility distances (single-point geometry). Fixed, with a regression test; valves and hydrants now include a few Critical assets.
+- Every generated record now has a deterministic GlobalID (required by `applyEdits` with `useGlobalIds`).
+- Read-only reference layers inherited the service's editing capability; they are now set to query only.
+- The first, partially loaded editable layer from the failed run was permanently deleted by the script and recreated. It held only synthetic data created minutes earlier.
+- Smoke test: anonymous refusals (HTTP 403) count as "hidden", and sharing uses `Item.sharing`.
+
+Credits: feature storage only. The org had 81.9 credits before publishing.
 
 ## Accessibility pass
 

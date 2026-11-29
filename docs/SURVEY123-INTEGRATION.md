@@ -24,7 +24,7 @@ Question names are the XLSForm `name` column (not the label) and are case sensit
 |---|---|
 | `asset_id` | e.g. `VALV-000123` |
 | `asset_type` | `PIPE`, `VALVE` or `HYDRANT` |
-| `asset_guid` | the asset's GlobalID, for a relationship in the survey's layer |
+| `asset_guid` | the asset's GlobalID (the form should also copy it into `pipe_guid`, `valve_guid` or `hydrant_guid` by asset type, with a calculation) |
 
 The question names are widget settings (`surveyAssetIdQuestion`, `surveyAssetTypeQuestion`).
 

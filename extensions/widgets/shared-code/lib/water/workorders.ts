@@ -130,25 +130,35 @@ export function groupByStatus (rows: readonly WorkOrder[]): { [key: string]: Wor
 
 // ---- field mapping (record <-> feature attributes) ----
 
-export interface InspectionFields {
+export interface TypedKeyFields { pipeGuid: string, valveGuid: string, hydrantGuid: string }
+
+export interface InspectionFields extends TypedKeyFields {
   inspectionId: string, assetGuid: string, assetId: string, assetType: string, inspector: string,
   inspectedOn: string, conditionScore: string, defects: string, notes: string, source: string
 }
-export interface WorkOrderFields {
+export interface WorkOrderFields extends TypedKeyFields {
   workorderId: string, assetGuid: string, assetId: string, assetType: string, type: string, priority: string,
   status: string, createdOn: string, dueOn: string, assignedTo: string, inspectionId: string, description: string
 }
 
 export const DEFAULT_INSPECTION_FIELDS: InspectionFields = {
   inspectionId: 'inspection_id', assetGuid: 'asset_guid', assetId: 'asset_id', assetType: 'asset_type', inspector: 'inspector',
-  inspectedOn: 'inspected_on', conditionScore: 'condition_score', defects: 'defects', notes: 'notes', source: 'source'
+  inspectedOn: 'inspected_on', conditionScore: 'condition_score', defects: 'defects', notes: 'notes', source: 'source',
+  pipeGuid: 'pipe_guid', valveGuid: 'valve_guid', hydrantGuid: 'hydrant_guid'
 }
 export const DEFAULT_WORKORDER_FIELDS: WorkOrderFields = {
   workorderId: 'workorder_id', assetGuid: 'asset_guid', assetId: 'asset_id', assetType: 'asset_type', type: 'type', priority: 'priority',
-  status: 'status', createdOn: 'created_on', dueOn: 'due_on', assignedTo: 'assigned_to', inspectionId: 'inspection_id', description: 'description'
+  status: 'status', createdOn: 'created_on', dueOn: 'due_on', assignedTo: 'assigned_to', inspectionId: 'inspection_id', description: 'description',
+  pipeGuid: 'pipe_guid', valveGuid: 'valve_guid', hydrantGuid: 'hydrant_guid'
 }
 
 interface Attrs { [key: string]: unknown }
+
+/** Sets the relationship key for the asset's own layer (ArcGIS Online enforces one foreign key per relationship class). */
+function setTypedKey (a: Attrs, f: TypedKeyFields, assetType: string, guid: string): void {
+  const key = assetType === 'PIPE' ? f.pipeGuid : assetType === 'VALVE' ? f.valveGuid : assetType === 'HYDRANT' ? f.hydrantGuid : ''
+  if (key) a[key] = guid
+}
 const str = (v: unknown): string => (v === null || v === undefined ? '' : typeof v === 'object' ? JSON.stringify(v) : String(v as string | number | boolean))
 const num = (v: unknown): number => (typeof v === 'number' ? v : v === null || v === undefined || v === '' ? NaN : Number(v))
 
@@ -157,7 +167,7 @@ export function inspectionToAttributes (r: Inspection, f: InspectionFields = DEF
     [f.inspectionId]: r.inspectionId, [f.assetId]: r.assetId, [f.assetType]: r.assetType, [f.inspector]: r.inspector,
     [f.inspectedOn]: r.inspectedOn, [f.conditionScore]: r.conditionScore, [f.defects]: r.defects.join(','), [f.notes]: r.notes, [f.source]: r.source
   }
-  if (r.assetGuid) a[f.assetGuid] = r.assetGuid
+  if (r.assetGuid) { a[f.assetGuid] = r.assetGuid; setTypedKey(a, f, r.assetType, r.assetGuid) }
   return a
 }
 
@@ -177,7 +187,7 @@ export function workOrderToAttributes (r: WorkOrder, f: WorkOrderFields = DEFAUL
     [f.status]: r.status, [f.createdOn]: r.createdOn, [f.dueOn]: r.dueOn, [f.assignedTo]: r.assignedTo,
     [f.inspectionId]: r.inspectionId || null, [f.description]: r.description
   }
-  if (r.assetGuid) a[f.assetGuid] = r.assetGuid
+  if (r.assetGuid) { a[f.assetGuid] = r.assetGuid; setTypedKey(a, f, r.assetType, r.assetGuid) }
   return a
 }
 

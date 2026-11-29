@@ -38,6 +38,21 @@ def fetch(url: str, timeout: int = 30) -> tuple[int, str]:
         return r.status, r.read().decode("utf-8", "replace")
 
 
+def anon_get(anon, item_id: str):
+    """Item as seen anonymously, or None if refused (403) or missing."""
+    try:
+        return anon.content.get(item_id)
+    except Exception:
+        return None
+
+
+def shared_group_ids(it) -> set[str]:
+    try:
+        return {g.id for g in it.sharing.groups.list()}
+    except AttributeError:
+        return {g.id for g in it.shared_with.get("groups", [])}
+
+
 def main() -> None:
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     add_auth_args(ap)
@@ -72,12 +87,12 @@ def main() -> None:
         level = oc.sharing_level(dict(it))
         if key in PUBLIC:
             r.check(f"{key} is public", level == "public", level)
-            r.check(f"{key} readable anonymously", anon.content.get(it.id) is not None)
+            r.check(f"{key} readable anonymously", anon_get(anon, it.id) is not None)
         if key in PRIVATE:
             r.check(f"{key} is not public", level != "public", level)
-            shared = {g.id for g in it.shared_with.get("groups", [])} if hasattr(it, "shared_with") else set()
+            shared = shared_group_ids(it)
             r.check(f"{key} shared with inspector and supervisor groups", group_ids <= shared, f"{len(group_ids & shared)}/{len(group_ids)}")
-            r.check(f"{key} hidden from anonymous users", anon.content.get(it.id) is None)
+            r.check(f"{key} hidden from anonymous users", anon_get(anon, it.id) is None)
 
     specs = {s["name"]: s for s in schema["layers"] + schema["tables"]}
     if "editService" in items:

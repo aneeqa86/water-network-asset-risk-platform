@@ -98,7 +98,7 @@ def relationship_defs(schema: dict) -> dict[str, list[dict]]:
     for rid, r in enumerate(schema["relationships"]):
         common = {"id": rid, "name": r["name"], "cardinality": "esriRelCardinalityOneToMany", "composite": False}
         out[r["origin"]].append({**common, "relatedTableId": ids[r["destination"]], "role": "esriRelRoleOrigin", "keyField": "GlobalID"})
-        out[r["destination"]].append({**common, "relatedTableId": ids[r["origin"]], "role": "esriRelRoleDestination", "keyField": "asset_guid"})
+        out[r["destination"]].append({**common, "relatedTableId": ids[r["origin"]], "role": "esriRelRoleDestination", "keyField": r.get("destinationKey", "asset_guid")})
     return out
 
 

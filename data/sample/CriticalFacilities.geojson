@@ -9,6 +9,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{A3BFB79B-3725-5F8C-A16E-08F069E6D358}",
     "criticality_weight": 1.0,
     "facility_id": "FAC-0001",
     "facility_type": "HOSPITAL",
@@ -26,6 +27,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{68CD149B-B49E-5696-A114-1DCDD5836C84}",
     "criticality_weight": 1.0,
     "facility_id": "FAC-0002",
     "facility_type": "HOSPITAL",
@@ -43,6 +45,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{19B092DA-F90D-5DE8-A0E0-D17A4FDD040C}",
     "criticality_weight": 1.0,
     "facility_id": "FAC-0003",
     "facility_type": "HOSPITAL",
@@ -60,6 +63,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{60ED646E-C4DB-5E30-B949-A66366707ED0}",
     "criticality_weight": 1.0,
     "facility_id": "FAC-0004",
     "facility_type": "HOSPITAL",
@@ -77,6 +81,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{839B046A-6354-583D-A5F2-ADE781A8A2A4}",
     "criticality_weight": 1.0,
     "facility_id": "FAC-0005",
     "facility_type": "HOSPITAL",
@@ -94,6 +99,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{ED998346-0406-5AB6-9307-4B45C89FFEC2}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0006",
     "facility_type": "SCHOOL",
@@ -111,6 +117,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{BE673039-A2C7-5076-8B1F-125100651B18}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0007",
     "facility_type": "SCHOOL",
@@ -128,6 +135,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{4A7C1909-6E45-5053-8AEA-D36BA5B4ED26}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0008",
     "facility_type": "SCHOOL",
@@ -145,6 +153,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{7293138D-E599-5B1B-98DF-617688D781FF}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0009",
     "facility_type": "SCHOOL",
@@ -162,6 +171,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{6052575C-7726-5A17-B1D3-842C5BFAC3CC}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0010",
     "facility_type": "SCHOOL",
@@ -179,6 +189,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{B860E943-3CED-5FEE-994D-5E94DF5AA4A8}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0011",
     "facility_type": "SCHOOL",
@@ -196,6 +207,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{E7692EC7-39B4-53DB-B085-10AC589D3AF5}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0012",
     "facility_type": "SCHOOL",
@@ -213,6 +225,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{1ED8DFC0-96E8-5BF2-A142-A49301EEA5D9}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0013",
     "facility_type": "SCHOOL",
@@ -230,6 +243,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{13266B48-E834-586F-A17E-72761267639E}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0014",
     "facility_type": "SCHOOL",
@@ -247,6 +261,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{FCA4A932-5B5F-52BC-A8E4-14DDA97A6E4B}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0015",
     "facility_type": "SCHOOL",
@@ -264,6 +279,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{69A9F1E4-0C74-5CA8-B4AE-A85BB5EEA29E}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0016",
     "facility_type": "SCHOOL",
@@ -281,6 +297,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{174A0F76-2AE9-503D-B4A2-E5FC52B7C2FF}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0017",
     "facility_type": "SCHOOL",
@@ -298,6 +315,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{8288115E-1503-5A8A-9500-FAECE91DB9F0}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0018",
     "facility_type": "SCHOOL",
@@ -315,6 +333,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{61F5BF02-C924-547C-B8AC-0CC1A9F848D1}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0019",
     "facility_type": "SCHOOL",
@@ -332,6 +351,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{13DB4DB3-D64B-504F-863F-247C73204CA1}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0020",
     "facility_type": "SCHOOL",
@@ -349,6 +369,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{CD8EB094-50AF-5E88-ABA6-936229C2CCD8}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0021",
     "facility_type": "SCHOOL",
@@ -366,6 +387,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{2137D147-BFAA-59E1-9DE5-835D7DD8D110}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0022",
     "facility_type": "SCHOOL",
@@ -383,6 +405,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{92C0EF21-635D-508B-A769-560DAD17AC20}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0023",
     "facility_type": "SCHOOL",
@@ -400,6 +423,7 @@
     "type": "Point"
    },
    "properties": {
+    "GlobalID": "{520937E7-4A7B-5525-874F-6F7775ED3590}",
     "criticality_weight": 0.6,
     "facility_id": "FAC-0024",
     "facility_type": "SCHOOL",

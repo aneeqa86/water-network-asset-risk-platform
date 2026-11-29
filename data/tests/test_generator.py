@@ -59,6 +59,10 @@ def test_children_reference_existing_parents(tmp_path):
     for name in ("BreakHistory", "Inspections", "WorkOrders"):
         for f in json.loads((tmp_path / f"{name}.geojson").read_text(encoding="utf-8"))["features"]:
             assert f["properties"]["asset_guid"] in guids
+            typed = [f["properties"].get(k) for k in ("pipe_guid", "valve_guid", "hydrant_guid") if f["properties"].get(k)]
+            assert typed in ([], [f["properties"]["asset_guid"]])
+            if name != "BreakHistory":
+                assert typed == [f["properties"]["asset_guid"]]
 
 
 def test_data_model_doc_matches_schema():
@@ -74,5 +78,27 @@ def test_data_model_doc_matches_schema():
         if spec["name"] == "Hydrants":  # documented as "same as Valves, except ..."
             documented = (by_name["Valves"] - {"valve_type", "normal_position"}) | documented
         assert documented == fields, (spec["name"], documented ^ fields)
-    rels = set(re.findall(r"^\| `([A-Za-z_]+)` \| \w+ \| \w+ \|$", doc, flags=re.M))
+    rels = set(re.findall(r"^\| `([A-Za-z_]+)` \| \w+ \| \w+ \| `\w+` \|$", doc, flags=re.M))
     assert rels == {r["name"] for r in SCHEMA["relationships"]}
+
+
+def test_all_numbers_are_finite(tmp_path):
+    """Regression: point assets once got infinite facility distances."""
+    import math
+    gen.generate(gen.DEFAULT_SEED, 5000, 800, 400, tmp_path)
+    for spec in SCHEMA["layers"] + SCHEMA["tables"]:
+        for f in json.loads((tmp_path / spec["file"]).read_text(encoding="utf-8"))["features"]:
+            for k, v in f["properties"].items():
+                if isinstance(v, float):
+                    assert math.isfinite(v), (spec["name"], k)
+
+
+def test_every_record_has_a_unique_globalid(tmp_path):
+    """applyEdits with useGlobalIds requires a GlobalID on every row."""
+    gen.generate(gen.DEFAULT_SEED, 5000, 800, 400, tmp_path)
+    seen = set()
+    for spec in SCHEMA["layers"] + SCHEMA["tables"]:
+        for f in json.loads((tmp_path / spec["file"]).read_text(encoding="utf-8"))["features"]:
+            g = f["properties"].get("GlobalID")
+            assert g and g not in seen, spec["name"]
+            seen.add(g)

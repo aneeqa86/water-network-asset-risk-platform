@@ -100,6 +100,18 @@ def install_local(config_text: str, app_id: str) -> Path | None:
     return target
 
 
+def add_text_item(gis, props: dict, text: str):
+    """Create an item whose data is JSON text, in the project folder (arcgis 2.3+ Folder.add, older content.add)."""
+    from _common import FOLDER
+    try:
+        folders = gis.content.folders
+        folder = next((f for f in folders.list() if f.name == FOLDER), None) or folders.create(FOLDER)
+        job = folder.add(item_properties=props, text=text)
+        return job.result() if hasattr(job, "result") else job
+    except AttributeError:
+        return gis.content.add(item_properties={**props, "text": text}, folder=FOLDER)
+
+
 def register_app(gis, manifest: dict, app_url: str | None, config: dict) -> str:
     """Create/update the Application item and its OAuth registration. Returns the client ID."""
     ref = manifest.get("items", {}).get("appRegistration")
@@ -114,7 +126,7 @@ def register_app(gis, manifest: dict, app_url: str | None, config: dict) -> str:
     data = json.dumps(config)
     if item is None:
         print("Creating Application item")
-        item = gis.content.add(item_properties=props, data=data) if hasattr(gis.content, "add") else None
+        item = add_text_item(gis, props, data)
     else:
         print("Updating Application item")
         item.update(item_properties={k: v for k, v in props.items() if k != "type"}, data=data)

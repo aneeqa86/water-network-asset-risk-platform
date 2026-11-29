@@ -75,6 +75,8 @@ describe('field mapping', () => {
     const a = inspectionToAttributes(insp)
     expect(a.defects).toBe('LEAK')
     expect(a.asset_guid).toBe('{A}')
+    expect(a.valve_guid).toBe('{A}')
+    expect(a.pipe_guid).toBeUndefined()
     expect(inspectionFromAttributes({ ...a, OBJECTID: 9 })).toEqual({ ...insp, objectId: 9 })
     const w = workOrderToAttributes(wo)
     expect(w.asset_guid).toBeUndefined()
@@ -82,7 +84,7 @@ describe('field mapping', () => {
     expect(workOrderFromAttributes(w)).toEqual({ ...wo, objectId: undefined })
   })
   it('uses custom field names', () => {
-    const f = { inspectionId: 'IID', assetGuid: 'AG', assetId: 'AID', assetType: 'AT', inspector: 'WHO', inspectedOn: 'WHEN', conditionScore: 'COND', defects: 'DEF', notes: 'N', source: 'SRC' }
-    expect(Object.keys(inspectionToAttributes(insp, f)).sort()).toEqual(['AG', 'AID', 'AT', 'COND', 'DEF', 'IID', 'N', 'SRC', 'WHEN', 'WHO'])
+    const f = { inspectionId: 'IID', assetGuid: 'AG', assetId: 'AID', assetType: 'AT', inspector: 'WHO', inspectedOn: 'WHEN', conditionScore: 'COND', defects: 'DEF', notes: 'N', source: 'SRC', pipeGuid: 'PG', valveGuid: 'VG', hydrantGuid: 'HG' }
+    expect(Object.keys(inspectionToAttributes(insp, f)).sort()).toEqual(['AG', 'AID', 'AT', 'COND', 'DEF', 'IID', 'N', 'SRC', 'VG', 'WHEN', 'WHO'])
   })
 })

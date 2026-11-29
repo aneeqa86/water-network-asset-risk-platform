@@ -30,7 +30,8 @@ def test_geometry_conversion():
 def test_relationships_both_sides_with_unique_ids():
     rels = ej.relationship_defs(SCHEMA)
     assert len(rels["Inspections"]) == 3
-    assert {r["keyField"] for r in rels["Inspections"]} == {"asset_guid"}
+    assert {r["keyField"] for r in rels["Inspections"]} == {"pipe_guid", "valve_guid", "hydrant_guid"}
+    assert {r["keyField"] for r in rels["BreakHistory"]} == {"asset_guid"}
     assert {r["keyField"] for r in rels["Pipes"]} == {"GlobalID"}
     ids = [r["id"] for r in rels["Pipes"]]
     assert len(ids) == len(set(ids))

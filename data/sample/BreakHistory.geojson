@@ -3,6 +3,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{E3A89B3C-FC74-5DB3-A325-0950112FB13C}",
     "asset_guid": "{A8578390-1DAD-5777-AE4E-F19A3CB30D76}",
     "asset_id": "PIPE-001940",
     "break_date": 1420070400000,
@@ -15,6 +16,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{F3AA527D-DC20-57D1-9BCD-F2FACF6DB386}",
     "asset_guid": "{2DBA40DD-34C9-55F2-874E-6EFA007C5419}",
     "asset_id": "PIPE-001349",
     "break_date": 1420934400000,
@@ -27,6 +29,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{F577912B-796A-5272-80AA-B298622875A2}",
     "asset_guid": "{2E30C191-57FE-584E-83F8-0FEC7624B360}",
     "asset_id": "PIPE-004190",
     "break_date": 1420934400000,
@@ -39,6 +42,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{82963F6F-2B2A-5801-907D-D52A8AB2FBD7}",
     "asset_guid": "{2E0ED323-0205-5F5A-8113-9EA23FE7922E}",
     "asset_id": "PIPE-000121",
     "break_date": 1421020800000,
@@ -51,6 +55,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{1259B64C-1036-5B06-8026-A4B384554238}",
     "asset_guid": "{C1E4486F-ECFB-5B79-8E52-6A4240F57610}",
     "asset_id": "PIPE-002468",
     "break_date": 1421366400000,
@@ -63,6 +68,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{898E7825-5658-5B79-9BDC-D0B8671A9DA6}",
     "asset_guid": "{573336BF-F49E-5946-BBBC-B65A9793CE1E}",
     "asset_id": "PIPE-000828",
     "break_date": 1422057600000,
@@ -75,6 +81,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{A9EDB966-EDA2-53F7-8798-F8848655EB65}",
     "asset_guid": "{C0464B39-E1B7-5B91-A4E5-6414D10DB75D}",
     "asset_id": "PIPE-002020",
     "break_date": 1422230400000,
@@ -87,6 +94,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{6C056697-EB9E-594A-B931-0847D5ECAB95}",
     "asset_guid": "{BF660B50-F984-51DD-A9E2-668448F1C0F6}",
     "asset_id": "PIPE-001919",
     "break_date": 1422489600000,
@@ -99,6 +107,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{FFA4AD9F-90FB-52B6-B0BC-3DA08761DDF3}",
     "asset_guid": "{F43C5AED-F079-5E9C-B7E0-F7F1ACC45851}",
     "asset_id": "PIPE-004230",
     "break_date": 1423612800000,
@@ -111,6 +120,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{CB9B2826-2DC7-5E80-8FEE-67870440EDE8}",
     "asset_guid": "{3720812F-55CD-531C-9524-3D1BF6B87BD2}",
     "asset_id": "PIPE-000462",
     "break_date": 1424131200000,
@@ -123,6 +133,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{B29EE8DD-3B90-52E6-9128-EB1163D3B648}",
     "asset_guid": "{90E1ED90-F8AC-5AF2-83AA-DA32958DF44A}",
     "asset_id": "PIPE-002073",
     "break_date": 1424476800000,
@@ -135,6 +146,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{D17039B1-E692-5B65-8ABC-8726D02A04D1}",
     "asset_guid": "{C080121C-5D6D-506F-9E89-40142275B92E}",
     "asset_id": "PIPE-003886",
     "break_date": 1424822400000,
@@ -147,6 +159,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{DD4DD82C-564B-577C-B69B-58914137E75A}",
     "asset_guid": "{97B89E1F-6BF7-573F-9336-938F4C9FCD87}",
     "asset_id": "PIPE-000790",
     "break_date": 1424995200000,
@@ -159,6 +172,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{E0A7FE64-D591-5C34-A450-EC800BE73895}",
     "asset_guid": "{83CFD245-7255-5F59-8616-77DB8AB11EA8}",
     "asset_id": "PIPE-001038",
     "break_date": 1425081600000,
@@ -171,6 +185,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{0D7D6B26-7A2F-5DCC-8D67-D0974E9B3CB3}",
     "asset_guid": "{702E87EA-4C05-5549-B9BC-46EB7FA4BA71}",
     "asset_id": "PIPE-000475",
     "break_date": 1425513600000,
@@ -183,6 +198,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{5E8AD3B2-58D3-5838-B52A-9FCC9A5AB6FB}",
     "asset_guid": "{CC83A303-789E-5C26-92E4-91A6A69BB413}",
     "asset_id": "PIPE-000601",
     "break_date": 1425859200000,
@@ -195,6 +211,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{7104442A-DCC2-5C67-A687-780C19FD2085}",
     "asset_guid": "{82A427D7-0EAC-5F33-8256-D798D3BB994D}",
     "asset_id": "PIPE-001549",
     "break_date": 1427587200000,
@@ -207,6 +224,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{BD056634-5CF6-55AB-A4BB-258D43FDB57E}",
     "asset_guid": "{1E316B13-D46B-5BE8-BF20-0E59C9415D5E}",
     "asset_id": "PIPE-002314",
     "break_date": 1427587200000,
@@ -219,6 +237,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8D30810F-5A17-568D-B3CC-DA8F445C84EF}",
     "asset_guid": "{C82E0105-BFC6-538D-9FC7-79AB4CB7C77D}",
     "asset_id": "PIPE-000040",
     "break_date": 1428883200000,
@@ -231,6 +250,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8D2D8BA9-5DBA-528D-BED6-95A0AF65EB49}",
     "asset_guid": "{5F389A85-BF23-5930-B3D1-F939E4171736}",
     "asset_id": "PIPE-002144",
     "break_date": 1429488000000,
@@ -243,6 +263,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{F4EEDC77-0D24-5AB0-B883-53041E3C163C}",
     "asset_guid": "{77FD56D2-8D78-5CCE-9EC8-6266269D3104}",
     "asset_id": "PIPE-001993",
     "break_date": 1429574400000,
@@ -255,6 +276,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{EC02E2ED-3E6F-5C9A-99CB-25F38D4863A9}",
     "asset_guid": "{FBD9E0F9-7D30-521E-AE1D-0B7C5DC035E7}",
     "asset_id": "PIPE-001764",
     "break_date": 1431561600000,
@@ -267,6 +289,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{0EE54831-46A2-520C-933B-A583BE37A3A7}",
     "asset_guid": "{7ACC3662-93E1-5612-8867-F632ABCF21A1}",
     "asset_id": "PIPE-003022",
     "break_date": 1432425600000,
@@ -279,6 +302,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{DDD2CF65-53A3-58E5-8FCA-758988AF2B01}",
     "asset_guid": "{EA189C1F-9F68-5490-ABD5-A516CEC1A456}",
     "asset_id": "PIPE-002010",
     "break_date": 1432684800000,
@@ -291,6 +315,7 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{79ED62ED-AA1B-55F9-89DF-93FD4E9E2C40}",
     "asset_guid": "{2AC8DB58-C65A-532C-823B-187F42D08978}",
     "asset_id": "PIPE-000775",
     "break_date": 1432944000000,

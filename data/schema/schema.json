@@ -1,6 +1,6 @@
 {
   "$comment": "Machine-readable version of docs/DATA-MODEL.md. publish_content.py builds the hosted service from this file. Field tuple: [name, esri type, length (0 if n/a), public (true/false), domain (or null), alias].",
-  "schemaVersion": "1.0.0",
+  "schemaVersion": "1.1.0",
   "serviceName": "WaterNetworkAssets",
   "publicViewName": "WaterNetworkAssets_Public",
   "spatialReference": { "wkid": 102100, "latestWkid": 3857 },
@@ -114,7 +114,7 @@
       "id": 5, "name": "BreakHistory", "editable": true, "file": "BreakHistory.geojson",
       "fields": [
         ["break_id", "esriFieldTypeString", 20, true, null, "Break ID"],
-        ["asset_guid", "esriFieldTypeGUID", 38, true, null, "Asset GlobalID"],
+        ["asset_guid", "esriFieldTypeGUID", 38, true, null, "Asset GlobalID (any type)"],
         ["asset_id", "esriFieldTypeString", 20, true, null, "Pipe"],
         ["break_date", "esriFieldTypeDate", 0, true, null, "Date"],
         ["cause", "esriFieldTypeString", 16, true, "BreakCause", "Cause"],
@@ -125,7 +125,10 @@
       "id": 6, "name": "Inspections", "editable": true, "file": "Inspections.geojson",
       "fields": [
         ["inspection_id", "esriFieldTypeString", 24, true, null, "Inspection ID"],
-        ["asset_guid", "esriFieldTypeGUID", 38, true, null, "Asset GlobalID"],
+        ["pipe_guid", "esriFieldTypeGUID", 38, true, null, "Pipe GlobalID"],
+        ["valve_guid", "esriFieldTypeGUID", 38, true, null, "Valve GlobalID"],
+        ["hydrant_guid", "esriFieldTypeGUID", 38, true, null, "Hydrant GlobalID"],
+        ["asset_guid", "esriFieldTypeGUID", 38, true, null, "Asset GlobalID (any type)"],
         ["asset_id", "esriFieldTypeString", 20, true, null, "Asset ID"],
         ["asset_type", "esriFieldTypeString", 8, true, "AssetType", "Asset type"],
         ["inspector", "esriFieldTypeString", 60, false, null, "Inspector"],
@@ -140,7 +143,10 @@
       "id": 7, "name": "WorkOrders", "editable": true, "file": "WorkOrders.geojson",
       "fields": [
         ["workorder_id", "esriFieldTypeString", 24, true, null, "Work order ID"],
-        ["asset_guid", "esriFieldTypeGUID", 38, true, null, "Asset GlobalID"],
+        ["pipe_guid", "esriFieldTypeGUID", 38, true, null, "Pipe GlobalID"],
+        ["valve_guid", "esriFieldTypeGUID", 38, true, null, "Valve GlobalID"],
+        ["hydrant_guid", "esriFieldTypeGUID", 38, true, null, "Hydrant GlobalID"],
+        ["asset_guid", "esriFieldTypeGUID", 38, true, null, "Asset GlobalID (any type)"],
         ["asset_id", "esriFieldTypeString", 20, true, null, "Asset ID"],
         ["asset_type", "esriFieldTypeString", 8, true, "AssetType", "Asset type"],
         ["type", "esriFieldTypeString", 16, true, "WorkOrderType", "Type"],
@@ -155,12 +161,12 @@
     }
   ],
   "relationships": [
-    { "name": "Pipes_Inspections", "origin": "Pipes", "destination": "Inspections" },
-    { "name": "Valves_Inspections", "origin": "Valves", "destination": "Inspections" },
-    { "name": "Hydrants_Inspections", "origin": "Hydrants", "destination": "Inspections" },
-    { "name": "Pipes_WorkOrders", "origin": "Pipes", "destination": "WorkOrders" },
-    { "name": "Valves_WorkOrders", "origin": "Valves", "destination": "WorkOrders" },
-    { "name": "Hydrants_WorkOrders", "origin": "Hydrants", "destination": "WorkOrders" },
-    { "name": "Pipes_Breaks", "origin": "Pipes", "destination": "BreakHistory" }
+    { "name": "Pipes_Inspections", "origin": "Pipes", "destination": "Inspections", "destinationKey": "pipe_guid" },
+    { "name": "Valves_Inspections", "origin": "Valves", "destination": "Inspections", "destinationKey": "valve_guid" },
+    { "name": "Hydrants_Inspections", "origin": "Hydrants", "destination": "Inspections", "destinationKey": "hydrant_guid" },
+    { "name": "Pipes_WorkOrders", "origin": "Pipes", "destination": "WorkOrders", "destinationKey": "pipe_guid" },
+    { "name": "Valves_WorkOrders", "origin": "Valves", "destination": "WorkOrders", "destinationKey": "valve_guid" },
+    { "name": "Hydrants_WorkOrders", "origin": "Hydrants", "destination": "WorkOrders", "destinationKey": "hydrant_guid" },
+    { "name": "Pipes_Breaks", "origin": "Pipes", "destination": "BreakHistory", "destinationKey": "asset_guid" }
   ]
 }

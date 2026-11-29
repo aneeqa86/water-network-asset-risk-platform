@@ -126,14 +126,13 @@ def create_service(gis, folder, schema: dict, extent: dict):
     item = gis.content.create_service(
         name=name, service_description=SYNTHETIC_NOTICE, has_static_data=False, max_record_count=2000,
         supported_query_formats="JSON", capabilities="Create,Delete,Query,Update,Editing",
-        spatial_reference=schema["spatialReference"], initial_extent=extent, item_properties={"title": "Water Network Assets (editable)"},
+        wkid=schema["spatialReference"]["wkid"],
+        create_params={"name": name, "serviceDescription": SYNTHETIC_NOTICE, "hasStaticData": False, "maxRecordCount": 2000,
+                       "supportedQueryFormats": "JSON", "initialExtent": extent, "spatialReference": schema["spatialReference"], "capabilities": "Create,Delete,Query,Update,Editing",
+                       "allowGeometryUpdates": True, "units": "esriMeters", "xssPreventionInfo": {"xssPreventionEnabled": True, "xssPreventionRule": "InputOnly", "xssInputRule": "rejectInvalid"}},
+        item_properties={"title": "Water Network Assets (editable)"},
         folder=FOLDER, service_type="featureService",
     )
-    flc = FeatureLayerCollection.fromitem(item)
-    defn = ej.service_definition(schema, extent)
-    res = flc.manager.add_to_definition(defn)
-    if not res.get("success"):
-        sys.exit(f"addToDefinition failed: {res}")
     item.update(item_properties={
         "snippet": "Editable water network assets, inspections and work orders. Synthetic data for demonstration.",
         "description": f"<p>{SYNTHETIC_NOTICE}</p><p>Schema version {schema['schemaVersion']}. See docs/DATA-MODEL.md in the repository.</p>",
@@ -141,6 +140,38 @@ def create_service(gis, folder, schema: dict, extent: dict):
         "tags": f"{APP_TAG},water,utility,asset management,synthetic",
     })
     return item
+
+
+def ensure_definition(item, schema: dict, extent: dict) -> None:
+    """Adds layers and tables (without relationships), then the relationships, to the service. Resumable."""
+    from arcgis.features import FeatureLayerCollection
+
+    flc = FeatureLayerCollection.fromitem(item)
+    have = {lyr.properties.name for lyr in list(flc.layers) + list(flc.tables)}
+    defn = ej.service_definition(schema, extent)
+    rels = {d["id"]: d.pop("relationships") for d in defn["layers"] + defn["tables"]}
+    missing = {"layers": [d for d in defn["layers"] if d["name"] not in have], "tables": [d for d in defn["tables"] if d["name"] not in have]}
+    if missing["layers"] or missing["tables"]:
+        print(f"  adding {len(missing['layers'])} layers and {len(missing['tables'])} tables")
+        res = flc.manager.add_to_definition(missing)
+        if not res.get("success"):
+            sys.exit(f"addToDefinition (layers) failed: {res}")
+        flc = FeatureLayerCollection.fromitem(item)
+    existing = {lyr.properties.id: len(lyr.properties.get("relationships", []) or []) for lyr in list(flc.layers) + list(flc.tables)}
+    todo = [{"id": i, "relationships": r} for i, r in rels.items() if r and existing.get(i, 0) == 0]
+    if todo:
+        print(f"  adding relationships on {len(todo)} layers/tables")
+        layer_ids = {s["id"] for s in schema["layers"]}
+        res = flc.manager.add_to_definition({"layers": [t for t in todo if t["id"] in layer_ids], "tables": [t for t in todo if t["id"] not in layer_ids]})
+        if not res.get("success"):
+            sys.exit(f"addToDefinition (relationships) failed: {res}")
+    # Hosted services apply the service capabilities to every new layer; lock the reference layers to query only.
+    flc = FeatureLayerCollection.fromitem(item)
+    read_only = {s["name"] for s in schema["layers"] + schema["tables"] if not s.get("editable")}
+    for lyr in list(flc.layers) + list(flc.tables):
+        if lyr.properties.name in read_only and lyr.properties.get("capabilities", "") != "Query":
+            lyr.manager.update_definition({"capabilities": "Query"})
+            print(f"  {lyr.properties.name}: set to query only")
 
 
 def load_features(item, schema: dict, outputs: dict, replace: bool) -> dict[str, int]:
@@ -177,7 +208,7 @@ def create_public_view(gis, item, schema: dict):
     flc = FeatureLayerCollection.fromitem(item)
     print(f"Creating public view {schema['publicViewName']}")
     view = flc.manager.create_view(name=schema["publicViewName"], allow_schema_changes=False, updateable=False, capabilities="Query",
-                                   view_layers=None)
+                                   folder=FOLDER)
     vflc = FeatureLayerCollection.fromitem(view)
     hidden = {s["name"]: [f[0] for f in s["fields"] if not f[3]] for s in schema["layers"] + schema["tables"]}
     for lyr in list(vflc.layers) + list(vflc.tables):
@@ -280,6 +311,7 @@ def main() -> None:
         service = create_service(gis, folder, schema, extent)
     manifest["items"]["editService"] = item_ref(service)
     write_manifest(manifest)
+    ensure_definition(service, schema, extent)
 
     if args.recompute_risk:
         recompute_risk(service, schema)

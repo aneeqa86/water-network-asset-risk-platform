@@ -23,16 +23,18 @@
       "Moderate": 915
     },
     "Valves": {
-      "High": 312,
-      "Low": 154,
-      "Moderate": 334
+      "Critical": 6,
+      "High": 309,
+      "Low": 152,
+      "Moderate": 333
     },
     "Hydrants": {
-      "High": 96,
-      "Low": 137,
-      "Moderate": 167
+      "Critical": 2,
+      "High": 103,
+      "Low": 135,
+      "Moderate": 160
     }
   },
   "overdue_work_orders_at_reference_date": 154,
-  "sha256": "13309444d04880a85811688b23cf8b408d87f7eba8161504b941a83c48b34b14"
+  "sha256": "7407a887a46c977e80d41de57244318b03854278e7e190a104bac2e8c14e7e4d"
 }

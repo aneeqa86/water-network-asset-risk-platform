@@ -127,8 +127,10 @@ class Local:
 
     def point_line_distance(self, p: tuple[float, float], line: list[tuple[float, float]]) -> float:
         px, py = self.xy(p)
-        best = float("inf")
         pts = [self.xy(q) for q in line]
+        if len(pts) == 1:
+            return math.hypot(px - pts[0][0], py - pts[0][1])
+        best = float("inf")
         for (ax, ay), (bx, by) in zip(pts, pts[1:]):
             dx, dy = bx - ax, by - ay
             L2 = dx * dx + dy * dy
@@ -187,6 +189,12 @@ def clip_ring_to_box(ring: list, xmin: float, ymin: float, xmax: float, ymax: fl
         return []
     pts = [[round(x, 7), round(y, 7)] for x, y in pts]
     return pts + [pts[0]]
+
+
+def typed_keys(asset_type: str, g: str) -> dict:
+    """One relationship key per origin layer: ArcGIS Online enforces each relationship class as a foreign key."""
+    return {"pipe_guid": g if asset_type == "PIPE" else None, "valve_guid": g if asset_type == "VALVE" else None,
+            "hydrant_guid": g if asset_type == "HYDRANT" else None}
 
 
 def epoch_ms(d: date) -> int:
@@ -319,7 +327,7 @@ def generate(seed: int, max_pipes: int, n_valves: int, n_hydrants: int, out_dir:
     for i, f in enumerate(sorted(facilities_src, key=lambda f: (f["properties"]["kind"], f["properties"]["osm_ref"])), 1):
         kind = f["properties"]["kind"]
         facilities.append(feature(f["geometry"], {
-            "facility_id": f"FAC-{i:04d}", "name": (f["properties"].get("name") or ("Hospital" if kind == "hospital" else "School"))[:160],
+            "facility_id": f"FAC-{i:04d}", "GlobalID": guid(f"FAC-{i:04d}"), "name": (f["properties"].get("name") or ("Hospital" if kind == "hospital" else "School"))[:160],
             "facility_type": kind.upper(), "criticality_weight": 1.0 if kind == "hospital" else 0.6, "osm_ref": f["properties"]["osm_ref"],
         }))
     hospitals = [tuple(f["geometry"]["coordinates"]) for f in facilities if f["properties"]["facility_type"] == "HOSPITAL"]
@@ -339,7 +347,7 @@ def generate(seed: int, max_pipes: int, n_valves: int, n_hydrants: int, out_dir:
     for code, box in zone_boxes.items():
         parts = [r for r in (clip_ring_to_box(p[0], *box) for p in polys) if r]
         zones.append(feature({"type": "MultiPolygon", "coordinates": [[r] for r in parts]},
-                             {"zone_code": code, "zone_name": ZONES[code]["name"], "nominal_bar": ZONES[code]["nominal_bar"]}))
+                             {"zone_code": code, "GlobalID": guid(code), "zone_name": ZONES[code]["name"], "nominal_bar": ZONES[code]["nominal_bar"]}))
 
     # ---- pipes
     pipes = []
@@ -401,7 +409,7 @@ def generate(seed: int, max_pipes: int, n_valves: int, n_hydrants: int, out_dir:
         if b["date"] >= five_years_ago:
             by_pipe[b["asset_id"]]["props"]["breaks_5y"] += 1
         break_rows.append({
-            "break_id": f"BRK-{i:06d}", "asset_guid": guid(b["asset_id"]), "asset_id": b["asset_id"], "break_date": epoch_ms(b["date"]),
+            "break_id": f"BRK-{i:06d}", "GlobalID": guid(f"BRK-{i:06d}"), "asset_guid": guid(b["asset_id"]), "asset_id": b["asset_id"], "break_date": epoch_ms(b["date"]),
             "cause": rng.weighted(*BREAK_CAUSES), "repair_hours": round(rng.uniform(2, 18), 1),
         })
 
@@ -505,7 +513,7 @@ def generate(seed: int, max_pipes: int, n_valves: int, n_hydrants: int, out_dir:
     for i, r in enumerate(inspections, 1):
         r["id"] = f"INS-{i:06d}"
         insp_rows.append({
-            "inspection_id": r["id"], "asset_guid": r["asset"]["GlobalID"], "asset_id": r["asset"]["asset_id"], "asset_type": r["asset_type"],
+            "inspection_id": r["id"], "GlobalID": guid(r["id"]), "asset_guid": r["asset"]["GlobalID"], **typed_keys(r["asset_type"], r["asset"]["GlobalID"]), "asset_id": r["asset"]["asset_id"], "asset_type": r["asset_type"],
             "inspector": INSPECTORS[int(stable_hash(seed, r["id"]) * len(INSPECTORS))], "inspected_on": epoch_ms(r["date"]),
             "condition_score": r["score"], "defects": r["defects"], "notes": None, "source": rng.weighted(["APP", "SURVEY"], [60, 40]),
         })
@@ -537,7 +545,7 @@ def generate(seed: int, max_pipes: int, n_valves: int, n_hydrants: int, out_dir:
             status = rng.weighted(["OPEN", "ASSIGNED", "IN_PROGRESS", "DONE"], [40, 30, 15, 15])
         assigned = CREWS[int(stable_hash(seed, "crew", i) * len(CREWS))] if status != "OPEN" else None
         wo_rows.append({
-            "workorder_id": f"WO-{i:06d}", "asset_guid": w["asset"]["GlobalID"], "asset_id": w["asset"]["asset_id"], "asset_type": w["asset_type"],
+            "workorder_id": f"WO-{i:06d}", "GlobalID": guid(f"WO-{i:06d}"), "asset_guid": w["asset"]["GlobalID"], **typed_keys(w["asset_type"], w["asset"]["GlobalID"]), "asset_id": w["asset"]["asset_id"], "asset_type": w["asset_type"],
             "type": w["type"], "priority": w["priority"], "status": status, "created_on": epoch_ms(created), "due_on": epoch_ms(due),
             "assigned_to": assigned, "inspection_id": w["inspection_id"],
             "description": {"REPAIR": "Repair defects found at inspection.", "REPLACE": "Replace asset, condition very poor.",

@@ -3,400 +3,500 @@
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{808477F1-8A30-5CB3-801D-DADBA01EC502}",
     "asset_guid": "{0665636B-DB6D-54E0-9EB1-BE396D59931F}",
     "asset_id": "PIPE-001245",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION",
+    "hydrant_guid": null,
     "inspected_on": 1523404800000,
     "inspection_id": "INS-000001",
     "inspector": "Inspector S. Qahtani",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{0665636B-DB6D-54E0-9EB1-BE396D59931F}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{513254F6-899D-5F75-A54E-BC6CCC7975B5}",
     "asset_guid": "{2E938D84-EA7C-51C1-AE24-953F56EB36CE}",
     "asset_id": "PIPE-000573",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,DAMAGED_COVER",
+    "hydrant_guid": null,
     "inspected_on": 1530403200000,
     "inspection_id": "INS-000002",
     "inspector": "Inspector L. Harbi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{2E938D84-EA7C-51C1-AE24-953F56EB36CE}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{0A17401E-6266-581F-94C1-8C9DEF5517FF}",
     "asset_guid": "{2389E024-AD8D-532A-AEEE-CBE56689CAA7}",
     "asset_id": "PIPE-004209",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,MISSING_MARKER",
+    "hydrant_guid": null,
     "inspected_on": 1534032000000,
     "inspection_id": "INS-000003",
     "inspector": "Inspector A. Rahman",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{2389E024-AD8D-532A-AEEE-CBE56689CAA7}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{4199B9FD-16D4-523A-B449-EC1F9CC96058}",
     "asset_guid": "{9AD80819-BADC-5237-9F9A-1350717C346B}",
     "asset_id": "PIPE-003118",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,LEAK",
+    "hydrant_guid": null,
     "inspected_on": 1537056000000,
     "inspection_id": "INS-000004",
     "inspector": "Inspector A. Rahman",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{9AD80819-BADC-5237-9F9A-1350717C346B}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{2CF73F4F-358E-5F9C-AE84-DB34C10052BA}",
     "asset_guid": "{DBE37628-9B27-50E5-A628-E700D5B7C32C}",
     "asset_id": "PIPE-003297",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "OBSTRUCTED",
+    "hydrant_guid": null,
     "inspected_on": 1539043200000,
     "inspection_id": "INS-000005",
     "inspector": "Inspector M. Otaibi",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{DBE37628-9B27-50E5-A628-E700D5B7C32C}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{3AA1DE7C-DC5B-5688-9B82-27EBA797F8D9}",
     "asset_guid": "{8AB806E1-00E9-5B59-B48D-CD00429A55B1}",
     "asset_id": "PIPE-000198",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION",
+    "hydrant_guid": null,
     "inspected_on": 1549843200000,
     "inspection_id": "INS-000006",
     "inspector": "Inspector A. Rahman",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{8AB806E1-00E9-5B59-B48D-CD00429A55B1}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8C1D1FB5-919D-5D68-AC35-78CE986C4EA7}",
     "asset_guid": "{49C5C1A6-7D2F-5C7C-831B-973798E5AD27}",
     "asset_id": "PIPE-002162",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "OBSTRUCTED",
+    "hydrant_guid": null,
     "inspected_on": 1550016000000,
     "inspection_id": "INS-000007",
     "inspector": "Inspector F. Dosari",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{49C5C1A6-7D2F-5C7C-831B-973798E5AD27}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{415E2D4B-8193-54A8-B600-6F8903AF02A1}",
     "asset_guid": "{C7CA164C-0756-5DB0-994E-2FD172C7230B}",
     "asset_id": "PIPE-003402",
     "asset_type": "PIPE",
     "condition_score": 4,
     "defects": "DAMAGED_COVER",
+    "hydrant_guid": null,
     "inspected_on": 1553472000000,
     "inspection_id": "INS-000008",
     "inspector": "Inspector A. Rahman",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{C7CA164C-0756-5DB0-994E-2FD172C7230B}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8B55C32F-0C67-5079-A344-6CD4F13D8B78}",
     "asset_guid": "{4CA9C8DE-4EB2-5782-A182-08FB6FC56838}",
     "asset_id": "PIPE-001274",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,DAMAGED_COVER",
+    "hydrant_guid": null,
     "inspected_on": 1554163200000,
     "inspection_id": "INS-000009",
     "inspector": "Inspector N. Shehri",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{4CA9C8DE-4EB2-5782-A182-08FB6FC56838}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{8B0D6BDA-CE63-5C05-85DD-D9A457EA3786}",
     "asset_guid": "{E5B8F503-2A6D-58BD-83E4-EC476DBBBE6C}",
     "asset_id": "PIPE-002082",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "DAMAGED_COVER,LEAK",
+    "hydrant_guid": null,
     "inspected_on": 1555286400000,
     "inspection_id": "INS-000010",
     "inspector": "Inspector F. Dosari",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{E5B8F503-2A6D-58BD-83E4-EC476DBBBE6C}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{285CB441-B15A-5D4E-9E99-59F76D0A43D6}",
     "asset_guid": "{FB2CC007-35E4-5D66-9874-3EF24FE34611}",
     "asset_id": "PIPE-001844",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "DAMAGED_COVER",
+    "hydrant_guid": null,
     "inspected_on": 1556150400000,
     "inspection_id": "INS-000011",
     "inspector": "Inspector L. Harbi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{FB2CC007-35E4-5D66-9874-3EF24FE34611}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{B8C03C34-A915-5E67-9638-2F9C09EAFD15}",
     "asset_guid": "{00357C8F-648E-52F0-8FD3-EE39D0992D00}",
     "asset_id": "PIPE-000961",
     "asset_type": "PIPE",
     "condition_score": 4,
     "defects": "CORROSION,LEAK",
+    "hydrant_guid": null,
     "inspected_on": 1562976000000,
     "inspection_id": "INS-000012",
     "inspector": "Inspector N. Shehri",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{00357C8F-648E-52F0-8FD3-EE39D0992D00}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{2DF0AF27-C1C4-5F97-AE63-390BB5DD477E}",
     "asset_guid": "{E5BC2F36-5AF5-5D7A-B063-208A5822C0A5}",
     "asset_id": "PIPE-000852",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "OBSTRUCTED",
+    "hydrant_guid": null,
     "inspected_on": 1563321600000,
     "inspection_id": "INS-000013",
     "inspector": "Inspector F. Dosari",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{E5BC2F36-5AF5-5D7A-B063-208A5822C0A5}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{3E62BA72-8161-5E31-B6D4-2266A9C8DF90}",
     "asset_guid": "{C62D97FB-2B75-5901-916E-C1ACBC5E68B6}",
     "asset_id": "PIPE-001850",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,OBSTRUCTED",
+    "hydrant_guid": null,
     "inspected_on": 1564963200000,
     "inspection_id": "INS-000014",
     "inspector": "Inspector N. Shehri",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{C62D97FB-2B75-5901-916E-C1ACBC5E68B6}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{639EF85E-6431-57E6-B8E7-22B14A4CD860}",
     "asset_guid": "{40D5CA69-1781-5503-80FD-FCBA4CD4793F}",
     "asset_id": "PIPE-000265",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,LEAK",
+    "hydrant_guid": null,
     "inspected_on": 1565136000000,
     "inspection_id": "INS-000015",
     "inspector": "Inspector S. Qahtani",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{40D5CA69-1781-5503-80FD-FCBA4CD4793F}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{FA6B62C4-4036-543C-A05B-230A4E669B59}",
     "asset_guid": "{760156F5-05B3-5A3B-835C-0F4221F5624B}",
     "asset_id": "PIPE-003814",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "LEAK,OBSTRUCTED",
+    "hydrant_guid": null,
     "inspected_on": 1566777600000,
     "inspection_id": "INS-000016",
     "inspector": "Inspector A. Rahman",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{760156F5-05B3-5A3B-835C-0F4221F5624B}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{1A3E3CBB-A948-5284-8EB0-83F07D613CEA}",
     "asset_guid": "{3272BBE9-1E0D-5F06-B8AA-C6D31C08133E}",
     "asset_id": "PIPE-000421",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "DAMAGED_COVER,LEAK",
+    "hydrant_guid": null,
     "inspected_on": 1567382400000,
     "inspection_id": "INS-000017",
     "inspector": "Inspector M. Otaibi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{3272BBE9-1E0D-5F06-B8AA-C6D31C08133E}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{775873AF-D926-550C-AE50-FD7925D4220C}",
     "asset_guid": "{170E9886-F72D-54A1-8E10-8C82646E1D20}",
     "asset_id": "PIPE-000744",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,MISSING_MARKER",
+    "hydrant_guid": null,
     "inspected_on": 1568332800000,
     "inspection_id": "INS-000018",
     "inspector": "Inspector L. Harbi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{170E9886-F72D-54A1-8E10-8C82646E1D20}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{1D8EEF8F-ED64-5789-8872-1B10AC687A40}",
     "asset_guid": "{F06BC8E9-3B75-54E8-B5A0-B78482528C91}",
     "asset_id": "PIPE-000821",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION",
+    "hydrant_guid": null,
     "inspected_on": 1569196800000,
     "inspection_id": "INS-000019",
     "inspector": "Inspector S. Qahtani",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{F06BC8E9-3B75-54E8-B5A0-B78482528C91}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{C72DA125-085B-5B8F-8E05-9C6BCE1D2DD5}",
     "asset_guid": "{45D4E75E-748B-55D4-A7A4-C3612EEEC9ED}",
     "asset_id": "PIPE-000510",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "MISSING_MARKER",
+    "hydrant_guid": null,
     "inspected_on": 1569715200000,
     "inspection_id": "INS-000020",
     "inspector": "Inspector M. Otaibi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{45D4E75E-748B-55D4-A7A4-C3612EEEC9ED}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{E372EF0A-9D99-5287-B898-1F4551C73B61}",
     "asset_guid": "{D720FAB4-135D-5D62-985C-AA97D5F748DE}",
     "asset_id": "PIPE-000814",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION",
+    "hydrant_guid": null,
     "inspected_on": 1572480000000,
     "inspection_id": "INS-000021",
     "inspector": "Inspector N. Shehri",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{D720FAB4-135D-5D62-985C-AA97D5F748DE}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{53A7A0D3-B89E-5EC9-8E65-73727BB46026}",
     "asset_guid": "{D8C7D7BD-9969-5909-860D-9771A7E92B6D}",
     "asset_id": "PIPE-000492",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION",
+    "hydrant_guid": null,
     "inspected_on": 1572912000000,
     "inspection_id": "INS-000022",
     "inspector": "Inspector L. Harbi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{D8C7D7BD-9969-5909-860D-9771A7E92B6D}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{4BA1555B-0441-5AEE-B1AB-81E273BC855C}",
     "asset_guid": "{3AEC6556-78D1-5BA6-8DE0-1FE09B469DC0}",
     "asset_id": "PIPE-000155",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "CORROSION,OBSTRUCTED",
+    "hydrant_guid": null,
     "inspected_on": 1573689600000,
     "inspection_id": "INS-000023",
     "inspector": "Inspector L. Harbi",
     "notes": null,
-    "source": "APP"
+    "pipe_guid": "{3AEC6556-78D1-5BA6-8DE0-1FE09B469DC0}",
+    "source": "APP",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{C2CBE265-C488-5B77-BE5B-4C9854F3E8C4}",
     "asset_guid": "{87AFDCA0-978E-5B18-AB55-AE5488C88A5B}",
     "asset_id": "PIPE-000320",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "MISSING_MARKER",
+    "hydrant_guid": null,
     "inspected_on": 1575763200000,
     "inspection_id": "INS-000024",
     "inspector": "Inspector A. Rahman",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{87AFDCA0-978E-5B18-AB55-AE5488C88A5B}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   },
   {
    "geometry": null,
    "properties": {
+    "GlobalID": "{E6543181-7726-53BC-8BCC-C6BC8C92C73E}",
     "asset_guid": "{DB64A744-9266-5342-A76F-6A93B25C170C}",
     "asset_id": "PIPE-000576",
     "asset_type": "PIPE",
     "condition_score": 5,
     "defects": "DAMAGED_COVER,LEAK",
+    "hydrant_guid": null,
     "inspected_on": 1576454400000,
     "inspection_id": "INS-000025",
     "inspector": "Inspector F. Dosari",
     "notes": null,
-    "source": "SURVEY"
+    "pipe_guid": "{DB64A744-9266-5342-A76F-6A93B25C170C}",
+    "source": "SURVEY",
+    "valve_guid": null
    },
    "type": "Feature"
   }

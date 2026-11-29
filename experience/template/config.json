@@ -1019,7 +1019,10 @@
             "conditionScore": "condition_score",
             "defects": "defects",
             "notes": "notes",
-            "source": "source"
+            "source": "source",
+            "pipeGuid": "pipe_guid",
+            "valveGuid": "valve_guid",
+            "hydrantGuid": "hydrant_guid"
           },
           "workOrders": {
             "workorderId": "workorder_id",
@@ -1033,7 +1036,10 @@
             "dueOn": "due_on",
             "assignedTo": "assigned_to",
             "inspectionId": "inspection_id",
-            "description": "description"
+            "description": "description",
+            "pipeGuid": "pipe_guid",
+            "valveGuid": "valve_guid",
+            "hydrantGuid": "hydrant_guid"
           }
         },
         "forceDemo": false
@@ -1260,7 +1266,10 @@
             "conditionScore": "condition_score",
             "defects": "defects",
             "notes": "notes",
-            "source": "source"
+            "source": "source",
+            "pipeGuid": "pipe_guid",
+            "valveGuid": "valve_guid",
+            "hydrantGuid": "hydrant_guid"
           },
           "workOrders": {
             "workorderId": "workorder_id",
@@ -1274,7 +1283,10 @@
             "dueOn": "due_on",
             "assignedTo": "assigned_to",
             "inspectionId": "inspection_id",
-            "description": "description"
+            "description": "description",
+            "pipeGuid": "pipe_guid",
+            "valveGuid": "valve_guid",
+            "hydrantGuid": "hydrant_guid"
           }
         },
         "forceDemo": false

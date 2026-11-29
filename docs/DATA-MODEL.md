@@ -2,7 +2,7 @@
 
 This document is a **contract**. App 2 (this repository) and App 3 (the field inspection app) use the same schema. Change it only with a version bump and a note in the change log at the end.
 
-**Schema version:** 1.0.0
+**Schema version:** 1.1.0
 **Spatial reference:** WGS 1984 Web Mercator (WKID 102100 / 3857) for hosted layers. Generator output is GeoJSON in WGS 84 (EPSG:4326).
 **Data:** synthetic data for demonstration. The network is generated along OpenStreetMap road centrelines in Al Malqa, Riyadh. It is not a real utility network. See [DATA-SOURCES.md](../DATA-SOURCES.md).
 
@@ -12,7 +12,7 @@ The machine-readable version of this contract is [`data/schema/schema.json`](../
 
 - Every layer and table has `OBJECTID` (esriFieldTypeOID) and `GlobalID` (esriFieldTypeGlobalID), created by ArcGIS Online.
 - `asset_id` is the human-readable key (for example `PIPE-000123`). It is unique per layer and stable across regenerations with the same seed and OSM snapshot.
-- Relationships use **GlobalIDs**: child records carry `asset_guid` (esriFieldTypeGUID) pointing to the parent's `GlobalID`. They also carry `asset_id` and `asset_type` as text, so records stay readable in tables, exports and Survey123.
+- Relationships use **GlobalIDs**. ArcGIS Online enforces every relationship class as a foreign key, so a table related to several layers needs one key field per origin layer: `Inspections` and `WorkOrders` carry `pipe_guid`, `valve_guid` and `hydrant_guid` (only the one matching the asset type is filled). `asset_guid` holds the same GlobalID whatever the type, for simple queries. Child records also carry `asset_id` and `asset_type` as text, so they stay readable in tables, exports and Survey123.
 - Dates are stored as esriFieldTypeDate (UTC). Date-only values use 00:00 UTC.
 - Coded values are stored as short text codes. The domains below list codes and labels.
 - Score fields are small integers, 1 to 5. Risk is 1 to 25.
@@ -122,6 +122,9 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 | Field | Type | Length | Public | Description |
 |---|---|---|---|---|
 | `inspection_id` | String | 24 | yes | `INS-000001` and up. New records: `INS-` + timestamp + random suffix |
+| `pipe_guid` | GUID | | yes | Pipe `GlobalID` when the asset is a pipe (relationship key) |
+| `valve_guid` | GUID | | yes | Valve `GlobalID` when the asset is a valve (relationship key) |
+| `hydrant_guid` | GUID | | yes | Hydrant `GlobalID` when the asset is a hydrant (relationship key) |
 | `asset_guid` | GUID | | yes | Parent asset `GlobalID` |
 | `asset_id` | String | 20 | yes | |
 | `asset_type` | String | 8 | yes | Domain `AssetType` |
@@ -137,6 +140,9 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 | Field | Type | Length | Public | Description |
 |---|---|---|---|---|
 | `workorder_id` | String | 24 | yes | `WO-000001` and up |
+| `pipe_guid` | GUID | | yes | Pipe `GlobalID` when the asset is a pipe (relationship key) |
+| `valve_guid` | GUID | | yes | Valve `GlobalID` when the asset is a valve (relationship key) |
+| `hydrant_guid` | GUID | | yes | Hydrant `GlobalID` when the asset is a hydrant (relationship key) |
 | `asset_guid` | GUID | | yes | Parent asset `GlobalID` |
 | `asset_id` | String | 20 | yes | |
 | `asset_type` | String | 8 | yes | |
@@ -151,17 +157,17 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 
 ## Relationship classes
 
-All are one-to-many, origin primary key `GlobalID`, destination foreign key `asset_guid`, composite = false.
+All are one-to-many, origin primary key `GlobalID`, composite = false.
 
-| Name | Origin | Destination |
-|---|---|---|
-| `Pipes_Inspections` | Pipes | Inspections |
-| `Valves_Inspections` | Valves | Inspections |
-| `Hydrants_Inspections` | Hydrants | Inspections |
-| `Pipes_WorkOrders` | Pipes | WorkOrders |
-| `Valves_WorkOrders` | Valves | WorkOrders |
-| `Hydrants_WorkOrders` | Hydrants | WorkOrders |
-| `Pipes_Breaks` | Pipes | BreakHistory |
+| Name | Origin | Destination | Destination key |
+|---|---|---|---|
+| `Pipes_Inspections` | Pipes | Inspections | `pipe_guid` |
+| `Valves_Inspections` | Valves | Inspections | `valve_guid` |
+| `Hydrants_Inspections` | Hydrants | Inspections | `hydrant_guid` |
+| `Pipes_WorkOrders` | Pipes | WorkOrders | `pipe_guid` |
+| `Valves_WorkOrders` | Valves | WorkOrders | `valve_guid` |
+| `Hydrants_WorkOrders` | Hydrants | WorkOrders | `hydrant_guid` |
+| `Pipes_Breaks` | Pipes | BreakHistory | `asset_guid` |
 
 The public view hides only the fields that name people or hold free text: `Inspections.inspector`, `Inspections.notes` and `WorkOrders.assigned_to`. Everything else stays visible because the web map's Arcade renderers and popups recalculate risk from the input fields (distances, pressure index), and the relationship key `asset_guid` must be readable for related records to show. The widgets query by `asset_id`, so they work even where a view does not return related records.
 
@@ -188,4 +194,5 @@ An inspection is **overdue** for an asset when `last_inspected_on` is older than
 
 ## Change log
 
+- 1.1.0 (2026-11-29): `pipe_guid`, `valve_guid`, `hydrant_guid` relationship keys on Inspections and WorkOrders (ArcGIS Online enforces relationships as foreign keys).
 - 1.0.0 (2026-11-29): first version.
