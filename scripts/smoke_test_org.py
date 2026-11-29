@@ -124,7 +124,7 @@ def main() -> None:
         base = args.app_url.rstrip("/")
         try:
             status, html = fetch(base + "/")
-            r.check("deployed app: index.html loads", status == 200 and "jimuConfig" in html, f"HTTP {status}")
+            r.check("deployed app: index.html loads", status == 200 and "jimu-core/init.js" in html, f"HTTP {status}")
             cdn = oc.cdn_path_from_index(html)
             if r.check("deployed app: cdn path found", bool(cdn), cdn or ""):
                 _, cfg = fetch(f"{base}/{cdn}/config.json")

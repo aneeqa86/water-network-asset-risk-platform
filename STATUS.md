@@ -20,13 +20,7 @@ Last updated 2026-11-29.
 
 ## Still manual for you
 
-1. **Create and deploy the Vercel project** from `deploy/site` (already built with this org's IDs; settings in [docs/DEPLOY.md](docs/DEPLOY.md), step 4).
-2. **Add the Vercel domain** as a redirect URI:
-   ```powershell
-   & 'C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\python.exe' scripts\build_experience.py --app-url https://<your-domain>
-   ```
-   (or add `<URL>` and `<URL>/` in the Application item > Settings > Registered app). The client ID does not change, so no repackage is needed.
-3. **Smoke test the deployed site:** `scripts\smoke_test_org.py --app-url https://<your-domain>`.
+1. Done 2026-11-29: deployed to https://water-network-asset-risk-platform.vercel.app with the Vercel CLI from `deploy/site`; redirect URIs added; `smoke_test_org.py --app-url` **74 passed, 0 failed**. Git pushes do not deploy (repo-root `vercel.json`).
 4. **Open the app in a browser once** and check each page. Nothing in this project has been rendered in a browser (see "Not verified").
 5. **Arabic review** by a native speaker: files listed in [docs/I18N.md](docs/I18N.md).
 6. **Optional:** add App 3's Survey123 form ID (`SURVEY123_FORM_ITEM_ID`), invite people to the two groups, build the Dashboard from [docs/DASHBOARD.md](docs/DASHBOARD.md), add media to the README.

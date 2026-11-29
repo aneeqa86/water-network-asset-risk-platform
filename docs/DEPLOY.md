@@ -62,6 +62,8 @@ From `deploy/site`:
 
 With the Vercel CLI, run `vercel deploy --prod` inside `deploy/site`, or upload the folder in the Vercel dashboard.
 
+Do not import the GitHub repo as the deploy source: `deploy/` (the Experience Builder runtime) is not in git, so the repo itself is not a deployable site. If the Vercel project is connected to the repo anyway, the repo-root `vercel.json` sets `git.deploymentEnabled: false`, so pushes never replace the production site.
+
 ### 5. Add the Vercel domain to the app (you)
 
 1. Note your production URL, for example `https://water-network-asset-risk-platform.vercel.app`.
