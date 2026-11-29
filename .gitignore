@@ -30,6 +30,7 @@ experience/out/
 # Raw and cached data
 data/raw/
 data/cache/
+data/out/
 
 # Python
 __pycache__/
