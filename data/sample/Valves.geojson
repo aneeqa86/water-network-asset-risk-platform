@@ -1,0 +1,762 @@
+{
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     46.5746533,
+     24.7761305
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{86D22D65-1BE8-5554-9CB4-EF5770A1426B}",
+    "asset_id": "VALV-000001",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 2000,
+    "last_inspected_on": 1712361600000,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000688",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5741423,
+     24.7773612
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{7784E6B2-2269-5D51-AB23-B47F0F3F2F28}",
+    "asset_id": "VALV-000002",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1991,
+    "last_inspected_on": 1712534400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-002262",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.574835,
+     24.7778793
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{313049A4-D63F-5313-9C5B-CF092D9C3AC8}",
+    "asset_id": "VALV-000003",
+    "condition_score": null,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1980,
+    "last_inspected_on": null,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004295",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5738405,
+     24.7778949
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{1379A3CB-AF44-58C1-AA3C-7BD06F4E0CC8}",
+    "asset_id": "VALV-000004",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1966,
+    "last_inspected_on": 1769817600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-002264",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5800463,
+     24.7781691
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{8BE83495-3719-5398-8CB6-DF6CA5AB5658}",
+    "asset_id": "VALV-000005",
+    "condition_score": 5,
+    "consequence_score": 3,
+    "diameter_mm": 300,
+    "install_year": 1967,
+    "last_inspected_on": 1790294400000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-002315",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 15,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.579232,
+     24.7786082
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{4AD7949E-58CA-5FEA-8EBE-2F592273D7C8}",
+    "asset_id": "VALV-000006",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1993,
+    "last_inspected_on": 1748908800000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004288",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5813955,
+     24.7786691
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{12F7EF9A-75A3-5383-96C2-D33FB96D7046}",
+    "asset_id": "VALV-000007",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1971,
+    "last_inspected_on": 1772150400000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-002313",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.587795,
+     24.7788184
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{5ADB578A-9053-5DBE-B492-5F95AA0A72E0}",
+    "asset_id": "VALV-000008",
+    "condition_score": 5,
+    "consequence_score": 3,
+    "diameter_mm": 300,
+    "install_year": 1967,
+    "last_inspected_on": 1709856000000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000481",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 15,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5873363,
+     24.7789559
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{C150A084-9E1E-533A-9BCE-7E3206856B3C}",
+    "asset_id": "VALV-000009",
+    "condition_score": 3,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1987,
+    "last_inspected_on": 1726790400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000482",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5729418,
+     24.779217
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{01A28D47-7EDB-5BDE-81A7-2F4BF57F5E0F}",
+    "asset_id": "VALV-000010",
+    "condition_score": 3,
+    "consequence_score": 3,
+    "diameter_mm": 300,
+    "install_year": 1994,
+    "last_inspected_on": 1770249600000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-001336",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 12,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5825243,
+     24.7795035
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{CD52FFD7-2F31-5F6B-8195-A70C6AA5AC12}",
+    "asset_id": "VALV-000011",
+    "condition_score": 3,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1993,
+    "last_inspected_on": 1789516800000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004283",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5799168,
+     24.7796948
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{098BF62F-915C-572C-87B4-407E6F362649}",
+    "asset_id": "VALV-000012",
+    "condition_score": 3,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1994,
+    "last_inspected_on": 1740614400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004292",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5726916,
+     24.779783
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{F534C561-EAC3-5A94-8D2B-7069B6893469}",
+    "asset_id": "VALV-000013",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1974,
+    "last_inspected_on": 1765411200000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004203",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "OUT_OF_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5838627,
+     24.7797788
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{032D50F8-6C10-516F-BD48-5A76778ABF28}",
+    "asset_id": "VALV-000014",
+    "condition_score": 5,
+    "consequence_score": 3,
+    "diameter_mm": 400,
+    "install_year": 1978,
+    "last_inspected_on": 1778716800000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-002373",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 15,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5907544,
+     24.7797873
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{D7BF8043-9AEC-563B-9FDD-05ECFD50FF40}",
+    "asset_id": "VALV-000015",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1979,
+    "last_inspected_on": 1761609600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004168",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5786934,
+     24.7798252
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{E49E7B50-3D87-5032-ABFD-77BEF22C2FE0}",
+    "asset_id": "VALV-000016",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1982,
+    "last_inspected_on": 1735862400000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "CLOSED",
+    "pipe_asset_id": "PIPE-004285",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5765723,
+     24.7801088
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{35B613F8-2B93-5713-B3C4-DA0DED1A69AF}",
+    "asset_id": "VALV-000017",
+    "condition_score": 5,
+    "consequence_score": 3,
+    "diameter_mm": 300,
+    "install_year": 1968,
+    "last_inspected_on": 1731369600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-001332",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 15,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5704994,
+     24.7801535
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{F667D8A2-50C9-552C-919C-EE6628CE5B41}",
+    "asset_id": "VALV-000018",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1968,
+    "last_inspected_on": 1759536000000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000012",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5955147,
+     24.7801912
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{4B600D48-1B57-5042-A0D0-81EBE14AF4B3}",
+    "asset_id": "VALV-000019",
+    "condition_score": 5,
+    "consequence_score": 3,
+    "diameter_mm": 300,
+    "install_year": 1990,
+    "last_inspected_on": 1762473600000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000470",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 12,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5977624,
+     24.7802238
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{1B1A8812-3495-5548-B79C-EEAB4DD65D5B}",
+    "asset_id": "VALV-000020",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1971,
+    "last_inspected_on": 1702512000000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000216",
+    "pressure_zone": "PZ-SE",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.574531,
+     24.7802356
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{BE0A67D2-DE45-5F2A-9CB1-BF36498F8004}",
+    "asset_id": "VALV-000021",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1986,
+    "last_inspected_on": 1791763200000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-002267",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5805881,
+     24.7803539
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{C5EC71C1-DD1E-554F-A5EB-D511F2662A8C}",
+    "asset_id": "VALV-000022",
+    "condition_score": 3,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1988,
+    "last_inspected_on": 1758326400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-003493",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5775201,
+     24.7803624
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{F0628684-3564-581E-9EDA-E71D406BCEBD}",
+    "asset_id": "VALV-000023",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1965,
+    "last_inspected_on": 1758758400000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-001331",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE",
+    "valve_type": "PRV"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5700376,
+     24.7806568
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{97963F2C-B277-50DF-8BD9-39BB5019C5CA}",
+    "asset_id": "VALV-000024",
+    "condition_score": null,
+    "consequence_score": 3,
+    "diameter_mm": 600,
+    "install_year": 1972,
+    "last_inspected_on": null,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-000028",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 9,
+    "status": "IN_SERVICE",
+    "valve_type": "BUTTERFLY"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5975271,
+     24.7806942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{229B66C9-EE59-5336-8B3B-E316BFA91FA6}",
+    "asset_id": "VALV-000025",
+    "condition_score": 3,
+    "consequence_score": 2,
+    "diameter_mm": 150,
+    "install_year": 1995,
+    "last_inspected_on": 1748822400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "normal_position": "OPEN",
+    "pipe_asset_id": "PIPE-004133",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE",
+    "valve_type": "GATE"
+   },
+   "type": "Feature"
+  }
+ ],
+ "metadata": {
+  "notice": "SYNTHETIC DATA FOR DEMONSTRATION. Generated along OpenStreetMap road centrelines (© OpenStreetMap contributors, ODbL 1.0). Not a real utility network.",
+  "osm_base": "2026-11-29T05:45:17Z",
+  "reference_date": "2026-11-29",
+  "risk_model_version": "1.0.0",
+  "seed": 20261129
+ },
+ "type": "FeatureCollection"
+}

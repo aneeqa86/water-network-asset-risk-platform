@@ -1,0 +1,38 @@
+{
+  "notice": "SYNTHETIC DATA FOR DEMONSTRATION. Generated along OpenStreetMap road centrelines (\u00a9 OpenStreetMap contributors, ODbL 1.0). Not a real utility network.",
+  "seed": 20261129,
+  "reference_date": "2026-11-29",
+  "risk_model_version": "1.0.0",
+  "osm_base": "2026-11-29T05:45:17Z",
+  "counts": {
+    "Pipes": 4415,
+    "Valves": 800,
+    "Hydrants": 400,
+    "CriticalFacilities": 24,
+    "PressureZones": 4,
+    "BreakHistory": 797,
+    "Inspections": 1721,
+    "WorkOrders": 612
+  },
+  "pipe_length_km": 357.0,
+  "risk_bands": {
+    "Pipes": {
+      "Critical": 2,
+      "High": 46,
+      "Low": 3452,
+      "Moderate": 915
+    },
+    "Valves": {
+      "High": 312,
+      "Low": 154,
+      "Moderate": 334
+    },
+    "Hydrants": {
+      "High": 96,
+      "Low": 137,
+      "Moderate": 167
+    }
+  },
+  "overdue_work_orders_at_reference_date": 154,
+  "sha256": "13309444d04880a85811688b23cf8b408d87f7eba8161504b941a83c48b34b14"
+}

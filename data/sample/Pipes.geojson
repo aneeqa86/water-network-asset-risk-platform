@@ -1,0 +1,1022 @@
+{
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5972501,
+      24.7801251
+     ],
+     [
+      46.5969165,
+      24.7801109
+     ],
+     [
+      46.5965661,
+      24.7800984
+     ],
+     [
+      46.5963587,
+      24.7800705
+     ],
+     [
+      46.5963375,
+      24.7800654
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{F59EA834-A9FB-51AF-BE22-930B32D8F33E}",
+    "asset_id": "PIPE-000001",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1965,
+    "last_inspected_on": null,
+    "length_m": 92.5,
+    "likelihood_score": 3,
+    "material": "CI",
+    "nearest_hospital_m": 642.1,
+    "nearest_school_m": 2031.7,
+    "pressure_index": 0.388,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "road_class": "secondary",
+    "status": "IN_SERVICE",
+    "street_name": null
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5963375,
+      24.7800654
+     ],
+     [
+      46.5961771,
+      24.7800266
+     ],
+     [
+      46.596023,
+      24.7799818
+     ],
+     [
+      46.5959117,
+      24.7799672
+     ],
+     [
+      46.5958326,
+      24.7799806
+     ],
+     [
+      46.5957601,
+      24.780011
+     ],
+     [
+      46.5956676,
+      24.7800743
+     ],
+     [
+      46.5955147,
+      24.7801912
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{8EE85B22-C09A-506F-A061-D3E64BD7A6B8}",
+    "asset_id": "PIPE-000002",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1987,
+    "last_inspected_on": null,
+    "length_m": 92.5,
+    "likelihood_score": 2,
+    "material": "PVC",
+    "nearest_hospital_m": 571.3,
+    "nearest_school_m": 2124.0,
+    "pressure_index": 0.419,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "secondary",
+    "status": "IN_SERVICE",
+    "street_name": null
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5730301,
+      24.7753714
+     ],
+     [
+      46.5728925,
+      24.7754115
+     ],
+     [
+      46.5727717,
+      24.7754507
+     ],
+     [
+      46.5726446,
+      24.7755723
+     ],
+     [
+      46.5725027,
+      24.7758415
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{7341E66C-A5D1-547D-90D5-8F33C1FE9329}",
+    "asset_id": "PIPE-000003",
+    "breaks_5y": 1,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1966,
+    "last_inspected_on": 1641772800000,
+    "length_m": 79.37,
+    "likelihood_score": 3,
+    "material": "CI",
+    "nearest_hospital_m": 1777.7,
+    "nearest_school_m": 1091.1,
+    "pressure_index": 0.475,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5725027,
+      24.7758415
+     ],
+     [
+      46.5722601,
+      24.7763015
+     ],
+     [
+      46.5721522,
+      24.7764802
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{76DE7928-B090-5E49-9C18-FA55BA6A5733}",
+    "asset_id": "PIPE-000004",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1978,
+    "last_inspected_on": null,
+    "length_m": 79.37,
+    "likelihood_score": 2,
+    "material": "AC",
+    "nearest_hospital_m": 1822.7,
+    "nearest_school_m": 1087.0,
+    "pressure_index": 0.575,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5721522,
+      24.7764802
+     ],
+     [
+      46.5721008,
+      24.7765954
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{A9FB5A7A-6F92-5B47-9E67-93A35C844BDB}",
+    "asset_id": "PIPE-000005",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1983,
+    "last_inspected_on": null,
+    "length_m": 13.82,
+    "likelihood_score": 2,
+    "material": "AC",
+    "nearest_hospital_m": 1844.7,
+    "nearest_school_m": 1087.0,
+    "pressure_index": 0.258,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5721008,
+      24.7765954
+     ],
+     [
+      46.5718682,
+      24.7771174
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{0A108B40-3CBB-5E64-92C6-77C5B6868003}",
+    "asset_id": "PIPE-000006",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1978,
+    "last_inspected_on": null,
+    "length_m": 62.61,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 1788.4,
+    "nearest_school_m": 1087.9,
+    "pressure_index": 0.442,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5718682,
+      24.7771174
+     ],
+     [
+      46.5715498,
+      24.7778052
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{2070A977-5047-52F2-B802-F05828DFD045}",
+    "asset_id": "PIPE-000007",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1982,
+    "last_inspected_on": null,
+    "length_m": 82.96,
+    "likelihood_score": 2,
+    "material": "CI",
+    "nearest_hospital_m": 1713.9,
+    "nearest_school_m": 1094.4,
+    "pressure_index": 0.507,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5715498,
+      24.7778052
+     ],
+     [
+      46.5712313,
+      24.778493
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{CB1EA789-393D-5897-BEAE-FAB41C1C67B8}",
+    "asset_id": "PIPE-000008",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1979,
+    "last_inspected_on": null,
+    "length_m": 82.96,
+    "likelihood_score": 2,
+    "material": "CI",
+    "nearest_hospital_m": 1640.3,
+    "nearest_school_m": 1107.3,
+    "pressure_index": 0.582,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5712313,
+      24.778493
+     ],
+     [
+      46.5711,
+      24.7787724
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{3A1C4993-5960-59B6-906E-5F713F43C5D1}",
+    "asset_id": "PIPE-000009",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1993,
+    "last_inspected_on": null,
+    "length_m": 33.78,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 1610.5,
+    "nearest_school_m": 1126.1,
+    "pressure_index": 0.45,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5711,
+      24.7787724
+     ],
+     [
+      46.5707792,
+      24.7794642
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{55B42073-265E-5638-9220-314616B4B165}",
+    "asset_id": "PIPE-000010",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1988,
+    "last_inspected_on": null,
+    "length_m": 83.46,
+    "likelihood_score": 2,
+    "material": "PVC",
+    "nearest_hospital_m": 1537.8,
+    "nearest_school_m": 1135.3,
+    "pressure_index": 0.505,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5707792,
+      24.7794642
+     ],
+     [
+      46.5704994,
+      24.7801535
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{4B100E41-F35C-5FFC-998D-28708A1DE668}",
+    "asset_id": "PIPE-000011",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1985,
+    "last_inspected_on": null,
+    "length_m": 81.69,
+    "likelihood_score": 2,
+    "material": "STL",
+    "nearest_hospital_m": 1469.7,
+    "nearest_school_m": 1162.2,
+    "pressure_index": 0.297,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5704994,
+      24.7801535
+     ],
+     [
+      46.570079,
+      24.7810641
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{D7AE7437-3991-56A2-9571-83C93C1DE478}",
+    "asset_id": "PIPE-000012",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1965,
+    "last_inspected_on": null,
+    "length_m": 109.79,
+    "likelihood_score": 3,
+    "material": "CI",
+    "nearest_hospital_m": 1377.8,
+    "nearest_school_m": 1196.9,
+    "pressure_index": 0.314,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.570079,
+      24.7810641
+     ],
+     [
+      46.5697145,
+      24.7819118
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{8A322E90-4666-5ADE-B266-21FE43A04FC4}",
+    "asset_id": "PIPE-000013",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1971,
+    "last_inspected_on": null,
+    "length_m": 101.19,
+    "likelihood_score": 3,
+    "material": "AC",
+    "nearest_hospital_m": 1297.0,
+    "nearest_school_m": 1246.3,
+    "pressure_index": 0.545,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5697145,
+      24.7819118
+     ],
+     [
+      46.5695051,
+      24.7823988
+     ],
+     [
+      46.5693354,
+      24.7827541
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{A55238C7-3785-557D-AF90-A5BF45A3DA5A}",
+    "asset_id": "PIPE-000014",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1987,
+    "last_inspected_on": null,
+    "length_m": 101.19,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 1218.3,
+    "nearest_school_m": 1300.6,
+    "pressure_index": 0.592,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5693354,
+      24.7827541
+     ],
+     [
+      46.569254,
+      24.7828992
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{F988AAD4-A0B8-5D36-A06B-1A287FCC2BF1}",
+    "asset_id": "PIPE-000015",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1971,
+    "last_inspected_on": null,
+    "length_m": 18.11,
+    "likelihood_score": 2,
+    "material": "CI",
+    "nearest_hospital_m": 1203.6,
+    "nearest_school_m": 1358.9,
+    "pressure_index": 0.362,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.569254,
+      24.7828992
+     ],
+     [
+      46.5689474,
+      24.7836892
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{B333F866-A8E9-5FD9-8F71-5121A0DF1A2A}",
+    "asset_id": "PIPE-000016",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1989,
+    "last_inspected_on": null,
+    "length_m": 93.14,
+    "likelihood_score": 2,
+    "material": "PVC",
+    "nearest_hospital_m": 1138.1,
+    "nearest_school_m": 1368.6,
+    "pressure_index": 0.42,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5689474,
+      24.7836892
+     ],
+     [
+      46.5686408,
+      24.7844792
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{80BEF353-F0FB-5852-AAFF-D8FD8B7E5161}",
+    "asset_id": "PIPE-000017",
+    "breaks_5y": 1,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1977,
+    "last_inspected_on": 1754784000000,
+    "length_m": 93.14,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 1076.6,
+    "nearest_school_m": 1430.8,
+    "pressure_index": 0.479,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5686408,
+      24.7844792
+     ],
+     [
+      46.5684741,
+      24.7849105
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{B8D680E0-C5AF-5752-9F3E-C9F5830D1118}",
+    "asset_id": "PIPE-000018",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1983,
+    "last_inspected_on": null,
+    "length_m": 50.83,
+    "likelihood_score": 2,
+    "material": "CI",
+    "nearest_hospital_m": 1045.1,
+    "nearest_school_m": 1496.2,
+    "pressure_index": 0.295,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5684741,
+      24.7849105
+     ],
+     [
+      46.5682869,
+      24.7855244
+     ],
+     [
+      46.5682712,
+      24.7855769
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{F5A3701D-A52A-580D-BC3E-C6D0614E2E12}",
+    "asset_id": "PIPE-000019",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1986,
+    "last_inspected_on": null,
+    "length_m": 76.88,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 1005.0,
+    "nearest_school_m": 1533.1,
+    "pressure_index": 0.291,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5682712,
+      24.7855769
+     ],
+     [
+      46.5680718,
+      24.7862441
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{71EC107F-9774-52CC-B667-1A8FA31F6382}",
+    "asset_id": "PIPE-000020",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1989,
+    "last_inspected_on": null,
+    "length_m": 76.88,
+    "likelihood_score": 2,
+    "material": "PVC",
+    "nearest_hospital_m": 969.5,
+    "nearest_school_m": 1593.7,
+    "pressure_index": 0.476,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5680718,
+      24.7862441
+     ],
+     [
+      46.5678571,
+      24.7869403
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{0D514A1A-D1BD-5B71-909B-78E1042BE700}",
+    "asset_id": "PIPE-000021",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "install_year": 1993,
+    "last_inspected_on": null,
+    "length_m": 80.39,
+    "likelihood_score": 2,
+    "material": "PVC",
+    "nearest_hospital_m": 937.2,
+    "nearest_school_m": 1655.8,
+    "pressure_index": 0.413,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5678571,
+      24.7869403
+     ],
+     [
+      46.5676424,
+      24.7876365
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{BE362CA1-7D5F-5FA8-BEEF-0E9921323297}",
+    "asset_id": "PIPE-000022",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 300,
+    "install_year": 1989,
+    "last_inspected_on": null,
+    "length_m": 80.39,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 910.9,
+    "nearest_school_m": 1721.7,
+    "pressure_index": 0.554,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5676424,
+      24.7876365
+     ],
+     [
+      46.5673472,
+      24.7887671
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{84E5C6E9-BE1C-55E6-B36C-E7BD060654C6}",
+    "asset_id": "PIPE-000023",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1988,
+    "last_inspected_on": null,
+    "length_m": 129.2,
+    "likelihood_score": 2,
+    "material": "DI",
+    "nearest_hospital_m": 887.5,
+    "nearest_school_m": 1788.8,
+    "pressure_index": 0.4,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5673472,
+      24.7887671
+     ],
+     [
+      46.5670521,
+      24.7898978
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{1F8147D3-F15A-505A-89D6-CBFD51FC8811}",
+    "asset_id": "PIPE-000024",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 300,
+    "install_year": 1982,
+    "last_inspected_on": null,
+    "length_m": 129.2,
+    "likelihood_score": 2,
+    "material": "AC",
+    "nearest_hospital_m": 882.1,
+    "nearest_school_m": 1901.4,
+    "pressure_index": 0.41,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     [
+      46.5670521,
+      24.7898978
+     ],
+     [
+      46.5667569,
+      24.7910284
+     ]
+    ],
+    "type": "LineString"
+   },
+   "properties": {
+    "GlobalID": "{12C8467A-F5BB-5F84-BD1D-CEF562A01E7B}",
+    "asset_id": "PIPE-000025",
+    "breaks_5y": 0,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "install_year": 1979,
+    "last_inspected_on": null,
+    "length_m": 129.2,
+    "likelihood_score": 2,
+    "material": "AC",
+    "nearest_hospital_m": 882.6,
+    "nearest_school_m": 2015.9,
+    "pressure_index": 0.401,
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "road_class": "tertiary",
+    "status": "IN_SERVICE",
+    "street_name": "King Khalid Branch Road"
+   },
+   "type": "Feature"
+  }
+ ],
+ "metadata": {
+  "notice": "SYNTHETIC DATA FOR DEMONSTRATION. Generated along OpenStreetMap road centrelines (© OpenStreetMap contributors, ODbL 1.0). Not a real utility network.",
+  "osm_base": "2026-11-29T05:45:17Z",
+  "reference_date": "2026-11-29",
+  "risk_model_version": "1.0.0",
+  "seed": 20261129
+ },
+ "type": "FeatureCollection"
+}

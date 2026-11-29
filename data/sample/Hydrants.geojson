@@ -1,0 +1,762 @@
+{
+ "features": [
+  {
+   "geometry": {
+    "coordinates": [
+     46.5719845,
+     24.7768564
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{E88881CE-F76F-56BC-B4B2-4E157E24A4BF}",
+    "asset_id": "HYDR-000001",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "flow_lps": 28.5,
+    "hydrant_type": "PILLAR",
+    "install_year": 1978,
+    "last_inspected_on": 1789948800000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000006",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5737285,
+     24.7772131
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{1230718B-7D47-5C88-8946-6EF15D874B75}",
+    "asset_id": "HYDR-000002",
+    "condition_score": 5,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 23.9,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1965,
+    "last_inspected_on": 1777593600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004301",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 5,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5789612,
+     24.7776448
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{875AD0F3-362F-5067-A358-15F9836871C8}",
+    "asset_id": "HYDR-000003",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 300,
+    "flow_lps": 32.9,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1968,
+    "last_inspected_on": 1755993600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000689",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5901716,
+     24.7779964
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{2984091E-65D6-5794-B579-AC5F8FC86FE5}",
+    "asset_id": "HYDR-000004",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "flow_lps": 16.9,
+    "hydrant_type": "PILLAR",
+    "install_year": 1972,
+    "last_inspected_on": 1772928000000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000478",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.572717,
+     24.7781589
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{BF3A942D-A5F8-5A8D-A914-397CE7471E38}",
+    "asset_id": "HYDR-000005",
+    "condition_score": 5,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 37.9,
+    "hydrant_type": "PILLAR",
+    "install_year": 1973,
+    "last_inspected_on": 1785888000000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004297",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 5,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5807209,
+     24.7784191
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{34B18B8D-3435-5423-98C5-8F41B24FE0CA}",
+    "asset_id": "HYDR-000006",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "flow_lps": 15.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1967,
+    "last_inspected_on": 1768694400000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-002314",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5937471,
+     24.7785426
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{BC6D1281-A69A-51BF-8B3F-2B782BF7B5F2}",
+    "asset_id": "HYDR-000007",
+    "condition_score": null,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "flow_lps": 12.2,
+    "hydrant_type": "PILLAR",
+    "install_year": 1980,
+    "last_inspected_on": null,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000212",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5783133,
+     24.7786213
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{84048BF2-83D6-5F93-A11A-2BC875BA1BFE}",
+    "asset_id": "HYDR-000008",
+    "condition_score": null,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "flow_lps": 37.7,
+    "hydrant_type": "PILLAR",
+    "install_year": 1972,
+    "last_inspected_on": null,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004412",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 6,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5709396,
+     24.7791183
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{949AE621-6513-559B-995F-1F05AD45CE1B}",
+    "asset_id": "HYDR-000009",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "flow_lps": 12.2,
+    "hydrant_type": "PILLAR",
+    "install_year": 1988,
+    "last_inspected_on": 1749340800000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000010",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5908134,
+     24.7792691
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{DCA62BC3-DF53-5D38-9E2E-F80D2C4B501A}",
+    "asset_id": "HYDR-000010",
+    "condition_score": 4,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 31.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1980,
+    "last_inspected_on": 1785196800000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-001273",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5721093,
+     24.7794258
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{E9F8642A-B562-5A41-87B9-BA7847A3317A}",
+    "asset_id": "HYDR-000011",
+    "condition_score": 5,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 16.3,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1972,
+    "last_inspected_on": 1773446400000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004201",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 5,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.574659,
+     24.7799467
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{57F56D85-AC3F-55B7-B628-9434E6933B37}",
+    "asset_id": "HYDR-000012",
+    "condition_score": null,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 25.6,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1984,
+    "last_inspected_on": null,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-002268",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 3,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5882089,
+     24.7799575
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{2F24BAC5-4854-564C-9B0C-15922488FB04}",
+    "asset_id": "HYDR-000013",
+    "condition_score": 3,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 18.0,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1993,
+    "last_inspected_on": 1748995200000,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-001366",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 3,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5792079,
+     24.7799688
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{CACFE33D-2D8B-5710-B7D0-B5F240359DD0}",
+    "asset_id": "HYDR-000014",
+    "condition_score": 3,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 34.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1995,
+    "last_inspected_on": 1784160000000,
+    "likelihood_score": 3,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004286",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 3,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.576126,
+     24.7799961
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{E7264500-E527-5D63-B802-1343E02ADB7B}",
+    "asset_id": "HYDR-000015",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 300,
+    "flow_lps": 22.5,
+    "hydrant_type": "PILLAR",
+    "install_year": 1968,
+    "last_inspected_on": 1770249600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-001332",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.580681,
+     24.7801559
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{C95255AD-9BB1-5870-AD94-263408C7FAD0}",
+    "asset_id": "HYDR-000016",
+    "condition_score": 4,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 15.9,
+    "hydrant_type": "PILLAR",
+    "install_year": 1988,
+    "last_inspected_on": 1788998400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-003493",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5742448,
+     24.7808814
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{B79AF4ED-DBB7-52D6-8B49-45D5EDEE4A80}",
+    "asset_id": "HYDR-000017",
+    "condition_score": 5,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 25.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1986,
+    "last_inspected_on": 1763251200000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-002266",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 5,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5773114,
+     24.780942
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{ABBCD4C9-7DDF-5637-9E11-F58B83F303BA}",
+    "asset_id": "HYDR-000018",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 200,
+    "flow_lps": 29.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1976,
+    "last_inspected_on": 1787097600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-002278",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5761943,
+     24.7810679
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{177C10CF-0911-5522-94A5-52E2D876CC78}",
+    "asset_id": "HYDR-000019",
+    "condition_score": 5,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 20.9,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1995,
+    "last_inspected_on": 1771977600000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004214",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "status": "OUT_OF_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5807967,
+     24.7811778
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{501288BC-E3EE-5908-A1A0-71485BB59A91}",
+    "asset_id": "HYDR-000020",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "flow_lps": 22.1,
+    "hydrant_type": "PILLAR",
+    "install_year": 1985,
+    "last_inspected_on": 1788652800000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-001328",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5839145,
+     24.7811996
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{B0BFA0F9-55EB-57B8-AC15-A45F9E3756BC}",
+    "asset_id": "HYDR-000021",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 250,
+    "flow_lps": 30.5,
+    "hydrant_type": "PILLAR",
+    "install_year": 1984,
+    "last_inspected_on": 1767571200000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-001313",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5941508,
+     24.781292
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{31D413C2-FF69-577F-99B4-0D6BF8E601C6}",
+    "asset_id": "HYDR-000022",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 400,
+    "flow_lps": 14.2,
+    "hydrant_type": "UNDERGROUND",
+    "install_year": 1981,
+    "last_inspected_on": 1769558400000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000239",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Moderate",
+    "risk_model_version": "1.0.0",
+    "risk_score": 8,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5795987,
+     24.7814907
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{A2B1B040-3459-5DBD-8548-F3252898EAB9}",
+    "asset_id": "HYDR-000023",
+    "condition_score": 4,
+    "consequence_score": 1,
+    "diameter_mm": 150,
+    "flow_lps": 20.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1990,
+    "last_inspected_on": 1773705600000,
+    "likelihood_score": 4,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-004270",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "Low",
+    "risk_model_version": "1.0.0",
+    "risk_score": 4,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.6012874,
+     24.7816328
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{A95DCD44-435D-5351-AC7F-E809BB846A19}",
+    "asset_id": "HYDR-000024",
+    "condition_score": 5,
+    "consequence_score": 2,
+    "diameter_mm": 300,
+    "flow_lps": 30.8,
+    "hydrant_type": "PILLAR",
+    "install_year": 1970,
+    "last_inspected_on": 1788393600000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000492",
+    "pressure_zone": "PZ-SE",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": {
+    "coordinates": [
+     46.5694052,
+     24.7820482
+    ],
+    "type": "Point"
+   },
+   "properties": {
+    "GlobalID": "{C1FFFBA2-6AE8-57F3-94EF-0BA29221262B}",
+    "asset_id": "HYDR-000025",
+    "condition_score": 4,
+    "consequence_score": 2,
+    "diameter_mm": 450,
+    "flow_lps": 13.1,
+    "hydrant_type": "PILLAR",
+    "install_year": 1976,
+    "last_inspected_on": 1769040000000,
+    "likelihood_score": 5,
+    "nearest_hospital_m": Infinity,
+    "nearest_school_m": Infinity,
+    "pipe_asset_id": "PIPE-000029",
+    "pressure_zone": "PZ-SW",
+    "risk_band": "High",
+    "risk_model_version": "1.0.0",
+    "risk_score": 10,
+    "status": "IN_SERVICE"
+   },
+   "type": "Feature"
+  }
+ ],
+ "metadata": {
+  "notice": "SYNTHETIC DATA FOR DEMONSTRATION. Generated along OpenStreetMap road centrelines (© OpenStreetMap contributors, ODbL 1.0). Not a real utility network.",
+  "osm_base": "2026-11-29T05:45:17Z",
+  "reference_date": "2026-11-29",
+  "risk_model_version": "1.0.0",
+  "seed": 20261129
+ },
+ "type": "FeatureCollection"
+}

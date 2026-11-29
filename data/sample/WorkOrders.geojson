@@ -1,0 +1,462 @@
+{
+ "features": [
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{4B8BC682-2067-5B3F-9406-914BDC64133F}",
+    "asset_id": "HYDR-000109",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew North 2",
+    "created_on": 1749340800000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1751932800000,
+    "inspection_id": "INS-000991",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000001"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{614AF01B-41C5-5070-9AEC-496EEF0EDE67}",
+    "asset_id": "VALV-000776",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew North 1",
+    "created_on": 1749427200000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1752019200000,
+    "inspection_id": "INS-000993",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000002"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{E12895A3-ABB9-5DFE-BD70-8124686B30A4}",
+    "asset_id": "PIPE-000056",
+    "asset_type": "PIPE",
+    "assigned_to": "Crew South 2",
+    "created_on": 1749513600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1750118400000,
+    "inspection_id": "INS-000992",
+    "priority": "P2",
+    "status": "CANCELLED",
+    "type": "REPAIR",
+    "workorder_id": "WO-000003"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{51E1AD11-47EC-5E52-A682-8C21E9EFEB5A}",
+    "asset_id": "VALV-000278",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew South 2",
+    "created_on": 1749513600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1749600000000,
+    "inspection_id": "INS-000996",
+    "priority": "P1",
+    "status": "ON_HOLD",
+    "type": "REPAIR",
+    "workorder_id": "WO-000004"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{949AE621-6513-559B-995F-1F05AD45CE1B}",
+    "asset_id": "HYDR-000009",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew North 2",
+    "created_on": 1749600000000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1752192000000,
+    "inspection_id": "INS-000995",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000005"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{1C99520E-4595-5BD2-ACB0-43CB1CC1EA79}",
+    "asset_id": "HYDR-000184",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Hydrant Team",
+    "created_on": 1749945600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1750550400000,
+    "inspection_id": "INS-000999",
+    "priority": "P2",
+    "status": "ON_HOLD",
+    "type": "REPAIR",
+    "workorder_id": "WO-000006"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{8E1FA48E-E103-5E9E-ADAE-269673BC6FB2}",
+    "asset_id": "VALV-000184",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew South 1",
+    "created_on": 1750032000000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1752624000000,
+    "inspection_id": "INS-001000",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000007"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{5FD5BEFF-D9D8-5C78-899E-0C3D5FB8F89B}",
+    "asset_id": "HYDR-000335",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew North 2",
+    "created_on": 1750723200000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753315200000,
+    "inspection_id": "INS-001005",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000008"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{95434981-F01F-5E86-935E-317EDC202DBB}",
+    "asset_id": "VALV-000256",
+    "asset_type": "VALVE",
+    "assigned_to": "Valve Team",
+    "created_on": 1750723200000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1751328000000,
+    "inspection_id": "INS-001004",
+    "priority": "P2",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000009"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{9C9D60E0-53E6-501A-81D6-0C5C60ED1051}",
+    "asset_id": "VALV-000360",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew North 2",
+    "created_on": 1750723200000,
+    "description": "Replace asset, condition very poor.",
+    "due_on": 1751328000000,
+    "inspection_id": "INS-001002",
+    "priority": "P2",
+    "status": "DONE",
+    "type": "REPLACE",
+    "workorder_id": "WO-000010"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{E5E85D4C-263B-52A5-9DB6-B4BCB1831D60}",
+    "asset_id": "HYDR-000094",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Valve Team",
+    "created_on": 1750809600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753401600000,
+    "inspection_id": "INS-001003",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000011"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{8C8BCD7F-D089-50F6-A439-3B6F4C493C58}",
+    "asset_id": "VALV-000134",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew North 2",
+    "created_on": 1751155200000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753747200000,
+    "inspection_id": "INS-001006",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000012"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{0D30CEE6-4967-56DF-BAED-3E17FF0AE40D}",
+    "asset_id": "VALV-000230",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew North 1",
+    "created_on": 1751155200000,
+    "description": "Replace asset, condition very poor.",
+    "due_on": 1751760000000,
+    "inspection_id": "INS-001011",
+    "priority": "P2",
+    "status": "DONE",
+    "type": "REPLACE",
+    "workorder_id": "WO-000013"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{D09D4040-5F6F-568E-9C3B-53DD8B662F5B}",
+    "asset_id": "HYDR-000296",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Hydrant Team",
+    "created_on": 1751241600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753833600000,
+    "inspection_id": "INS-001007",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000014"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{364F56E5-26EC-5E33-8E53-3DA7C57027C9}",
+    "asset_id": "VALV-000131",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew North 1",
+    "created_on": 1751241600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753833600000,
+    "inspection_id": "INS-001008",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000015"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{55D22B55-E627-5ABF-9883-9A23D69E3A27}",
+    "asset_id": "VALV-000550",
+    "asset_type": "VALVE",
+    "assigned_to": "Valve Team",
+    "created_on": 1751241600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753833600000,
+    "inspection_id": "INS-001012",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000016"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{858946BA-8B65-579A-A072-8CA501147CB1}",
+    "asset_id": "VALV-000228",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew South 2",
+    "created_on": 1751328000000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1753920000000,
+    "inspection_id": "INS-001017",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000017"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{9C94369F-A443-5A08-9624-DACEC920DFF1}",
+    "asset_id": "HYDR-000152",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew North 1",
+    "created_on": 1751414400000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1751500800000,
+    "inspection_id": "INS-001013",
+    "priority": "P1",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000018"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{05CF2139-C655-57A2-9570-7A30CA2D34B8}",
+    "asset_id": "VALV-000446",
+    "asset_type": "VALVE",
+    "assigned_to": "Valve Team",
+    "created_on": 1751414400000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1754006400000,
+    "inspection_id": "INS-001015",
+    "priority": "P3",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000019"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{214E3477-E7A6-57B9-8377-0DF5139C349C}",
+    "asset_id": "HYDR-000080",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew South 2",
+    "created_on": 1751500800000,
+    "description": "Replace asset, condition very poor.",
+    "due_on": 1752105600000,
+    "inspection_id": "INS-001010",
+    "priority": "P2",
+    "status": "DONE",
+    "type": "REPLACE",
+    "workorder_id": "WO-000020"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{6C885506-8A3A-555B-A254-6FD09C732487}",
+    "asset_id": "HYDR-000093",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew South 2",
+    "created_on": 1751673600000,
+    "description": "Replace asset, condition very poor.",
+    "due_on": 1752278400000,
+    "inspection_id": "INS-001018",
+    "priority": "P2",
+    "status": "DONE",
+    "type": "REPLACE",
+    "workorder_id": "WO-000021"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{F323644A-B448-5DA7-82B9-E13063307098}",
+    "asset_id": "VALV-000132",
+    "asset_type": "VALVE",
+    "assigned_to": "Crew South 1",
+    "created_on": 1751673600000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1751760000000,
+    "inspection_id": "INS-001020",
+    "priority": "P1",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000022"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{92564F62-451B-5F5B-945C-6816BCAB6D5A}",
+    "asset_id": "HYDR-000048",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Valve Team",
+    "created_on": 1751760000000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1754352000000,
+    "inspection_id": "INS-001025",
+    "priority": "P3",
+    "status": "CANCELLED",
+    "type": "REPAIR",
+    "workorder_id": "WO-000023"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{28467278-EAF5-51C6-B189-48221900EAB6}",
+    "asset_id": "HYDR-000099",
+    "asset_type": "HYDRANT",
+    "assigned_to": "Crew South 2",
+    "created_on": 1751760000000,
+    "description": "Repair defects found at inspection.",
+    "due_on": 1752364800000,
+    "inspection_id": "INS-001022",
+    "priority": "P2",
+    "status": "DONE",
+    "type": "REPAIR",
+    "workorder_id": "WO-000024"
+   },
+   "type": "Feature"
+  },
+  {
+   "geometry": null,
+   "properties": {
+    "asset_guid": "{37D87ED0-4636-541B-947E-8D85910D939F}",
+    "asset_id": "VALV-000239",
+    "asset_type": "VALVE",
+    "assigned_to": "Valve Team",
+    "created_on": 1751846400000,
+    "description": "Replace asset, condition very poor.",
+    "due_on": 1751932800000,
+    "inspection_id": "INS-001028",
+    "priority": "P1",
+    "status": "DONE",
+    "type": "REPLACE",
+    "workorder_id": "WO-000025"
+   },
+   "type": "Feature"
+  }
+ ],
+ "metadata": {
+  "notice": "SYNTHETIC DATA FOR DEMONSTRATION. Generated along OpenStreetMap road centrelines (© OpenStreetMap contributors, ODbL 1.0). Not a real utility network.",
+  "osm_base": "2026-11-29T05:45:17Z",
+  "reference_date": "2026-11-29",
+  "risk_model_version": "1.0.0",
+  "seed": 20261129
+ },
+ "type": "FeatureCollection"
+}

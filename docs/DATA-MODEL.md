@@ -21,14 +21,14 @@ The machine-readable version of this contract is [`data/schema/schema.json`](../
 
 | # | Name (service layer) | Geometry | Approx. count | Editable layer | Public view |
 |---|---|---|---|---|---|
-| 0 | `Pipes` | Polyline | 3,000 to 5,000 | yes | yes (subset of fields) |
+| 0 | `Pipes` | Polyline | about 4,400 (cap 5,000) | yes | yes (subset of fields) |
 | 1 | `Valves` | Point | about 800 | yes | yes (subset of fields) |
 | 2 | `Hydrants` | Point | about 400 | yes | yes (subset of fields) |
-| 3 | `CriticalFacilities` | Point | from OSM | read-only | yes |
+| 3 | `CriticalFacilities` | Point | 24 (from OSM) | read-only | yes |
 | 4 | `PressureZones` | Polygon | 4 | read-only | yes |
-| 5 | `BreakHistory` | Table | about 600 | yes | yes (subset of fields) |
-| 6 | `Inspections` | Table | about 1,500 | yes | yes (subset of fields) |
-| 7 | `WorkOrders` | Table | about 400 | yes | yes (subset of fields) |
+| 5 | `BreakHistory` | Table | about 800 | yes | yes (subset of fields) |
+| 6 | `Inspections` | Table | about 1,700 | yes | yes (subset of fields) |
+| 7 | `WorkOrders` | Table | about 600 | yes | yes (subset of fields) |
 
 "Public view" means a hosted feature layer view, query only, shared with everyone. "Editable layer" means the source hosted feature layer, shared only with the inspector and supervisor groups. See [ROLES.md](ROLES.md).
 
