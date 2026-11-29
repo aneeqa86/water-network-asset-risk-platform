@@ -1,0 +1,5 @@
+packages:
+  - "."
+allowBuilds:
+  # Usage telemetry pulled in by @arcgis/core's dependencies. Not needed; keep it off.
+  "@vaadin/vaadin-usage-statistics": false

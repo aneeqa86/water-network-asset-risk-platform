@@ -1,0 +1,48 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Esri Experience Builder Developer Edition runtime (Esri licence, not redistributable)
+experience-builder/
+
+# Builds and packaged downloads
+dist/
+build/
+deploy/
+*.zip
+coverage/
+*.tsbuildinfo
+
+# Secrets and environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+credentials*.json
+secrets*.json
+.arcgis/
+
+# Generated per-org content IDs (written by scripts/publish_content.py)
+content-manifest.json
+experience/out/
+
+# Raw and cached data
+data/raw/
+data/cache/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log

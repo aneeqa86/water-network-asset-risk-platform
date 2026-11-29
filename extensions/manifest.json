@@ -1,0 +1,7 @@
+{
+  "name": "water-network-asset-risk-platform",
+  "type": "exb-web-extension-repo",
+  "description": "Custom widgets for the Water Network Asset Risk Platform: Risk Matrix, Work Orders and Network Live (simulated telemetry).",
+  "copyright": "Copyright (c) 2026 Aneeqa Abrar",
+  "license": "https://opensource.org/licenses/MIT"
+}

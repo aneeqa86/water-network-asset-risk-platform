@@ -1,0 +1,23 @@
+{
+  "$comment": "Type-checks the framework-free shared logic and its tests. Widget code that imports jimu-* is type-checked by the Developer Edition (pnpm exb:tscheck).",
+  "compilerOptions": {
+    "target": "ES2022",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "resolveJsonModule": true,
+    "esModuleInterop": true,
+    "skipLibCheck": true,
+    "noEmit": true,
+    "types": ["node"]
+  },
+  "include": [
+    "extensions/widgets/shared-code/lib/**/*.ts",
+    "extensions/widgets/*/src/lib/**/*.ts",
+    "tests/**/*.ts"
+  ]
+}

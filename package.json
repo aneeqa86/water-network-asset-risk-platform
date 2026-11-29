@@ -1,0 +1,39 @@
+{
+  "name": "water-network-asset-risk-platform",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Water network asset risk platform: ArcGIS Experience Builder Developer Edition custom widgets, data generator and portability scripts. Synthetic data for demonstration.",
+  "license": "MIT",
+  "author": "Aneeqa Abrar",
+  "type": "module",
+  "packageManager": "pnpm@11.9.0",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "setup": "node scripts/setup-dev-edition.mjs",
+    "sync": "node scripts/sync-extensions.mjs",
+    "codegen": "node scripts/codegen.mjs",
+    "check:ids": "node scripts/check-hardcoded-ids.mjs",
+    "lint": "eslint .",
+    "typecheck": "tsc -p tsconfig.json --noEmit",
+    "test": "vitest run",
+    "exb:tscheck": "node scripts/exb.mjs tscheck",
+    "exb:lint": "node scripts/exb.mjs lint",
+    "exb:test": "node scripts/exb.mjs test",
+    "exb:build": "node scripts/exb.mjs build",
+    "package:download": "node scripts/package-download.mjs",
+    "verify": "pnpm check:ids && pnpm lint && pnpm typecheck && pnpm test"
+  },
+  "devDependencies": {
+    "@arcgis/core": "5.1.1",
+    "@eslint/js": "^9.39.0",
+    "@types/node": "^24.10.0",
+    "eslint": "^9.39.0",
+    "globals": "^16.5.0",
+    "happy-dom": "^20.0.0",
+    "typescript": "~5.9.3",
+    "typescript-eslint": "^8.48.0",
+    "vitest": "^4.0.0"
+  }
+}

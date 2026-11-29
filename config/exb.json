@@ -1,0 +1,12 @@
+{
+  "$comment": "Experience Builder Developer Edition pin. setup-dev-edition downloads this version from Esri into installFolder (git-ignored).",
+  "version": "1.21",
+  "exbVersion": "1.21.0",
+  "jsapiVersion": "5.1",
+  "recommendedNode": "24",
+  "minimumNode": "22",
+  "pnpmVersion": "11.9.0",
+  "installFolder": "experience-builder",
+  "downloadApi": "https://downloads.arcgis.com/dms/rest/download/secured/arcgis-experience-builder-{version}.zip?f=json&folder=software%2FExperienceBuilder%2F{version}",
+  "removeSampleWidgets": ["simple"]
+}
