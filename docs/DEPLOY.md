@@ -24,7 +24,7 @@ pnpm install
 pnpm exb:setup
 ```
 
-This downloads Experience Builder 1.21 from Esri into `experience-builder/` (git-ignored), runs `pnpm ci` in `server` and `client`, and copies the widgets into `client/your-extensions`.
+This downloads Experience Builder 1.21 from Esri into `experience-builder/` (git-ignored), runs `pnpm ci` in `server` and `client`, and copies the widgets into `client/your-extensions`. pnpm's package store is kept inside the project at `.pnpm-store/` (git-ignored): `storeDir` in `pnpm-workspace.yaml` for the repo, and `pnpm_config_store_dir` set by the setup script for the Developer Edition installs. Nothing is written to the drive root.
 
 ### 2. Register the app and build the experience
 

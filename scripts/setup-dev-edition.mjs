@@ -32,9 +32,13 @@ if (String(nodeMajor) !== exbConfig.recommendedNode) {
   log(`note: Node ${process.versions.node}. Esri recommends Node ${exbConfig.recommendedNode} for ${exbConfig.version}.`)
 }
 
+// pnpm 11 reads pnpm_config_*; older releases read npm_config_*. Set both.
+const STORE = path.join(repoRoot, '.pnpm-store')
+
 function run (cmd, cwd) {
   log(`${cmd}   (in "${path.relative(repoRoot, cwd) || '.'}")`)
-  execSync(cmd, { cwd, stdio: 'inherit', shell: true })
+  // The Developer Edition client and server are their own pnpm workspaces, so pin their store to this repo's folder too.
+  execSync(cmd, { cwd, stdio: 'inherit', shell: true, env: { ...process.env, pnpm_config_store_dir: STORE, npm_config_store_dir: STORE } })
 }
 
 async function download (target) {
@@ -89,6 +93,7 @@ async function main () {
     } catch {
       fail(`pnpm not found. Install it with: npm i -g pnpm@${exbConfig.pnpmVersion}`)
     }
+    log(`pnpm store: "${STORE}"`)
     run('pnpm ci', exbServer)
     run('pnpm ci', exbClient)
   }
