@@ -1,0 +1,116 @@
+// Pipes popup: risk summary with the factors behind it.
+// Profile: popup. Returns a dictionary for an Arcade popup content element ("text" type).
+// <config>
+// Generated from config/risk-model.json by `pnpm codegen`. Do not edit inside this block.
+var CFG = {"version":"1.0.0","assessmentYear":2026,"pipe":{"expectedLifeYears":{"CI":80,"DI":100,"AC":70,"STL":60,"PVC":80,"HDPE":100},"defaultExpectedLifeYears":75,"ageRatioBreaks":[0.25,0.5,0.75,1],"breakCountBreaks":[1,2,3,5],"pressureIndexBreaks":[0.2,0.4,0.6,0.8],"likelihoodWeights":{"age":50,"breaks":35,"pressure":15},"diameterBreaksMm":[150,200,300,450],"consequenceWeights":{"diameter":40,"facility":35,"road":25}},"facility":{"hospital":[{"maxDistanceM":100,"score":5},{"maxDistanceM":250,"score":4},{"maxDistanceM":500,"score":3}],"school":[{"maxDistanceM":100,"score":4},{"maxDistanceM":250,"score":3},{"maxDistanceM":500,"score":2}]},"roadClassScores":{"motorway":5,"trunk":5,"primary":4,"secondary":3,"tertiary":2,"residential":1,"service":1,"other":1},"pointAssets":{"VALVE":{"expectedLifeYears":40,"likelihoodWeights":{"age":60,"condition":40},"consequenceWeights":{"diameter":60,"facility":40}},"HYDRANT":{"expectedLifeYears":50,"likelihoodWeights":{"age":50,"condition":50},"consequenceWeights":{"diameter":30,"facility":70}}},"bands":{"thresholds":{"Moderate":5,"High":10,"Critical":16},"colors":{"Low":"#2e7d32","Moderate":"#f9a825","High":"#ef6c00","Critical":"#c62828"}},"telemetry":{"alertLikelihoodBump":1},"inspectionIntervalYears":{"PIPE":5,"VALVE":2,"HYDRANT":1}};
+// </config>
+// <zone-bumps>
+var ZONE_BUMPS = {};
+// </zone-bumps>
+// <functions>
+// Copied from arcade/lib/risk-functions.arcade by `pnpm codegen`. Edit that file, not this block.
+function clampScore(n) {
+  return Min(5, Max(1, n));
+}
+
+function scoreByBreaks(v, breaks) {
+  if (IsEmpty(v)) { return 1; }
+  var s = 1;
+  for (var i in breaks) {
+    if (v >= breaks[i]) { s += 1; }
+  }
+  return s;
+}
+
+function weighted2(w1, s1, w2, s2) {
+  return clampScore(Floor((w1 * s1 + w2 * s2 + 50) / 100));
+}
+
+function weighted3(w1, s1, w2, s2, w3, s3) {
+  return clampScore(Floor((w1 * s1 + w2 * s2 + w3 * s3 + 50) / 100));
+}
+
+function distanceScore(d, table) {
+  if (IsEmpty(d)) { return 1; }
+  var best = 1;
+  for (var i in table) {
+    var row = table[i];
+    if (d <= row.maxDistanceM && row.score > best) { best = row.score; }
+  }
+  return best;
+}
+
+function facilityScore(hospitalM, schoolM) {
+  return Max(distanceScore(hospitalM, CFG.facility.hospital), distanceScore(schoolM, CFG.facility.school));
+}
+
+function ageRatio(installYear, life) {
+  if (IsEmpty(installYear) || IsEmpty(life) || life == 0) { return null; }
+  return Max(0, CFG.assessmentYear - installYear) / life;
+}
+
+function roadScore(roadClass) {
+  var scores = CFG.roadClassScores;
+  if (!IsEmpty(roadClass) && HasKey(scores, roadClass)) { return scores[roadClass]; }
+  return scores.other;
+}
+
+function pipeLikelihood(material, installYear, breaks5y, pressureIndex) {
+  var lifes = CFG.pipe.expectedLifeYears;
+  var life = CFG.pipe.defaultExpectedLifeYears;
+  if (!IsEmpty(material) && HasKey(lifes, material)) { life = lifes[material]; }
+  var a = scoreByBreaks(ageRatio(installYear, life), CFG.pipe.ageRatioBreaks);
+  var b = scoreByBreaks(DefaultValue(breaks5y, 0), CFG.pipe.breakCountBreaks);
+  var p = scoreByBreaks(DefaultValue(pressureIndex, 0), CFG.pipe.pressureIndexBreaks);
+  var w = CFG.pipe.likelihoodWeights;
+  return weighted3(w.age, a, w.breaks, b, w.pressure, p);
+}
+
+function pipeConsequence(diameterMm, hospitalM, schoolM, roadClass) {
+  var d = scoreByBreaks(diameterMm, CFG.pipe.diameterBreaksMm);
+  var f = facilityScore(hospitalM, schoolM);
+  var r = roadScore(roadClass);
+  var w = CFG.pipe.consequenceWeights;
+  return weighted3(w.diameter, d, w.facility, f, w.road, r);
+}
+
+function pointLikelihood(assetType, installYear, conditionScore) {
+  var m = CFG.pointAssets[assetType];
+  var a = scoreByBreaks(ageRatio(installYear, m.expectedLifeYears), CFG.pipe.ageRatioBreaks);
+  var c = clampScore(DefaultValue(conditionScore, 1));
+  return weighted2(m.likelihoodWeights.age, a, m.likelihoodWeights.condition, c);
+}
+
+function pointConsequence(assetType, diameterMm, hospitalM, schoolM) {
+  var m = CFG.pointAssets[assetType];
+  var d = scoreByBreaks(diameterMm, CFG.pipe.diameterBreaksMm);
+  var f = facilityScore(hospitalM, schoolM);
+  return weighted2(m.consequenceWeights.diameter, d, m.consequenceWeights.facility, f);
+}
+
+function riskBand(risk) {
+  var t = CFG.bands.thresholds;
+  if (risk >= t.Critical) { return "Critical"; }
+  if (risk >= t.High) { return "High"; }
+  if (risk >= t.Moderate) { return "Moderate"; }
+  return "Low";
+}
+
+function zoneBump(zone) {
+  if (!IsEmpty(zone) && HasKey(ZONE_BUMPS, zone)) { return ZONE_BUMPS[zone]; }
+  return 0;
+}
+// </functions>
+var l = pipeLikelihood($feature.material, $feature.install_year, $feature.breaks_5y, $feature.pressure_index);
+var c = pipeConsequence($feature.diameter_mm, $feature.nearest_hospital_m, $feature.nearest_school_m, $feature.road_class);
+var r = l * c;
+var band = riskBand(r);
+var colors = CFG.bands.colors;
+var age = CFG.assessmentYear - $feature.install_year;
+var txt = "<p><b style='color:" + colors[band] + "'>" + band + " risk</b> (" + r + " of 25)</p>" +
+  "<p>Likelihood " + l + " of 5: age " + age + " years, " + DefaultValue($feature.breaks_5y, 0) + " breaks in 5 years, simulated pressure index " + Text(DefaultValue($feature.pressure_index, 0), "0.00") + ".</p>" +
+  "<p>Consequence " + c + " of 5: " + $feature.diameter_mm + " mm, under a " + DefaultValue($feature.road_class, "other") + " road" +
+  IIf(!IsEmpty($feature.nearest_hospital_m) && $feature.nearest_hospital_m <= 500, ", " + Round($feature.nearest_hospital_m, 0) + " m from a hospital", "") +
+  IIf(!IsEmpty($feature.nearest_school_m) && $feature.nearest_school_m <= 500, ", " + Round($feature.nearest_school_m, 0) + " m from a school", "") + ".</p>" +
+  "<p style='font-size:smaller'>Model " + CFG.version + ". Weights and expected lives are illustrative. Synthetic data for demonstration.</p>";
+return { type: "text", text: txt };

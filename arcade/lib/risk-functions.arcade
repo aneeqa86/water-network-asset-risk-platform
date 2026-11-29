@@ -1,0 +1,93 @@
+// Risk model functions (docs/RISK-MODEL.md). Single Arcade source: `pnpm codegen` copies this
+// block into every expression file in arcade/ between the <functions> markers.
+function clampScore(n) {
+  return Min(5, Max(1, n));
+}
+
+function scoreByBreaks(v, breaks) {
+  if (IsEmpty(v)) { return 1; }
+  var s = 1;
+  for (var i in breaks) {
+    if (v >= breaks[i]) { s += 1; }
+  }
+  return s;
+}
+
+function weighted2(w1, s1, w2, s2) {
+  return clampScore(Floor((w1 * s1 + w2 * s2 + 50) / 100));
+}
+
+function weighted3(w1, s1, w2, s2, w3, s3) {
+  return clampScore(Floor((w1 * s1 + w2 * s2 + w3 * s3 + 50) / 100));
+}
+
+function distanceScore(d, table) {
+  if (IsEmpty(d)) { return 1; }
+  var best = 1;
+  for (var i in table) {
+    var row = table[i];
+    if (d <= row.maxDistanceM && row.score > best) { best = row.score; }
+  }
+  return best;
+}
+
+function facilityScore(hospitalM, schoolM) {
+  return Max(distanceScore(hospitalM, CFG.facility.hospital), distanceScore(schoolM, CFG.facility.school));
+}
+
+function ageRatio(installYear, life) {
+  if (IsEmpty(installYear) || IsEmpty(life) || life == 0) { return null; }
+  return Max(0, CFG.assessmentYear - installYear) / life;
+}
+
+function roadScore(roadClass) {
+  var scores = CFG.roadClassScores;
+  if (!IsEmpty(roadClass) && HasKey(scores, roadClass)) { return scores[roadClass]; }
+  return scores.other;
+}
+
+function pipeLikelihood(material, installYear, breaks5y, pressureIndex) {
+  var lifes = CFG.pipe.expectedLifeYears;
+  var life = CFG.pipe.defaultExpectedLifeYears;
+  if (!IsEmpty(material) && HasKey(lifes, material)) { life = lifes[material]; }
+  var a = scoreByBreaks(ageRatio(installYear, life), CFG.pipe.ageRatioBreaks);
+  var b = scoreByBreaks(DefaultValue(breaks5y, 0), CFG.pipe.breakCountBreaks);
+  var p = scoreByBreaks(DefaultValue(pressureIndex, 0), CFG.pipe.pressureIndexBreaks);
+  var w = CFG.pipe.likelihoodWeights;
+  return weighted3(w.age, a, w.breaks, b, w.pressure, p);
+}
+
+function pipeConsequence(diameterMm, hospitalM, schoolM, roadClass) {
+  var d = scoreByBreaks(diameterMm, CFG.pipe.diameterBreaksMm);
+  var f = facilityScore(hospitalM, schoolM);
+  var r = roadScore(roadClass);
+  var w = CFG.pipe.consequenceWeights;
+  return weighted3(w.diameter, d, w.facility, f, w.road, r);
+}
+
+function pointLikelihood(assetType, installYear, conditionScore) {
+  var m = CFG.pointAssets[assetType];
+  var a = scoreByBreaks(ageRatio(installYear, m.expectedLifeYears), CFG.pipe.ageRatioBreaks);
+  var c = clampScore(DefaultValue(conditionScore, 1));
+  return weighted2(m.likelihoodWeights.age, a, m.likelihoodWeights.condition, c);
+}
+
+function pointConsequence(assetType, diameterMm, hospitalM, schoolM) {
+  var m = CFG.pointAssets[assetType];
+  var d = scoreByBreaks(diameterMm, CFG.pipe.diameterBreaksMm);
+  var f = facilityScore(hospitalM, schoolM);
+  return weighted2(m.consequenceWeights.diameter, d, m.consequenceWeights.facility, f);
+}
+
+function riskBand(risk) {
+  var t = CFG.bands.thresholds;
+  if (risk >= t.Critical) { return "Critical"; }
+  if (risk >= t.High) { return "High"; }
+  if (risk >= t.Moderate) { return "Moderate"; }
+  return "Low";
+}
+
+function zoneBump(zone) {
+  if (!IsEmpty(zone) && HasKey(ZONE_BUMPS, zone)) { return ZONE_BUMPS[zone]; }
+  return 0;
+}

@@ -1,0 +1,464 @@
+{
+  "$comment": "Shared risk-model fixtures. TypeScript, Arcade and Python must all produce `expected`. Regenerate expected values with: UPDATE_FIXTURES=1 pnpm vitest run tests/risk.parity.test.ts (then review the diff by hand).",
+  "pipes": [
+    {
+      "name": "hand-checked: old cast iron near hospital under primary road",
+      "attributes": {
+        "material": "CI",
+        "install_year": 1960,
+        "breaks_5y": 3,
+        "pressure_index": 0.5,
+        "diameter_mm": 300,
+        "nearest_hospital_m": 80,
+        "nearest_school_m": null,
+        "road_class": "primary",
+        "pressure_zone": "PZ-NW"
+      },
+      "expected": {
+        "likelihood": 4,
+        "consequence": 4,
+        "risk": 16,
+        "band": "Critical",
+        "rendererBand": "Critical"
+      }
+    },
+    {
+      "name": "new HDPE residential",
+      "attributes": {
+        "material": "HDPE",
+        "install_year": 2020,
+        "breaks_5y": 0,
+        "pressure_index": 0.05,
+        "diameter_mm": 100,
+        "nearest_hospital_m": 2000,
+        "nearest_school_m": 1500,
+        "road_class": "residential",
+        "pressure_zone": "PZ-NE"
+      },
+      "expected": {
+        "likelihood": 1,
+        "consequence": 1,
+        "risk": 1,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "age ratio exactly 0.25 (PVC 80y, 20 years)",
+      "attributes": {
+        "material": "PVC",
+        "install_year": 2006,
+        "breaks_5y": 0,
+        "pressure_index": 0,
+        "diameter_mm": 150,
+        "nearest_hospital_m": 600,
+        "nearest_school_m": 600,
+        "road_class": "tertiary",
+        "pressure_zone": "PZ-SW"
+      },
+      "expected": {
+        "likelihood": 2,
+        "consequence": 2,
+        "risk": 4,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "age ratio exactly 1.0 (steel 60y)",
+      "attributes": {
+        "material": "STL",
+        "install_year": 1966,
+        "breaks_5y": 5,
+        "pressure_index": 0.8,
+        "diameter_mm": 450,
+        "nearest_hospital_m": 100,
+        "nearest_school_m": 100,
+        "road_class": "motorway",
+        "pressure_zone": "PZ-SE"
+      },
+      "expected": {
+        "likelihood": 5,
+        "consequence": 5,
+        "risk": 25,
+        "band": "Critical",
+        "rendererBand": "Critical"
+      }
+    },
+    {
+      "name": "past expected life, many breaks",
+      "attributes": {
+        "material": "AC",
+        "install_year": 1950,
+        "breaks_5y": 9,
+        "pressure_index": 1,
+        "diameter_mm": 600,
+        "nearest_hospital_m": 50,
+        "nearest_school_m": 40,
+        "road_class": "trunk",
+        "pressure_zone": "PZ-NW"
+      },
+      "expected": {
+        "likelihood": 5,
+        "consequence": 5,
+        "risk": 25,
+        "band": "Critical",
+        "rendererBand": "Critical"
+      }
+    },
+    {
+      "name": "unknown material uses default life",
+      "attributes": {
+        "material": "XYZ",
+        "install_year": 1980,
+        "breaks_5y": 1,
+        "pressure_index": 0.3,
+        "diameter_mm": 200,
+        "nearest_hospital_m": 300,
+        "nearest_school_m": 90,
+        "road_class": "secondary",
+        "pressure_zone": "PZ-NE"
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 3,
+        "risk": 9,
+        "band": "Moderate",
+        "rendererBand": "Moderate"
+      }
+    },
+    {
+      "name": "nulls everywhere",
+      "attributes": {
+        "material": null,
+        "install_year": null,
+        "breaks_5y": null,
+        "pressure_index": null,
+        "diameter_mm": null,
+        "nearest_hospital_m": null,
+        "nearest_school_m": null,
+        "road_class": null,
+        "pressure_zone": null
+      },
+      "expected": {
+        "likelihood": 1,
+        "consequence": 1,
+        "risk": 1,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "school just outside 250 m",
+      "attributes": {
+        "material": "DI",
+        "install_year": 1995,
+        "breaks_5y": 2,
+        "pressure_index": 0.45,
+        "diameter_mm": 250,
+        "nearest_hospital_m": 900,
+        "nearest_school_m": 250.5,
+        "road_class": "service",
+        "pressure_zone": "PZ-SW"
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 2,
+        "risk": 6,
+        "band": "Moderate",
+        "rendererBand": "Moderate"
+      }
+    },
+    {
+      "name": "school exactly 250 m",
+      "attributes": {
+        "material": "DI",
+        "install_year": 1995,
+        "breaks_5y": 2,
+        "pressure_index": 0.45,
+        "diameter_mm": 250,
+        "nearest_hospital_m": 900,
+        "nearest_school_m": 250,
+        "road_class": "service",
+        "pressure_zone": "PZ-SW"
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 3,
+        "risk": 9,
+        "band": "Moderate",
+        "rendererBand": "Moderate"
+      }
+    },
+    {
+      "name": "hospital beats school",
+      "attributes": {
+        "material": "CI",
+        "install_year": 1985,
+        "breaks_5y": 1,
+        "pressure_index": 0.2,
+        "diameter_mm": 300,
+        "nearest_hospital_m": 240,
+        "nearest_school_m": 60,
+        "road_class": "primary",
+        "pressure_zone": "PZ-SE"
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 4,
+        "risk": 12,
+        "band": "High",
+        "rendererBand": "High"
+      }
+    },
+    {
+      "name": "unknown road class",
+      "attributes": {
+        "material": "PVC",
+        "install_year": 2001,
+        "breaks_5y": 0,
+        "pressure_index": 0.1,
+        "diameter_mm": 160,
+        "nearest_hospital_m": 700,
+        "nearest_school_m": 480,
+        "road_class": "living_street",
+        "pressure_zone": "PZ-NW"
+      },
+      "expected": {
+        "likelihood": 2,
+        "consequence": 2,
+        "risk": 4,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "future install year clamps age to 0",
+      "attributes": {
+        "material": "HDPE",
+        "install_year": 2030,
+        "breaks_5y": 0,
+        "pressure_index": 0,
+        "diameter_mm": 110,
+        "nearest_hospital_m": 1000,
+        "nearest_school_m": 1000,
+        "road_class": "residential",
+        "pressure_zone": "PZ-NE"
+      },
+      "expected": {
+        "likelihood": 1,
+        "consequence": 1,
+        "risk": 1,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "zone bump in alerting zone",
+      "attributes": {
+        "material": "CI",
+        "install_year": 1975,
+        "breaks_5y": 2,
+        "pressure_index": 0.35,
+        "diameter_mm": 300,
+        "nearest_hospital_m": 400,
+        "nearest_school_m": 200,
+        "road_class": "secondary",
+        "pressure_zone": "PZ-SW"
+      },
+      "zoneBumps": {
+        "PZ-SW": 1
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 3,
+        "risk": 9,
+        "band": "Moderate",
+        "rendererBand": "High"
+      }
+    },
+    {
+      "name": "zone bump in other zone has no effect",
+      "attributes": {
+        "material": "CI",
+        "install_year": 1975,
+        "breaks_5y": 2,
+        "pressure_index": 0.35,
+        "diameter_mm": 300,
+        "nearest_hospital_m": 400,
+        "nearest_school_m": 200,
+        "road_class": "secondary",
+        "pressure_zone": "PZ-NE"
+      },
+      "zoneBumps": {
+        "PZ-SW": 1
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 3,
+        "risk": 9,
+        "band": "Moderate",
+        "rendererBand": "Moderate"
+      }
+    },
+    {
+      "name": "zone bump capped at 5",
+      "attributes": {
+        "material": "AC",
+        "install_year": 1950,
+        "breaks_5y": 9,
+        "pressure_index": 1,
+        "diameter_mm": 600,
+        "nearest_hospital_m": 50,
+        "nearest_school_m": 40,
+        "road_class": "trunk",
+        "pressure_zone": "PZ-NW"
+      },
+      "zoneBumps": {
+        "PZ-NW": 2
+      },
+      "expected": {
+        "likelihood": 5,
+        "consequence": 5,
+        "risk": 25,
+        "band": "Critical",
+        "rendererBand": "Critical"
+      }
+    }
+  ],
+  "points": [
+    {
+      "name": "hand-checked: hydrant half-up rounding (3.5 -> 4)",
+      "assetType": "HYDRANT",
+      "attributes": {
+        "hydrant_type": "PILLAR",
+        "install_year": 1996,
+        "condition_score": 4,
+        "diameter_mm": 150,
+        "nearest_hospital_m": 700,
+        "nearest_school_m": 700
+      },
+      "expected": {
+        "likelihood": 4,
+        "consequence": 1,
+        "risk": 4,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "new valve in good condition",
+      "assetType": "VALVE",
+      "attributes": {
+        "valve_type": "GATE",
+        "install_year": 2022,
+        "condition_score": 1,
+        "diameter_mm": 100,
+        "nearest_hospital_m": 900,
+        "nearest_school_m": 900
+      },
+      "expected": {
+        "likelihood": 1,
+        "consequence": 1,
+        "risk": 1,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "old valve, poor, near hospital",
+      "assetType": "VALVE",
+      "attributes": {
+        "valve_type": "BUTTERFLY",
+        "install_year": 1970,
+        "condition_score": 5,
+        "diameter_mm": 450,
+        "nearest_hospital_m": 90,
+        "nearest_school_m": 600
+      },
+      "expected": {
+        "likelihood": 5,
+        "consequence": 5,
+        "risk": 25,
+        "band": "Critical",
+        "rendererBand": "Critical"
+      }
+    },
+    {
+      "name": "valve never inspected",
+      "assetType": "VALVE",
+      "attributes": {
+        "valve_type": "PRV",
+        "install_year": 1999,
+        "condition_score": null,
+        "diameter_mm": 300,
+        "nearest_hospital_m": 300,
+        "nearest_school_m": 120
+      },
+      "expected": {
+        "likelihood": 2,
+        "consequence": 4,
+        "risk": 8,
+        "band": "Moderate",
+        "rendererBand": "Moderate"
+      }
+    },
+    {
+      "name": "hydrant near school",
+      "assetType": "HYDRANT",
+      "attributes": {
+        "hydrant_type": "UNDERGROUND",
+        "install_year": 1988,
+        "condition_score": 3,
+        "diameter_mm": 200,
+        "nearest_hospital_m": 1200,
+        "nearest_school_m": 80
+      },
+      "expected": {
+        "likelihood": 4,
+        "consequence": 4,
+        "risk": 16,
+        "band": "Critical",
+        "rendererBand": "Critical"
+      }
+    },
+    {
+      "name": "hydrant nulls",
+      "assetType": "HYDRANT",
+      "attributes": {
+        "hydrant_type": "PILLAR",
+        "install_year": null,
+        "condition_score": null,
+        "diameter_mm": null,
+        "nearest_hospital_m": null,
+        "nearest_school_m": null
+      },
+      "expected": {
+        "likelihood": 1,
+        "consequence": 1,
+        "risk": 1,
+        "band": "Low",
+        "rendererBand": "Low"
+      }
+    },
+    {
+      "name": "valve age ratio exactly 0.75",
+      "assetType": "VALVE",
+      "attributes": {
+        "valve_type": "AIR",
+        "install_year": 1996,
+        "condition_score": 2,
+        "diameter_mm": 200,
+        "nearest_hospital_m": 500,
+        "nearest_school_m": 500
+      },
+      "expected": {
+        "likelihood": 3,
+        "consequence": 3,
+        "risk": 9,
+        "band": "Moderate",
+        "rendererBand": "Moderate"
+      }
+    }
+  ]
+}

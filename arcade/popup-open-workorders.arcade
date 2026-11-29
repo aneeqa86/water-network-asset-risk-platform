@@ -1,0 +1,18 @@
+// Any asset popup: open and overdue work orders for this asset.
+// Profile: popup. Reads the WorkOrders table from the same map ($map), matched on asset_id,
+// so it works on both the editable layer and the public view.
+var wo = FeatureSetByName($map, "WorkOrders", ["workorder_id", "status", "due_on", "priority"], false);
+if (IsEmpty(wo)) { return { type: "text", text: "" }; }
+var id = $feature.asset_id;
+var open = Filter(wo, "asset_id = @id AND status NOT IN ('DONE', 'CANCELLED')");
+var n = Count(open);
+if (n == 0) { return { type: "text", text: "<p>No open work orders.</p>" }; }
+var today = Today();
+var overdue = 0;
+var lines = "";
+for (var f in OrderBy(open, "due_on ASC")) {
+  var late = !IsEmpty(f.due_on) && f.due_on < today;
+  if (late) { overdue += 1; }
+  lines += "<li>" + f.workorder_id + " " + f.priority + " " + f.status + ", due " + Text(f.due_on, "D MMM Y") + IIf(late, " (overdue)", "") + "</li>";
+}
+return { type: "text", text: "<p><b>" + n + " open work order" + IIf(n == 1, "", "s") + "</b>" + IIf(overdue > 0, ", " + overdue + " overdue", "") + "</p><ul>" + lines + "</ul>" };
