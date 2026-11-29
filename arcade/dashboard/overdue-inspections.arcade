@@ -1,0 +1,24 @@
+// Dashboard data expression: assets whose last inspection is older than the inspection interval (or missing).
+// Profile: Dashboard data. Intervals come from config/risk-model.json (inspectionIntervalYears).
+// <config>
+// Generated from config/risk-model.json by `pnpm codegen`. Do not edit inside this block.
+var CFG = {"version":"1.0.0","assessmentYear":2026,"pipe":{"expectedLifeYears":{"CI":80,"DI":100,"AC":70,"STL":60,"PVC":80,"HDPE":100},"defaultExpectedLifeYears":75,"ageRatioBreaks":[0.25,0.5,0.75,1],"breakCountBreaks":[1,2,3,5],"pressureIndexBreaks":[0.2,0.4,0.6,0.8],"likelihoodWeights":{"age":50,"breaks":35,"pressure":15},"diameterBreaksMm":[150,200,300,450],"consequenceWeights":{"diameter":40,"facility":35,"road":25}},"facility":{"hospital":[{"maxDistanceM":100,"score":5},{"maxDistanceM":250,"score":4},{"maxDistanceM":500,"score":3}],"school":[{"maxDistanceM":100,"score":4},{"maxDistanceM":250,"score":3},{"maxDistanceM":500,"score":2}]},"roadClassScores":{"motorway":5,"trunk":5,"primary":4,"secondary":3,"tertiary":2,"residential":1,"service":1,"other":1},"pointAssets":{"VALVE":{"expectedLifeYears":40,"likelihoodWeights":{"age":60,"condition":40},"consequenceWeights":{"diameter":60,"facility":40}},"HYDRANT":{"expectedLifeYears":50,"likelihoodWeights":{"age":50,"condition":50},"consequenceWeights":{"diameter":30,"facility":70}}},"bands":{"thresholds":{"Moderate":5,"High":10,"Critical":16},"colors":{"Low":"#2e7d32","Moderate":"#f9a825","High":"#ef6c00","Critical":"#c62828"}},"telemetry":{"alertLikelihoodBump":1},"inspectionIntervalYears":{"PIPE":5,"VALVE":2,"HYDRANT":1}};
+// </config>
+var p = Portal("{{PORTAL_URL}}");
+var item = "{{PUBLIC_VIEW_ITEM_ID}}";
+var layers = [["PIPE", 0], ["VALVE", 1], ["HYDRANT", 2]];
+var rows = [];
+for (var i in layers) {
+  var t = layers[i][0];
+  var cutoff = DateAdd(Today(), -CFG.inspectionIntervalYears[t], "years");
+  var fs = FeatureSetByPortalItem(p, item, layers[i][1], ["last_inspected_on", "status"], false);
+  var due = Filter(fs, "status = 'IN_SERVICE' AND (last_inspected_on IS NULL OR last_inspected_on < @cutoff)");
+  Push(rows, { asset_type: t, overdue: Count(due), total: Count(fs) });
+}
+var feats = [];
+for (var k in rows) { Push(feats, { attributes: rows[k] }); }
+return FeatureSet({
+  fields: [{ name: "asset_type", type: "esriFieldTypeString" }, { name: "overdue", type: "esriFieldTypeInteger" }, { name: "total", type: "esriFieldTypeInteger" }],
+  geometryType: "",
+  features: feats
+});

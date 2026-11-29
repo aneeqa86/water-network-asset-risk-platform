@@ -1,0 +1,8 @@
+{
+  "layers": [],
+  "workOrdersDataSourceId": "",
+  "woStatusField": "status",
+  "woDueField": "due_on",
+  "inspectionIntervalYears": { "PIPE": 5, "VALVE": 2, "HYDRANT": 1 },
+  "colors": { "Low": "#2e7d32", "Moderate": "#f9a825", "High": "#ef6c00", "Critical": "#c62828" }
+}

@@ -1,0 +1,23 @@
+// Dashboard data expression: open work orders by status, with the overdue count per status.
+// Profile: Dashboard data.
+// <config>
+// Generated from config/risk-model.json by `pnpm codegen`. Do not edit inside this block.
+var CFG = {"version":"1.0.0","assessmentYear":2026,"pipe":{"expectedLifeYears":{"CI":80,"DI":100,"AC":70,"STL":60,"PVC":80,"HDPE":100},"defaultExpectedLifeYears":75,"ageRatioBreaks":[0.25,0.5,0.75,1],"breakCountBreaks":[1,2,3,5],"pressureIndexBreaks":[0.2,0.4,0.6,0.8],"likelihoodWeights":{"age":50,"breaks":35,"pressure":15},"diameterBreaksMm":[150,200,300,450],"consequenceWeights":{"diameter":40,"facility":35,"road":25}},"facility":{"hospital":[{"maxDistanceM":100,"score":5},{"maxDistanceM":250,"score":4},{"maxDistanceM":500,"score":3}],"school":[{"maxDistanceM":100,"score":4},{"maxDistanceM":250,"score":3},{"maxDistanceM":500,"score":2}]},"roadClassScores":{"motorway":5,"trunk":5,"primary":4,"secondary":3,"tertiary":2,"residential":1,"service":1,"other":1},"pointAssets":{"VALVE":{"expectedLifeYears":40,"likelihoodWeights":{"age":60,"condition":40},"consequenceWeights":{"diameter":60,"facility":40}},"HYDRANT":{"expectedLifeYears":50,"likelihoodWeights":{"age":50,"condition":50},"consequenceWeights":{"diameter":30,"facility":70}}},"bands":{"thresholds":{"Moderate":5,"High":10,"Critical":16},"colors":{"Low":"#2e7d32","Moderate":"#f9a825","High":"#ef6c00","Critical":"#c62828"}},"telemetry":{"alertLikelihoodBump":1},"inspectionIntervalYears":{"PIPE":5,"VALVE":2,"HYDRANT":1}};
+// </config>
+var p = Portal("{{PORTAL_URL}}");
+var wo = FeatureSetByPortalItem(p, "{{PUBLIC_VIEW_ITEM_ID}}", 7, ["status", "due_on", "priority"], false);
+var statuses = ["OPEN", "ASSIGNED", "IN_PROGRESS", "ON_HOLD"];
+var today = Today();
+var rows = [];
+for (var s in statuses) {
+  var st = statuses[s];
+  var inStatus = Filter(wo, "status = @st");
+  Push(rows, { status: st, open: Count(inStatus), overdue: Count(Filter(inStatus, "due_on < @today")) });
+}
+var feats = [];
+for (var k in rows) { Push(feats, { attributes: rows[k] }); }
+return FeatureSet({
+  fields: [{ name: "status", type: "esriFieldTypeString" }, { name: "open", type: "esriFieldTypeInteger" }, { name: "overdue", type: "esriFieldTypeInteger" }],
+  geometryType: "",
+  features: feats
+});

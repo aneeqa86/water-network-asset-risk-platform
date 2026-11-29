@@ -1,0 +1,21 @@
+export default {
+  _widgetLabel: 'Risk KPIs',
+  kpTitle: 'Network KPIs',
+  kpByBand: 'Assets by risk band',
+  kpOverdueInsp: 'Overdue inspections',
+  kpBacklog: 'Work-order backlog',
+  kpBacklogValue: '{open} open, {overdue} overdue',
+  kpHighRiskKm: 'High-risk pipe length',
+  kpKm: '{value} km',
+  kpPipe: 'Pipes',
+  kpValve: 'Valves',
+  kpHydrant: 'Hydrants',
+  kpLow: 'Low',
+  kpModerate: 'Moderate',
+  kpHigh: 'High',
+  kpCritical: 'Critical',
+  kpRefresh: 'Refresh KPIs',
+  kpLoading: 'Loading KPIs',
+  kpError: 'Could not load KPIs. {message}',
+  kpWholeNetwork: 'Whole network, stored risk scores. Synthetic data for demonstration.'
+}

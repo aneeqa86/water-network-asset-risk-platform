@@ -2,7 +2,7 @@
 
 The template has three pages (Public, Inspector, Supervisor), a header with page navigation, sign-in and an
 About window, and uses native widgets (Map with layer list and feature search, Legend, Table, Text, Menu,
-Button, Login, Language switcher) plus the three custom widgets.
+Button, Login, Language switcher) plus the four custom widgets.
 
 It contains NO org-specific values, only {{PLACEHOLDERS}} that scripts/build_experience.py fills from
 content-manifest.json:
@@ -132,6 +132,16 @@ def widgets() -> dict:
         "w_board_supervisor": w("w_board_supervisor", "widgets/work-orders/", "Work order board", {**copy.deepcopy(wo_base), "mode": "board"},
                                 useDataSources=copy.deepcopy(wo_uds)),
         "w_live_supervisor": w("w_live_supervisor", "widgets/network-live/", "Network Live (simulated)", live_cfg, useMapWidgetIds=["w_map_supervisor"]),
+        "w_kpis_supervisor": w("w_kpis_supervisor", "widgets/risk-kpis/", "Network KPIs", {
+            "layers": [
+                {"dataSourceId": child("pipes"), "assetType": "PIPE", "bandField": "risk_band", "statusField": "status", "lastInspectedField": "last_inspected_on", "lengthField": "length_m"},
+                {"dataSourceId": child("valves"), "assetType": "VALVE", "bandField": "risk_band", "statusField": "status", "lastInspectedField": "last_inspected_on"},
+                {"dataSourceId": child("hydrants"), "assetType": "HYDRANT", "bandField": "risk_band", "statusField": "status", "lastInspectedField": "last_inspected_on"},
+            ],
+            "workOrdersDataSourceId": child("workorders"), "woStatusField": "status", "woDueField": "due_on",
+            "inspectionIntervalYears": RISK["inspectionIntervalYears"], "colors": colors,
+        }, useDataSources=[use_ds("pipes", ["risk_band", "status", "last_inspected_on", "length_m"]), use_ds("valves", ["risk_band", "status", "last_inspected_on"]),
+                           use_ds("hydrants", ["risk_band", "status", "last_inspected_on"]), use_ds("workorders", ["status", "due_on"])]),
     }
     return out
 
@@ -189,14 +199,16 @@ def layouts() -> dict:
     ])
     # supervisor
     L["layout_supervisor"] = fixed("layout_supervisor", [
-        item("w_map_supervisor", "0%", "0%", "40%", "56%"),
-        item("w_zones_supervisor", "0%", "56%", "40%", "44%"),
-        item("w_board_supervisor", "40%", "0%", "60%", "62%"),
-        item("w_live_supervisor", "40%", "62%", "60%", "38%"),
+        item("w_kpis_supervisor", "0%", "0%", "100%", "16%"),
+        item("w_map_supervisor", "0%", "16%", "40%", "46%"),
+        item("w_zones_supervisor", "0%", "62%", "40%", "38%"),
+        item("w_board_supervisor", "40%", "16%", "60%", "50%"),
+        item("w_live_supervisor", "40%", "66%", "60%", "34%"),
     ])
     L["layout_supervisor_sm"] = fixed("layout_supervisor_sm", [
-        item("w_board_supervisor", "0%", "0%", "100%", "55%"),
-        item("w_live_supervisor", "0%", "55%", "100%", "45%"),
+        item("w_kpis_supervisor", "0%", "0%", "100%", "24%"),
+        item("w_board_supervisor", "0%", "24%", "100%", "44%"),
+        item("w_live_supervisor", "0%", "68%", "100%", "32%"),
     ])
     return L
 

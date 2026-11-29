@@ -1,0 +1,17 @@
+{
+  "name": "risk-kpis",
+  "label": "Risk KPIs",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Aneeqa Abrar",
+  "description": "Network KPIs: assets by risk band, overdue inspections, work-order backlog and high-risk pipe length. The same KPIs as the companion ArcGIS Dashboard (arcade/dashboard).",
+  "copyright": "Copyright (c) 2026 Aneeqa Abrar",
+  "license": "https://opensource.org/licenses/MIT",
+  "properties": {
+    "supportAutoSize": true,
+    "hasConfigInSettingPage": false
+  },
+  "translatedLocales": ["en", "ar"],
+  "defaultSize": { "width": 800, "height": 120 }
+}

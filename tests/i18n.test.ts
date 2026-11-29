@@ -51,5 +51,5 @@ describe.each(widgets)('%s', widget => {
 })
 
 it('every widget is covered', () => {
-  expect(widgets.sort()).toEqual(['network-live', 'risk-matrix', 'work-orders'])
+  expect(widgets.sort()).toEqual(['network-live', 'risk-kpis', 'risk-matrix', 'work-orders'])
 })
