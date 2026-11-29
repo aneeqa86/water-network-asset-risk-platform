@@ -45,15 +45,15 @@ The machine-readable version of this contract is [`data/schema/schema.json`](../
 | `status` | String | 16 | yes | Domain `AssetStatus` |
 | `road_class` | String | 16 | yes | OSM `highway` class of the road above the pipe. Domain `RoadClass` |
 | `street_name` | String | 120 | yes | OSM `name` of the road, if any |
-| `nearest_hospital_m` | Double | | no | Distance to the nearest hospital, m |
-| `nearest_school_m` | Double | | no | Distance to the nearest school, m |
+| `nearest_hospital_m` | Double | | yes | Distance to the nearest hospital, m |
+| `nearest_school_m` | Double | | yes | Distance to the nearest school, m |
 | `breaks_5y` | SmallInteger | | yes | Breaks recorded in the 5 years before the assessment date |
-| `pressure_index` | Double | | no | 0 to 1. Recent simulated pressure deviation for the pipe's zone. Simulated, not measured |
+| `pressure_index` | Double | | yes | 0 to 1. Recent simulated pressure deviation for the pipe's zone. Simulated, not measured |
 | `likelihood_score` | SmallInteger | | yes | 1 to 5. See [RISK-MODEL.md](RISK-MODEL.md) |
 | `consequence_score` | SmallInteger | | yes | 1 to 5 |
 | `risk_score` | SmallInteger | | yes | likelihood x consequence, 1 to 25 |
 | `risk_band` | String | 12 | yes | Domain `RiskBand` |
-| `risk_model_version` | String | 12 | no | Version of the risk config used for the stored scores |
+| `risk_model_version` | String | 12 | yes | Version of the risk config used for the stored scores |
 | `last_inspected_on` | Date | | yes | Latest inspection date |
 
 ### 1. Valves (point)
@@ -70,13 +70,13 @@ The machine-readable version of this contract is [`data/schema/schema.json`](../
 | `condition_score` | SmallInteger | | yes | 1 (very good) to 5 (very poor), from the latest inspection |
 | `last_inspected_on` | Date | | yes | |
 | `pipe_asset_id` | String | 20 | yes | Host pipe |
-| `nearest_hospital_m` | Double | | no | |
-| `nearest_school_m` | Double | | no | |
+| `nearest_hospital_m` | Double | | yes | |
+| `nearest_school_m` | Double | | yes | |
 | `likelihood_score` | SmallInteger | | yes | |
 | `consequence_score` | SmallInteger | | yes | |
 | `risk_score` | SmallInteger | | yes | |
 | `risk_band` | String | 12 | yes | |
-| `risk_model_version` | String | 12 | no | |
+| `risk_model_version` | String | 12 | yes | |
 
 ### 2. Hydrants (point)
 
@@ -111,7 +111,7 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 | Field | Type | Length | Public | Description |
 |---|---|---|---|---|
 | `break_id` | String | 20 | yes | `BRK-000001` and up |
-| `asset_guid` | GUID | | no | Pipe `GlobalID` |
+| `asset_guid` | GUID | | yes | Pipe `GlobalID` |
 | `asset_id` | String | 20 | yes | Pipe `asset_id` |
 | `break_date` | Date | | yes | |
 | `cause` | String | 16 | yes | Domain `BreakCause` |
@@ -122,7 +122,7 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 | Field | Type | Length | Public | Description |
 |---|---|---|---|---|
 | `inspection_id` | String | 24 | yes | `INS-000001` and up. New records: `INS-` + timestamp + random suffix |
-| `asset_guid` | GUID | | no | Parent asset `GlobalID` |
+| `asset_guid` | GUID | | yes | Parent asset `GlobalID` |
 | `asset_id` | String | 20 | yes | |
 | `asset_type` | String | 8 | yes | Domain `AssetType` |
 | `inspector` | String | 60 | no | Synthetic name or the signed-in username |
@@ -137,7 +137,7 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 | Field | Type | Length | Public | Description |
 |---|---|---|---|---|
 | `workorder_id` | String | 24 | yes | `WO-000001` and up |
-| `asset_guid` | GUID | | no | Parent asset `GlobalID` |
+| `asset_guid` | GUID | | yes | Parent asset `GlobalID` |
 | `asset_id` | String | 20 | yes | |
 | `asset_type` | String | 8 | yes | |
 | `type` | String | 16 | yes | Domain `WorkOrderType` |
@@ -147,7 +147,7 @@ Same fields as Valves, except `valve_type` and `normal_position` are replaced by
 | `due_on` | Date | | yes | |
 | `assigned_to` | String | 60 | no | Crew or username |
 | `inspection_id` | String | 24 | yes | Optional link to the inspection that raised it |
-| `description` | String | 1000 | no | |
+| `description` | String | 1000 | yes | |
 
 ## Relationship classes
 
@@ -163,7 +163,7 @@ All are one-to-many, origin primary key `GlobalID`, destination foreign key `ass
 | `Hydrants_WorkOrders` | Hydrants | WorkOrders |
 | `Pipes_Breaks` | Pipes | BreakHistory |
 
-The public view keeps `asset_guid` hidden. Relationship queries in the public view use the relationships defined on the source service, so related records still show in popups. If a view does not return related records in a future ArcGIS Online release, the widgets fall back to `asset_id` queries (see `extensions/widgets/shared-code/lib/water/data-access.ts`).
+The public view hides only the fields that name people or hold free text: `Inspections.inspector`, `Inspections.notes` and `WorkOrders.assigned_to`. Everything else stays visible because the web map's Arcade renderers and popups recalculate risk from the input fields (distances, pressure index), and the relationship key `asset_guid` must be readable for related records to show. The widgets query by `asset_id`, so they work even where a view does not return related records.
 
 ## Domains
 
