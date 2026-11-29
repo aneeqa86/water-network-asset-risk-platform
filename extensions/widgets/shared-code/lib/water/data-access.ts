@@ -10,7 +10,7 @@ import {
   workOrderFromAttributes, workOrderToAttributes, type Inspection, type InspectionFields, type WorkOrder, type WorkOrderFields
 } from './workorders'
 
-export type Attrs = Record<string, unknown>
+export interface Attrs { [key: string]: unknown }
 
 export interface QueryOptions { where: string, outFields?: string[], orderBy?: string[], max?: number }
 
@@ -70,7 +70,7 @@ class BaseReader {
 
 export class LiveDataService extends BaseReader implements WaterDataService {
   readonly mode = 'live' as const
-  constructor (private wInspections: WritableTable, private wWorkOrders: WritableTable, fields: FieldMaps = DEFAULT_FIELD_MAPS) {
+  constructor (private readonly wInspections: WritableTable, private readonly wWorkOrders: WritableTable, fields: FieldMaps = DEFAULT_FIELD_MAPS) {
     super(wInspections, wWorkOrders, fields)
   }
 
@@ -103,9 +103,9 @@ export class LiveDataService extends BaseReader implements WaterDataService {
 /** Session-only store. Data is lost on reload, never sent anywhere. */
 export class DemoDataService extends BaseReader implements WaterDataService {
   readonly mode = 'demo' as const
-  private addedInspections: Inspection[] = []
-  private addedWorkOrders: WorkOrder[] = []
-  private patches = new Map<string, Partial<WorkOrder>>()
+  private readonly addedInspections: Inspection[] = []
+  private readonly addedWorkOrders: WorkOrder[] = []
+  private readonly patches = new Map<string, Partial<WorkOrder>>()
   private nextLocalId = -1
 
   constructor (inspections: ReadOnlyTable | null, workOrders: ReadOnlyTable | null, fields: FieldMaps = DEFAULT_FIELD_MAPS) {
@@ -122,24 +122,25 @@ export class DemoDataService extends BaseReader implements WaterDataService {
     const base = await this.readWorkOrders({ ...filter, statuses: undefined }).catch(() => [])
     const all = [...this.addedWorkOrders.filter(r => !filter.assetId || r.assetId === filter.assetId), ...base]
       .map(r => ({ ...r, ...this.patches.get(r.workorderId) }))
-    return filter.statuses?.length ? all.filter(r => filter.statuses!.includes(r.status)) : all
+    const statuses = filter.statuses ?? []
+    return statuses.length ? all.filter(r => statuses.includes(r.status)) : all
   }
 
-  async addInspection (r: Inspection): Promise<Inspection> {
+  addInspection (r: Inspection): Promise<Inspection> {
     const rec = { ...r, objectId: this.nextLocalId-- }
     this.addedInspections.unshift(rec)
-    return rec
+    return Promise.resolve(rec)
   }
 
-  async addWorkOrder (r: WorkOrder): Promise<WorkOrder> {
+  addWorkOrder (r: WorkOrder): Promise<WorkOrder> {
     const rec = { ...r, objectId: this.nextLocalId-- }
     this.addedWorkOrders.unshift(rec)
-    return rec
+    return Promise.resolve(rec)
   }
 
-  async updateWorkOrder (r: WorkOrder, patch: Partial<WorkOrder>): Promise<WorkOrder> {
+  updateWorkOrder (r: WorkOrder, patch: Partial<WorkOrder>): Promise<WorkOrder> {
     this.patches.set(r.workorderId, { ...this.patches.get(r.workorderId), ...patch })
-    return { ...r, ...patch }
+    return Promise.resolve({ ...r, ...patch })
   }
 
   /** Number of unsaved local changes, shown in the demo banner. */

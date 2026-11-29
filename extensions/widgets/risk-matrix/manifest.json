@@ -1,0 +1,19 @@
+{
+  "name": "risk-matrix",
+  "label": "Risk Matrix",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Aneeqa Abrar",
+  "description": "5 x 5 likelihood-by-consequence risk matrix. Click cells to filter connected data sources (map, table, list). Works with any feature layer that has 1 to 5 likelihood and consequence fields.",
+  "copyright": "Copyright (c) 2026 Aneeqa Abrar",
+  "license": "https://opensource.org/licenses/MIT",
+  "properties": {
+    "supportAutoSize": true
+  },
+  "translatedLocales": ["en", "ar"],
+  "defaultSize": {
+    "width": 360,
+    "height": 460
+  }
+}

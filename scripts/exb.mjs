@@ -20,7 +20,14 @@ if (!fs.existsSync(path.join(exbClient, 'node_modules'))) {
   process.exit(1)
 }
 
-const run = (cmd, cwd = exbClient) => execSync(cmd, { cwd, stdio: 'inherit', shell: true, env: { ...process.env } })
+const run = (cmd, cwd = exbClient) => {
+  try {
+    execSync(cmd, { cwd, stdio: 'inherit', shell: true, env: { ...process.env } })
+  } catch (e) {
+    console.error(`exb: "${cmd}" failed (exit ${e.status})`)
+    process.exit(e.status || 1)
+  }
+}
 
 run('node scripts/sync-extensions.mjs', repoRoot)
 
@@ -34,7 +41,7 @@ switch (task) {
     run(`npx eslint ${widgetGlobs}`)
     break
   case 'test':
-    run(`npx jest --runInBand --passWithNoTests ${ownedWidgetFolders().map(w => `"your-extensions/widgets/${w}/"`).join(' ')}`)
+    run(`npx jest --runInBand --passWithNoTests --config "${path.join(repoRoot, 'scripts', 'exb-jest.config.cjs')}" ${ownedWidgetFolders().map(w => `"your-extensions/widgets/${w}/"`).join(' ')}`)
     break
   case 'build':
     run('npm run build:prod')

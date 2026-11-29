@@ -8,7 +8,7 @@ export const CLOSED_STATUSES: readonly string[] = ['DONE', 'CANCELLED']
 export const DEFECTS = ['LEAK', 'CORROSION', 'SEIZED', 'DAMAGED_COVER', 'MISSING_MARKER', 'OBSTRUCTED', 'LOW_FLOW', 'NONE'] as const
 
 /** Default days until due, by priority (illustrative). */
-export const DUE_DAYS: Record<string, number> = { P1: 1, P2: 7, P3: 30, P4: 90 }
+export const DUE_DAYS: { [key: string]: number } = { P1: 1, P2: 7, P3: 30, P4: 90 }
 
 export interface AssetRef {
   assetId: string
@@ -41,7 +41,7 @@ export interface WorkOrder extends AssetRef {
   description: string
 }
 
-export type Errors = Record<string, string>
+export interface Errors { [key: string]: string }
 
 const MAX = { inspector: 60, notes: 1000, assignedTo: 60, description: 1000, defects: 255 }
 const DAY = 86400000
@@ -112,7 +112,7 @@ export function daysOverdue (wo: Pick<WorkOrder, 'status' | 'dueOn'>, nowMs: num
   return isOverdue(wo, nowMs) ? Math.round((startOfUtcDay(nowMs) - startOfUtcDay(wo.dueOn)) / DAY) : 0
 }
 
-const PRIORITY_RANK: Record<string, number> = { P1: 1, P2: 2, P3: 3, P4: 4 }
+const PRIORITY_RANK: { [key: string]: number } = { P1: 1, P2: 2, P3: 3, P4: 4 }
 
 /** Board ordering: overdue first, then priority, then due date. */
 export function compareWorkOrders (nowMs: number) {
@@ -122,8 +122,8 @@ export function compareWorkOrders (nowMs: number) {
     a.dueOn - b.dueOn
 }
 
-export function groupByStatus (rows: readonly WorkOrder[]): Record<string, WorkOrder[]> {
-  const out: Record<string, WorkOrder[]> = Object.fromEntries(WORK_ORDER_STATUSES.map(s => [s, []]))
+export function groupByStatus (rows: readonly WorkOrder[]): { [key: string]: WorkOrder[] } {
+  const out: { [key: string]: WorkOrder[] } = Object.fromEntries(WORK_ORDER_STATUSES.map(s => [s, []]))
   for (const r of rows) (out[r.status] ??= []).push(r)
   return out
 }
@@ -148,8 +148,8 @@ export const DEFAULT_WORKORDER_FIELDS: WorkOrderFields = {
   status: 'status', createdOn: 'created_on', dueOn: 'due_on', assignedTo: 'assigned_to', inspectionId: 'inspection_id', description: 'description'
 }
 
-type Attrs = Record<string, unknown>
-const str = (v: unknown): string => (v === null || v === undefined ? '' : String(v))
+interface Attrs { [key: string]: unknown }
+const str = (v: unknown): string => (v === null || v === undefined ? '' : typeof v === 'object' ? JSON.stringify(v) : String(v as string | number | boolean))
 const num = (v: unknown): number => (typeof v === 'number' ? v : v === null || v === undefined || v === '' ? NaN : Number(v))
 
 export function inspectionToAttributes (r: Inspection, f: InspectionFields = DEFAULT_INSPECTION_FIELDS): Attrs {

@@ -1,0 +1,28 @@
+{
+  "mode": "asset",
+  "assetLayers": [],
+  "inspectionsDataSourceId": "",
+  "workOrdersDataSourceId": "",
+  "editItemId": "",
+  "inspectionsLayerId": 6,
+  "workOrdersLayerId": 7,
+  "editorGroupIds": [],
+  "surveyFormItemId": "",
+  "surveyAssetIdQuestion": "asset_id",
+  "surveyAssetTypeQuestion": "asset_type",
+  "surveyOpen": "web",
+  "allowedTypes": ["INSPECT", "REPAIR", "REPLACE", "FLUSH", "EXERCISE"],
+  "allowedPriorities": ["P1", "P2", "P3", "P4"],
+  "crews": ["Crew North 1", "Crew North 2", "Crew South 1", "Crew South 2", "Valve Team", "Hydrant Team"],
+  "fieldMaps": {
+    "inspections": {
+      "inspectionId": "inspection_id", "assetGuid": "asset_guid", "assetId": "asset_id", "assetType": "asset_type", "inspector": "inspector",
+      "inspectedOn": "inspected_on", "conditionScore": "condition_score", "defects": "defects", "notes": "notes", "source": "source"
+    },
+    "workOrders": {
+      "workorderId": "workorder_id", "assetGuid": "asset_guid", "assetId": "asset_id", "assetType": "asset_type", "type": "type", "priority": "priority",
+      "status": "status", "createdOn": "created_on", "dueOn": "due_on", "assignedTo": "assigned_to", "inspectionId": "inspection_id", "description": "description"
+    }
+  },
+  "forceDemo": false
+}

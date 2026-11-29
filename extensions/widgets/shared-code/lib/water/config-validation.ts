@@ -19,8 +19,8 @@ export interface MatrixLayerConfig {
 export interface RiskMatrixConfigShape {
   layers: MatrixLayerConfig[]
   thresholds: BandThresholds
-  colors: Record<RiskBand, string>
-  labels?: Partial<Record<RiskBand, string>>
+  colors: { [K in RiskBand]: string }
+  labels?: { [K in RiskBand]?: string }
   applyTelemetry: boolean
 }
 

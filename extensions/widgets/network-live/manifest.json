@@ -1,0 +1,20 @@
+{
+  "name": "network-live",
+  "label": "Network Live",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Aneeqa Abrar",
+  "description": "SIMULATED pressure telemetry per pressure zone: live sparklines and alerts from a deterministic, seeded generator. Alerting zones raise pipe likelihood in the Risk Matrix and the map renderer. Not connected to any sensor or stream layer.",
+  "copyright": "Copyright (c) 2026 Aneeqa Abrar",
+  "license": "https://opensource.org/licenses/MIT",
+  "dependency": ["jimu-arcgis"],
+  "properties": {
+    "supportAutoSize": true
+  },
+  "translatedLocales": ["en", "ar"],
+  "defaultSize": {
+    "width": 360,
+    "height": 520
+  }
+}

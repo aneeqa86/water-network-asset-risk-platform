@@ -101,7 +101,7 @@ export function adjustLikelihood (likelihood: number, bump: number): number {
 
 export function isBandThresholds (t: unknown): t is BandThresholds {
   if (!t || typeof t !== 'object') return false
-  const o = t as Record<string, unknown>
+  const o = t as { [key: string]: unknown }
   return ['Moderate', 'High', 'Critical'].every(k => Number.isInteger(o[k]))
 }
 
@@ -118,7 +118,7 @@ export function validateBandThresholds (t: BandThresholds): string[] {
 /** Validates a whole risk config (used by tests and by the codegen script). Returns human-readable errors. */
 export function validateRiskConfig (cfg: RiskConfig): string[] {
   const errors: string[] = []
-  const sum100 = (name: string, w: Record<string, number>) => {
+  const sum100 = (name: string, w: { [key: string]: number }) => {
     const vals = Object.values(w)
     if (!vals.every(Number.isInteger)) errors.push(`${name}: weights must be integers`)
     if (vals.reduce((a, b) => a + b, 0) !== 100) errors.push(`${name}: weights must sum to 100`)

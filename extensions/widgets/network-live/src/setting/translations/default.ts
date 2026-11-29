@@ -1,0 +1,22 @@
+export default {
+  nlsMap: 'Map',
+  nlsMapHint: 'Optional. Alerts rewrite the zone-bumps block of renderers in this map, so pipes recolour with the simulated alerts.',
+  nlsRewrite: 'Update map renderers',
+  nlsTelemetry: 'Simulated telemetry',
+  nlsInterval: 'Update interval (seconds)',
+  nlsSimMinutes: 'Simulated minutes per update',
+  nlsLow: 'Low alert below (bar)',
+  nlsHigh: 'High alert above (bar)',
+  nlsSustain: 'Readings out of range before an alert',
+  nlsWindow: 'Sparkline length (readings)',
+  nlsProbability: 'Chance of an anomaly per block (0 to 1)',
+  nlsSeed: 'Seed',
+  nlsBump: 'Likelihood bump while in alert',
+  nlsZones: 'Pressure zones',
+  nlsZoneCode: 'Code',
+  nlsZoneName: 'Name',
+  nlsZoneNominal: 'Nominal (bar)',
+  nlsAddZone: 'Add zone',
+  nlsRemoveZone: 'Remove {code}',
+  nlsInvalid: 'Check these settings: {errors}'
+}

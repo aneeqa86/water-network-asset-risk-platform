@@ -14,7 +14,7 @@ export interface Survey123Options {
   assetIdQuestion?: string
   assetTypeQuestion?: string
   /** Extra questions to prefill, e.g. { asset_guid: '{...}' }. */
-  extra?: Record<string, string | number | null | undefined>
+  extra?: { [key: string]: string | number | null | undefined }
   /** Use the field app URL scheme instead of the web link. */
   fieldApp?: boolean
   /** Web app only: comma-separated parts to hide, e.g. 'navbar,footer'. */
@@ -39,7 +39,7 @@ export function buildSurvey123Url (assetId: string, assetType: string, o: Survey
   }
   if (o.fieldApp) add('itemID', id)
   if (o.portalUrl) add('portalUrl', o.portalUrl.replace(/\/+$/, ''))
-  const fields: Record<string, string | number | null | undefined> = {
+  const fields: { [key: string]: string | number | null | undefined } = {
     [o.assetIdQuestion || 'asset_id']: assetId,
     [o.assetTypeQuestion || 'asset_type']: assetType,
     ...o.extra

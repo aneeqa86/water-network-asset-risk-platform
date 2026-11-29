@@ -164,8 +164,8 @@ export function snapshot (zones: readonly ZoneSim[], tick: number, s: TelemetryS
 }
 
 /** Likelihood bump per zone: `bump` for zones in alert, 0 otherwise. */
-export function zoneBumps (snap: readonly ZoneSnapshot[], bump: number): Record<string, number> {
-  const out: Record<string, number> = {}
+export function zoneBumps (snap: readonly ZoneSnapshot[], bump: number): { [key: string]: number } {
+  const out: { [key: string]: number } = {}
   for (const z of snap) out[z.zone.code] = z.status === 'normal' ? 0 : bump
   return out
 }

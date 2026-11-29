@@ -15,7 +15,7 @@ export interface RiskConfig {
   version: string
   assessmentYear: number
   pipe: {
-    expectedLifeYears: Record<string, number>
+    expectedLifeYears: { [key: string]: number }
     defaultExpectedLifeYears: number
     ageRatioBreaks: number[]
     breakCountBreaks: number[]
@@ -25,18 +25,18 @@ export interface RiskConfig {
     consequenceWeights: { diameter: number, facility: number, road: number }
   }
   facility: { hospital: DistanceScore[], school: DistanceScore[] }
-  roadClassScores: Record<string, number>
-  pointAssets: Record<PointAssetType, {
+  roadClassScores: { [key: string]: number }
+  pointAssets: { [K in PointAssetType]: {
     expectedLifeYears: number
     likelihoodWeights: { age: number, condition: number }
     consequenceWeights: { diameter: number, facility: number }
-  }>
+  } }
   bands: {
     thresholds: { Moderate: number, High: number, Critical: number }
-    colors: Record<RiskBand, string>
+    colors: { [K in RiskBand]: string }
   }
   telemetry: { alertLikelihoodBump: number }
-  inspectionIntervalYears: Record<AssetType, number>
+  inspectionIntervalYears: { [K in AssetType]: number }
 }
 
 export interface PipeInputs {

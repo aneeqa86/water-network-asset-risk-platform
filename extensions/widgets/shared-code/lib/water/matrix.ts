@@ -21,13 +21,13 @@ export interface StatRow {
 
 export interface Cell { l: number, c: number }
 
-export type ZoneBumps = Readonly<Record<string, number>>
+export type ZoneBumps = Readonly<{ [key: string]: number }>
 
 export interface MatrixResult {
   /** counts[l-1][c-1] */
   counts: number[][]
   total: number
-  byBand: Record<RiskBand, number>
+  byBand: { [K in RiskBand]: number }
 }
 
 export const cellKey = (cell: Cell): string => `L${cell.l}C${cell.c}`
@@ -45,7 +45,7 @@ const valid = (n: number) => Number.isInteger(n) && n >= 1 && n <= 5
 /** Buckets rows into a 5x5 grid, applying zone likelihood bumps. Rows with invalid scores are skipped. */
 export function bucket (rows: readonly StatRow[], thresholds: BandThresholds, bumps: ZoneBumps = {}): MatrixResult {
   const counts = emptyCounts()
-  const byBand = Object.fromEntries(RISK_BANDS.map(b => [b, 0])) as Record<RiskBand, number>
+  const byBand = Object.fromEntries(RISK_BANDS.map(b => [b, 0])) as { [K in RiskBand]: number }
   let total = 0
   for (const r of rows) {
     if (!valid(r.likelihood) || !valid(r.consequence) || !(r.count > 0)) continue
@@ -61,7 +61,7 @@ export function bucket (rows: readonly StatRow[], thresholds: BandThresholds, bu
 /** Adds several matrices (for the "All assets" toggle). */
 export function sumMatrices (parts: readonly MatrixResult[]): MatrixResult {
   const counts = emptyCounts()
-  const byBand = Object.fromEntries(RISK_BANDS.map(b => [b, 0])) as Record<RiskBand, number>
+  const byBand = Object.fromEntries(RISK_BANDS.map(b => [b, 0])) as { [K in RiskBand]: number }
   let total = 0
   for (const p of parts) {
     for (let l = 0; l < 5; l++) for (let c = 0; c < 5; c++) counts[l][c] += p.counts[l][c]

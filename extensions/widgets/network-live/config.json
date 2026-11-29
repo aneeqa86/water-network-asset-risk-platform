@@ -1,0 +1,22 @@
+{
+  "telemetry": {
+    "seed": 20261129,
+    "intervalSeconds": 5,
+    "simMinutesPerTick": 10,
+    "lowAlertBar": 2.0,
+    "highAlertBar": 6.5,
+    "sustainTicks": 3,
+    "windowTicks": 60,
+    "eventBlockTicks": 72,
+    "eventProbability": 0.6,
+    "indexScaleBar": 3
+  },
+  "zones": [
+    { "code": "PZ-NW", "name": "Malqa North-West", "nominalBar": 4.2, "diurnalAmplitudeBar": 0.6, "noiseBar": 0.15 },
+    { "code": "PZ-NE", "name": "Malqa North-East", "nominalBar": 4.0, "diurnalAmplitudeBar": 0.5, "noiseBar": 0.15 },
+    { "code": "PZ-SW", "name": "Malqa South-West", "nominalBar": 4.5, "diurnalAmplitudeBar": 0.7, "noiseBar": 0.2 },
+    { "code": "PZ-SE", "name": "Malqa South-East", "nominalBar": 3.8, "diurnalAmplitudeBar": 0.5, "noiseBar": 0.15 }
+  ],
+  "alertLikelihoodBump": 1,
+  "rewriteRenderers": true
+}

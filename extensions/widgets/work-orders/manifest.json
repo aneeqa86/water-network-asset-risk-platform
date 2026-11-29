@@ -1,0 +1,19 @@
+{
+  "name": "work-orders",
+  "label": "Work Orders",
+  "type": "widget",
+  "version": "1.0.0",
+  "exbVersion": "1.21.0",
+  "author": "Aneeqa Abrar",
+  "description": "Inspections and work orders for the selected asset, plus a supervisor assignment and status board. Signed-in editors write to the editable layer; everyone else gets a session-only demo mode that never writes to hosted data.",
+  "copyright": "Copyright (c) 2026 Aneeqa Abrar",
+  "license": "https://opensource.org/licenses/MIT",
+  "properties": {
+    "supportAutoSize": true
+  },
+  "translatedLocales": ["en", "ar"],
+  "defaultSize": {
+    "width": 380,
+    "height": 560
+  }
+}
