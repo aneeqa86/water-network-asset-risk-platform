@@ -24,6 +24,8 @@ const SKIP_DIRS = new Set([
 ])
 const SKIP_PATHS = [/^data\/raw\//, /^data\/cache\//, /^data\/out\//, /^experience\/out\//]
 const SKIP_FILES = new Set(['pnpm-lock.yaml', 'package-lock.json', 'content-manifest.json'])
+// Git-ignored, per-org outputs of the scripts.
+const SKIP_FILE_RE = [/^content-manifest\..+\.json$/, /^clone-report\..+\.json$/, /^\.env(\.(?!example$).+)?$/]
 const TEXT_EXT = new Set(['.ts', '.tsx', '.js', '.mjs', '.cjs', '.json', '.py', '.arcade', '.yml', '.yaml', '.html', '.css', '.svg', '.txt', '.toml', '.cfg', '.ini', '.ps1', '.sh', ''])
 
 /** Returns findings for one text. */
@@ -56,7 +58,7 @@ export function listFiles (root) {
         if (SKIP_DIRS.has(entry.name) || SKIP_PATHS.some(re => re.test(rel + '/'))) continue
         walk(abs)
       } else if (entry.isFile()) {
-        if (SKIP_FILES.has(entry.name)) continue
+        if (SKIP_FILES.has(entry.name) || SKIP_FILE_RE.some(re => re.test(entry.name))) continue
         if (!TEXT_EXT.has(path.extname(entry.name).toLowerCase()) && !entry.name.startsWith('.env')) continue
         out.push(rel)
       }

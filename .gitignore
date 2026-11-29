@@ -25,6 +25,8 @@ secrets*.json
 
 # Generated per-org content IDs (written by scripts/publish_content.py)
 content-manifest.json
+content-manifest.*.json
+clone-report.*.json
 experience/out/
 
 # Raw and cached data
