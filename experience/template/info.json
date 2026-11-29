@@ -1,0 +1,21 @@
+{
+  "id": "",
+  "title": "Water Network Asset Risk Platform",
+  "type": "Web Experience",
+  "owner": "",
+  "created": 0,
+  "modified": 0,
+  "snippet": "Asset risk, inspections and work orders for a synthetic water network. Synthetic data for demonstration.",
+  "description": "",
+  "tags": [
+    "water",
+    "asset management",
+    "risk",
+    "synthetic"
+  ],
+  "thumbnail": null,
+  "typeKeywords": [
+    "Web Experience",
+    "status: Published"
+  ]
+}

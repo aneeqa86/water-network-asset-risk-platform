@@ -116,3 +116,26 @@ export function toggleCell (selection: readonly string[], cell: Cell): string[] 
   const k = cellKey(cell)
   return selection.includes(k) ? selection.filter(x => x !== k) : [...selection, k].sort()
 }
+
+export interface ZoneSummary { zone: string, total: number, byBand: { [K in RiskBand]: number } }
+
+/** Counts by risk band per pressure zone (Supervisor summary), applying the same zone bumps as the matrix. */
+export function bandsByZone (rows: readonly StatRow[], thresholds: BandThresholds, bumps: ZoneBumps = {}): ZoneSummary[] {
+  const byZone = new Map<string, StatRow[]>()
+  for (const r of rows) {
+    const z = r.zone ?? ''
+    byZone.set(z, [...(byZone.get(z) ?? []), r])
+  }
+  return [...byZone.entries()]
+    .map(([zone, rs]) => {
+      const m = bucket(rs, thresholds, bumps)
+      return { zone, total: m.total, byBand: m.byBand }
+    })
+    .filter(z => z.total > 0)
+    .sort((a, b) => (a.zone === '' ? 1 : b.zone === '' ? -1 : a.zone.localeCompare(b.zone)))
+}
+
+/** Where clause for a set of zones. */
+export function zonesWhere (zones: readonly string[], zoneField: string): string {
+  return zones.length ? inList(zoneField, [...zones].sort()) : '1=1'
+}

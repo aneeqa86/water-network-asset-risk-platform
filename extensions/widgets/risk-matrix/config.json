@@ -4,5 +4,6 @@
   "colors": { "Low": "#2e7d32", "Moderate": "#f9a825", "High": "#ef6c00", "Critical": "#c62828" },
   "labels": {},
   "applyTelemetry": true,
-  "defaultView": "ALL"
+  "defaultView": "ALL",
+  "display": "matrix"
 }

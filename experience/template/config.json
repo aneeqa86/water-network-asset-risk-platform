@@ -1,0 +1,1387 @@
+{
+  "name": "config",
+  "template": "blankfullscreen",
+  "exbVersion": "1.21.0",
+  "originExbVersion": "1.21.0",
+  "mainSizeMode": "LARGE",
+  "theme": "themes/default/",
+  "mainLocale": "en",
+  "translations": [
+    {
+      "value": "en",
+      "label": "English"
+    },
+    {
+      "value": "ar",
+      "label": "العربية"
+    }
+  ],
+  "pages": {
+    "page_public": {
+      "id": "page_public",
+      "label": "Public",
+      "type": "NORMAL",
+      "mode": "FIT_WINDOW",
+      "icon": "",
+      "layout": {
+        "LARGE": "layout_public",
+        "MEDIUM": "layout_public",
+        "SMALL": "layout_public_sm"
+      },
+      "header": true,
+      "footer": false,
+      "isVisible": true,
+      "isDefault": true,
+      "autoOpenDialogId": ""
+    },
+    "page_inspector": {
+      "id": "page_inspector",
+      "label": "Inspector",
+      "type": "NORMAL",
+      "mode": "FIT_WINDOW",
+      "icon": "",
+      "layout": {
+        "LARGE": "layout_inspector",
+        "MEDIUM": "layout_inspector",
+        "SMALL": "layout_inspector_sm"
+      },
+      "header": true,
+      "footer": false,
+      "isVisible": true,
+      "isDefault": false,
+      "autoOpenDialogId": ""
+    },
+    "page_supervisor": {
+      "id": "page_supervisor",
+      "label": "Supervisor",
+      "type": "NORMAL",
+      "mode": "FIT_WINDOW",
+      "icon": "",
+      "layout": {
+        "LARGE": "layout_supervisor",
+        "MEDIUM": "layout_supervisor",
+        "SMALL": "layout_supervisor_sm"
+      },
+      "header": true,
+      "footer": false,
+      "isVisible": true,
+      "isDefault": false,
+      "autoOpenDialogId": ""
+    }
+  },
+  "pageStructure": [
+    {
+      "page_public": []
+    },
+    {
+      "page_inspector": []
+    },
+    {
+      "page_supervisor": []
+    }
+  ],
+  "header": {
+    "layout": {
+      "LARGE": "layout_header",
+      "MEDIUM": "layout_header",
+      "SMALL": "layout_header_sm"
+    },
+    "height": {
+      "LARGE": "56px",
+      "MEDIUM": "56px",
+      "SMALL": "52px"
+    }
+  },
+  "footer": {
+    "layout": {},
+    "height": {}
+  },
+  "dialogs": {
+    "dialog_about": {
+      "id": "dialog_about",
+      "label": "About",
+      "icon": "",
+      "mode": "FIXED",
+      "index": 0,
+      "isSplash": false,
+      "sizeMode": {
+        "LARGE": {
+          "position": "MIDDLE_CENTER",
+          "width": "560px",
+          "height": "520px",
+          "offsetX": 0,
+          "offsetY": 0,
+          "widthMode": "CUSTOM",
+          "heightMode": "CUSTOM"
+        },
+        "SMALL": {
+          "position": "MIDDLE_CENTER",
+          "width": "92%",
+          "height": "80%",
+          "offsetX": 0,
+          "offsetY": 0,
+          "widthMode": "CUSTOM",
+          "heightMode": "CUSTOM"
+        }
+      },
+      "layout": {
+        "LARGE": "layout_about",
+        "MEDIUM": "layout_about",
+        "SMALL": "layout_about"
+      },
+      "interactionType": null,
+      "interactionStyles": null,
+      "confirmBeforeClose": false,
+      "alwaysShowConfirmation": false,
+      "preventDisplayAgain": false,
+      "closeWhenClickOverlay": true,
+      "blockPage": true,
+      "overlayColor": "rgba(0,0,0,0.45)",
+      "dialogBackground": {
+        "color": "var(--sys-color-surface-paper)",
+        "fillType": "fill",
+        "image": {
+          "url": ""
+        }
+      }
+    }
+  },
+  "layouts": {
+    "layout_header": {
+      "id": "layout_header",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2",
+        "3",
+        "4",
+        "5"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_title",
+          "bbox": {
+            "left": "1%",
+            "top": "0%",
+            "width": "38%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_menu",
+          "bbox": {
+            "left": "40%",
+            "top": "10%",
+            "width": "34%",
+            "height": "80%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "w_about_btn",
+          "bbox": {
+            "left": "75%",
+            "top": "15%",
+            "width": "7%",
+            "height": "70%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "w_lang",
+          "bbox": {
+            "left": "83%",
+            "top": "15%",
+            "width": "8%",
+            "height": "70%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "5": {
+          "type": "WIDGET",
+          "widgetId": "w_login",
+          "bbox": {
+            "left": "92%",
+            "top": "10%",
+            "width": "7%",
+            "height": "80%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_header_sm": {
+      "id": "layout_header_sm",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2",
+        "3"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_menu",
+          "bbox": {
+            "left": "1%",
+            "top": "5%",
+            "width": "62%",
+            "height": "90%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_about_btn",
+          "bbox": {
+            "left": "64%",
+            "top": "15%",
+            "width": "16%",
+            "height": "70%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "w_login",
+          "bbox": {
+            "left": "81%",
+            "top": "10%",
+            "width": "18%",
+            "height": "80%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_about": {
+      "id": "layout_about",
+      "type": "FIXED",
+      "order": [
+        "1"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_about_text",
+          "bbox": {
+            "left": "4%",
+            "top": "3%",
+            "width": "92%",
+            "height": "94%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_public": {
+      "id": "layout_public",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_map_public",
+          "bbox": {
+            "left": "0%",
+            "top": "0%",
+            "width": "68%",
+            "height": "64%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_table_public",
+          "bbox": {
+            "left": "0%",
+            "top": "64%",
+            "width": "68%",
+            "height": "36%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "w_matrix_public",
+          "bbox": {
+            "left": "68%",
+            "top": "0%",
+            "width": "32%",
+            "height": "64%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "w_legend_public",
+          "bbox": {
+            "left": "68%",
+            "top": "64%",
+            "width": "32%",
+            "height": "36%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_public_sm": {
+      "id": "layout_public_sm",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_map_public",
+          "bbox": {
+            "left": "0%",
+            "top": "0%",
+            "width": "100%",
+            "height": "45%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_matrix_public",
+          "bbox": {
+            "left": "0%",
+            "top": "45%",
+            "width": "100%",
+            "height": "55%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_inspector": {
+      "id": "layout_inspector",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_map_inspector",
+          "bbox": {
+            "left": "0%",
+            "top": "0%",
+            "width": "62%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_workorders_inspector",
+          "bbox": {
+            "left": "62%",
+            "top": "0%",
+            "width": "38%",
+            "height": "100%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_inspector_sm": {
+      "id": "layout_inspector_sm",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_map_inspector",
+          "bbox": {
+            "left": "0%",
+            "top": "0%",
+            "width": "100%",
+            "height": "42%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_workorders_inspector",
+          "bbox": {
+            "left": "0%",
+            "top": "42%",
+            "width": "100%",
+            "height": "58%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_supervisor": {
+      "id": "layout_supervisor",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_map_supervisor",
+          "bbox": {
+            "left": "0%",
+            "top": "0%",
+            "width": "40%",
+            "height": "56%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_zones_supervisor",
+          "bbox": {
+            "left": "0%",
+            "top": "56%",
+            "width": "40%",
+            "height": "44%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "3": {
+          "type": "WIDGET",
+          "widgetId": "w_board_supervisor",
+          "bbox": {
+            "left": "40%",
+            "top": "0%",
+            "width": "60%",
+            "height": "62%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "4": {
+          "type": "WIDGET",
+          "widgetId": "w_live_supervisor",
+          "bbox": {
+            "left": "40%",
+            "top": "62%",
+            "width": "60%",
+            "height": "38%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    },
+    "layout_supervisor_sm": {
+      "id": "layout_supervisor_sm",
+      "type": "FIXED",
+      "order": [
+        "1",
+        "2"
+      ],
+      "content": {
+        "1": {
+          "type": "WIDGET",
+          "widgetId": "w_board_supervisor",
+          "bbox": {
+            "left": "0%",
+            "top": "0%",
+            "width": "100%",
+            "height": "55%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        },
+        "2": {
+          "type": "WIDGET",
+          "widgetId": "w_live_supervisor",
+          "bbox": {
+            "left": "0%",
+            "top": "55%",
+            "width": "100%",
+            "height": "45%"
+          },
+          "setting": {
+            "autoProps": {
+              "width": "CUSTOM",
+              "height": "CUSTOM"
+            }
+          }
+        }
+      }
+    }
+  },
+  "widgets": {
+    "w_title": {
+      "id": "w_title",
+      "uri": "widgets/common/text/",
+      "label": "Title",
+      "version": "1.21.0",
+      "config": {
+        "text": "<p><strong>Water Network Asset Risk Platform</strong> <span style=\"opacity:.8\">· Al Malqa, Riyadh · Synthetic data for demonstration</span></p>",
+        "style": {
+          "wrap": false
+        }
+      },
+      "visible": true
+    },
+    "w_menu": {
+      "id": "w_menu",
+      "uri": "widgets/common/menu/",
+      "label": "Pages",
+      "version": "1.21.0",
+      "config": {
+        "type": "nav",
+        "vertical": false
+      },
+      "visible": true
+    },
+    "w_about_btn": {
+      "id": "w_about_btn",
+      "uri": "widgets/common/button/",
+      "label": "About",
+      "version": "1.21.0",
+      "config": {
+        "functionConfig": {
+          "text": "About",
+          "toolTip": "About this app, data sources and the synthetic data notice",
+          "linkParam": {
+            "linkType": "DIALOG",
+            "value": "dialog_about"
+          }
+        },
+        "styleConfig": {
+          "themeStyle": {
+            "quickStyleType": "tertiary"
+          }
+        }
+      },
+      "visible": true
+    },
+    "w_lang": {
+      "id": "w_lang",
+      "uri": "widgets/common/language-switcher/",
+      "label": "Language",
+      "version": "1.21.0",
+      "config": {
+        "type": "dropdown",
+        "useIcon": true
+      },
+      "visible": true
+    },
+    "w_login": {
+      "id": "w_login",
+      "uri": "widgets/common/login/",
+      "label": "Sign in",
+      "version": "1.21.0",
+      "config": {},
+      "visible": true
+    },
+    "w_about_text": {
+      "id": "w_about_text",
+      "uri": "widgets/common/text/",
+      "label": "About text",
+      "version": "1.21.0",
+      "config": {
+        "text": "<h2>About this app</h2><p><strong>Synthetic data for demonstration.</strong> The water network, asset ages, breaks, inspections and work orders are generated by a seeded script along real OpenStreetMap roads in Al Malqa, Riyadh. It is not a real utility network.</p><p><strong>Simulated telemetry.</strong> Pressure values in Network Live are generated in your browser. No sensors or live feeds are connected.</p><p><strong>Demo mode.</strong> Visitors can try the Inspector and Supervisor pages. Changes stay in your browser tab and are not saved. Signed-in members of the inspector or supervisor groups edit the real layers.</p><p><strong>Risk model.</strong> Likelihood x consequence, each 1 to 5, inspired by ISO 55000 style asset management. Weights and expected lives are illustrative.</p><p><strong>Data sources.</strong> Roads, hospitals, schools and the district boundary: © OpenStreetMap contributors, ODbL 1.0. Basemap: Esri.</p><p>Built with ArcGIS Experience Builder Developer Edition and the ArcGIS Maps SDK for JavaScript by Aneeqa Abrar, GIS Architect. Source code and documentation are on GitHub (aneeqa86/water-network-asset-risk-platform).</p>",
+        "style": {
+          "wrap": true
+        }
+      },
+      "visible": true
+    },
+    "w_map_public": {
+      "id": "w_map_public",
+      "uri": "widgets/arcgis/arcgis-map/",
+      "label": "Map (public)",
+      "version": "1.21.0",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canLayers": true,
+          "canScaleBar": true,
+          "canNavigation": false,
+          "canCompass": false
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_1",
+        "showPopupUponSelection": true
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "w_matrix_public": {
+      "id": "w_matrix_public",
+      "uri": "widgets/risk-matrix/",
+      "label": "Risk Matrix",
+      "version": "1.21.0",
+      "config": {
+        "layers": [
+          {
+            "dataSourceId": "dataSource_1-wn-pipes",
+            "label": "Pipes",
+            "assetType": "PIPE",
+            "likelihoodField": "likelihood_score",
+            "consequenceField": "consequence_score",
+            "zoneField": "pressure_zone"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-valves",
+            "label": "Valves",
+            "assetType": "VALVE",
+            "likelihoodField": "likelihood_score",
+            "consequenceField": "consequence_score",
+            "zoneField": "pressure_zone"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-hydrants",
+            "label": "Hydrants",
+            "assetType": "HYDRANT",
+            "likelihoodField": "likelihood_score",
+            "consequenceField": "consequence_score",
+            "zoneField": "pressure_zone"
+          }
+        ],
+        "thresholds": {
+          "Moderate": 5,
+          "High": 10,
+          "Critical": 16
+        },
+        "colors": {
+          "Low": "#2e7d32",
+          "Moderate": "#f9a825",
+          "High": "#ef6c00",
+          "Critical": "#c62828"
+        },
+        "labels": {},
+        "applyTelemetry": true,
+        "defaultView": "ALL",
+        "display": "matrix"
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-wn-pipes",
+          "mainDataSourceId": "dataSource_1-wn-pipes",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "likelihood_score",
+            "consequence_score",
+            "pressure_zone"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-valves",
+          "mainDataSourceId": "dataSource_1-wn-valves",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "likelihood_score",
+            "consequence_score",
+            "pressure_zone"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-hydrants",
+          "mainDataSourceId": "dataSource_1-wn-hydrants",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "likelihood_score",
+            "consequence_score",
+            "pressure_zone"
+          ]
+        }
+      ]
+    },
+    "w_legend_public": {
+      "id": "w_legend_public",
+      "uri": "widgets/arcgis/legend/",
+      "label": "Legend",
+      "version": "1.21.0",
+      "config": {},
+      "visible": true,
+      "useMapWidgetIds": [
+        "w_map_public"
+      ]
+    },
+    "w_table_public": {
+      "id": "w_table_public",
+      "uri": "widgets/common/table/",
+      "label": "Asset table",
+      "version": "1.21.0",
+      "config": {
+        "layersConfig": [],
+        "mapViewsConfig": {},
+        "tableMode": "MAP",
+        "respectMapRange": false,
+        "arrangeType": "TABS",
+        "pagingStyle": "SCROLL",
+        "pageSize": 50,
+        "enableRelatedRecords": true,
+        "enableAttachments": false,
+        "columnSetting": {
+          "responsiveType": "FIXED",
+          "columnWidth": 200,
+          "wrapText": false,
+          "textAlign": "start"
+        },
+        "headerFontSetting": {
+          "backgroundColor": "",
+          "fontSize": 14,
+          "bold": false,
+          "color": ""
+        },
+        "enableSelect": true,
+        "selectMode": "SINGLE",
+        "enableRefresh": true,
+        "enableDelete": false,
+        "enableShowHideColumn": true,
+        "showCount": true,
+        "editMode": "SINGLE",
+        "enableMapExtentFilter": true,
+        "defaultExtentFilterEnabled": false
+      },
+      "visible": true,
+      "useMapWidgetIds": [
+        "w_map_public"
+      ]
+    },
+    "w_map_inspector": {
+      "id": "w_map_inspector",
+      "uri": "widgets/arcgis/arcgis-map/",
+      "label": "Map (inspector)",
+      "version": "1.21.0",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canLayers": true,
+          "canScaleBar": true,
+          "canNavigation": false,
+          "canCompass": false
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_1",
+        "showPopupUponSelection": true
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "w_workorders_inspector": {
+      "id": "w_workorders_inspector",
+      "uri": "widgets/work-orders/",
+      "label": "Inspections and work orders",
+      "version": "1.21.0",
+      "config": {
+        "mode": "asset",
+        "assetLayers": [
+          {
+            "dataSourceId": "dataSource_1-wn-pipes",
+            "assetType": "PIPE",
+            "assetIdField": "asset_id",
+            "globalIdField": "GlobalID"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-valves",
+            "assetType": "VALVE",
+            "assetIdField": "asset_id",
+            "globalIdField": "GlobalID"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-hydrants",
+            "assetType": "HYDRANT",
+            "assetIdField": "asset_id",
+            "globalIdField": "GlobalID"
+          }
+        ],
+        "inspectionsDataSourceId": "dataSource_1-wn-inspections",
+        "workOrdersDataSourceId": "dataSource_1-wn-workorders",
+        "editItemId": "{{EDIT_SERVICE_ITEM_ID}}",
+        "inspectionsLayerId": 6,
+        "workOrdersLayerId": 7,
+        "editorGroupIds": [
+          "{{INSPECTORS_GROUP_ID}}",
+          "{{SUPERVISORS_GROUP_ID}}"
+        ],
+        "surveyFormItemId": "{{SURVEY123_FORM_ITEM_ID}}",
+        "surveyAssetIdQuestion": "asset_id",
+        "surveyAssetTypeQuestion": "asset_type",
+        "surveyOpen": "web",
+        "allowedTypes": [
+          "INSPECT",
+          "REPAIR",
+          "REPLACE",
+          "FLUSH",
+          "EXERCISE"
+        ],
+        "allowedPriorities": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "crews": [
+          "Crew North 1",
+          "Crew North 2",
+          "Crew South 1",
+          "Crew South 2",
+          "Valve Team",
+          "Hydrant Team"
+        ],
+        "fieldMaps": {
+          "inspections": {
+            "inspectionId": "inspection_id",
+            "assetGuid": "asset_guid",
+            "assetId": "asset_id",
+            "assetType": "asset_type",
+            "inspector": "inspector",
+            "inspectedOn": "inspected_on",
+            "conditionScore": "condition_score",
+            "defects": "defects",
+            "notes": "notes",
+            "source": "source"
+          },
+          "workOrders": {
+            "workorderId": "workorder_id",
+            "assetGuid": "asset_guid",
+            "assetId": "asset_id",
+            "assetType": "asset_type",
+            "type": "type",
+            "priority": "priority",
+            "status": "status",
+            "createdOn": "created_on",
+            "dueOn": "due_on",
+            "assignedTo": "assigned_to",
+            "inspectionId": "inspection_id",
+            "description": "description"
+          }
+        },
+        "forceDemo": false
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-wn-pipes",
+          "mainDataSourceId": "dataSource_1-wn-pipes",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "asset_id",
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-valves",
+          "mainDataSourceId": "dataSource_1-wn-valves",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "asset_id",
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-hydrants",
+          "mainDataSourceId": "dataSource_1-wn-hydrants",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "asset_id",
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-inspections",
+          "mainDataSourceId": "dataSource_1-wn-inspections",
+          "rootDataSourceId": "dataSource_1"
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-workorders",
+          "mainDataSourceId": "dataSource_1-wn-workorders",
+          "rootDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "w_map_supervisor": {
+      "id": "w_map_supervisor",
+      "uri": "widgets/arcgis/arcgis-map/",
+      "label": "Map (supervisor)",
+      "version": "1.21.0",
+      "config": {
+        "toolConfig": {
+          "canZoom": true,
+          "canHome": true,
+          "canSearch": true,
+          "canLayers": true,
+          "canScaleBar": true,
+          "canNavigation": false,
+          "canCompass": false
+        },
+        "isUseCustomMapState": false,
+        "initialMapDataSourceID": "dataSource_1",
+        "showPopupUponSelection": true
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1",
+          "mainDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "w_zones_supervisor": {
+      "id": "w_zones_supervisor",
+      "uri": "widgets/risk-matrix/",
+      "label": "Risk by pressure zone",
+      "version": "1.21.0",
+      "config": {
+        "layers": [
+          {
+            "dataSourceId": "dataSource_1-wn-pipes",
+            "label": "Pipes",
+            "assetType": "PIPE",
+            "likelihoodField": "likelihood_score",
+            "consequenceField": "consequence_score",
+            "zoneField": "pressure_zone"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-valves",
+            "label": "Valves",
+            "assetType": "VALVE",
+            "likelihoodField": "likelihood_score",
+            "consequenceField": "consequence_score",
+            "zoneField": "pressure_zone"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-hydrants",
+            "label": "Hydrants",
+            "assetType": "HYDRANT",
+            "likelihoodField": "likelihood_score",
+            "consequenceField": "consequence_score",
+            "zoneField": "pressure_zone"
+          }
+        ],
+        "thresholds": {
+          "Moderate": 5,
+          "High": 10,
+          "Critical": 16
+        },
+        "colors": {
+          "Low": "#2e7d32",
+          "Moderate": "#f9a825",
+          "High": "#ef6c00",
+          "Critical": "#c62828"
+        },
+        "labels": {},
+        "applyTelemetry": true,
+        "defaultView": "PIPE",
+        "display": "zones"
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-wn-pipes",
+          "mainDataSourceId": "dataSource_1-wn-pipes",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "likelihood_score",
+            "consequence_score",
+            "pressure_zone"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-valves",
+          "mainDataSourceId": "dataSource_1-wn-valves",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "likelihood_score",
+            "consequence_score",
+            "pressure_zone"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-hydrants",
+          "mainDataSourceId": "dataSource_1-wn-hydrants",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "likelihood_score",
+            "consequence_score",
+            "pressure_zone"
+          ]
+        }
+      ]
+    },
+    "w_board_supervisor": {
+      "id": "w_board_supervisor",
+      "uri": "widgets/work-orders/",
+      "label": "Work order board",
+      "version": "1.21.0",
+      "config": {
+        "mode": "board",
+        "assetLayers": [
+          {
+            "dataSourceId": "dataSource_1-wn-pipes",
+            "assetType": "PIPE",
+            "assetIdField": "asset_id",
+            "globalIdField": "GlobalID"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-valves",
+            "assetType": "VALVE",
+            "assetIdField": "asset_id",
+            "globalIdField": "GlobalID"
+          },
+          {
+            "dataSourceId": "dataSource_1-wn-hydrants",
+            "assetType": "HYDRANT",
+            "assetIdField": "asset_id",
+            "globalIdField": "GlobalID"
+          }
+        ],
+        "inspectionsDataSourceId": "dataSource_1-wn-inspections",
+        "workOrdersDataSourceId": "dataSource_1-wn-workorders",
+        "editItemId": "{{EDIT_SERVICE_ITEM_ID}}",
+        "inspectionsLayerId": 6,
+        "workOrdersLayerId": 7,
+        "editorGroupIds": [
+          "{{INSPECTORS_GROUP_ID}}",
+          "{{SUPERVISORS_GROUP_ID}}"
+        ],
+        "surveyFormItemId": "{{SURVEY123_FORM_ITEM_ID}}",
+        "surveyAssetIdQuestion": "asset_id",
+        "surveyAssetTypeQuestion": "asset_type",
+        "surveyOpen": "web",
+        "allowedTypes": [
+          "INSPECT",
+          "REPAIR",
+          "REPLACE",
+          "FLUSH",
+          "EXERCISE"
+        ],
+        "allowedPriorities": [
+          "P1",
+          "P2",
+          "P3",
+          "P4"
+        ],
+        "crews": [
+          "Crew North 1",
+          "Crew North 2",
+          "Crew South 1",
+          "Crew South 2",
+          "Valve Team",
+          "Hydrant Team"
+        ],
+        "fieldMaps": {
+          "inspections": {
+            "inspectionId": "inspection_id",
+            "assetGuid": "asset_guid",
+            "assetId": "asset_id",
+            "assetType": "asset_type",
+            "inspector": "inspector",
+            "inspectedOn": "inspected_on",
+            "conditionScore": "condition_score",
+            "defects": "defects",
+            "notes": "notes",
+            "source": "source"
+          },
+          "workOrders": {
+            "workorderId": "workorder_id",
+            "assetGuid": "asset_guid",
+            "assetId": "asset_id",
+            "assetType": "asset_type",
+            "type": "type",
+            "priority": "priority",
+            "status": "status",
+            "createdOn": "created_on",
+            "dueOn": "due_on",
+            "assignedTo": "assigned_to",
+            "inspectionId": "inspection_id",
+            "description": "description"
+          }
+        },
+        "forceDemo": false
+      },
+      "visible": true,
+      "useDataSources": [
+        {
+          "dataSourceId": "dataSource_1-wn-pipes",
+          "mainDataSourceId": "dataSource_1-wn-pipes",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "asset_id",
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-valves",
+          "mainDataSourceId": "dataSource_1-wn-valves",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "asset_id",
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-hydrants",
+          "mainDataSourceId": "dataSource_1-wn-hydrants",
+          "rootDataSourceId": "dataSource_1",
+          "fields": [
+            "asset_id",
+            "GlobalID"
+          ]
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-inspections",
+          "mainDataSourceId": "dataSource_1-wn-inspections",
+          "rootDataSourceId": "dataSource_1"
+        },
+        {
+          "dataSourceId": "dataSource_1-wn-workorders",
+          "mainDataSourceId": "dataSource_1-wn-workorders",
+          "rootDataSourceId": "dataSource_1"
+        }
+      ]
+    },
+    "w_live_supervisor": {
+      "id": "w_live_supervisor",
+      "uri": "widgets/network-live/",
+      "label": "Network Live (simulated)",
+      "version": "1.21.0",
+      "config": {
+        "telemetry": {
+          "seed": 20261129,
+          "intervalSeconds": 5,
+          "simMinutesPerTick": 10,
+          "lowAlertBar": 2.0,
+          "highAlertBar": 6.5,
+          "sustainTicks": 3,
+          "windowTicks": 60,
+          "eventBlockTicks": 72,
+          "eventProbability": 0.6,
+          "indexScaleBar": 3
+        },
+        "zones": [
+          {
+            "code": "PZ-NW",
+            "name": "Malqa North-West",
+            "nominalBar": 4.2,
+            "diurnalAmplitudeBar": 0.6,
+            "noiseBar": 0.15
+          },
+          {
+            "code": "PZ-NE",
+            "name": "Malqa North-East",
+            "nominalBar": 4.0,
+            "diurnalAmplitudeBar": 0.5,
+            "noiseBar": 0.15
+          },
+          {
+            "code": "PZ-SW",
+            "name": "Malqa South-West",
+            "nominalBar": 4.5,
+            "diurnalAmplitudeBar": 0.7,
+            "noiseBar": 0.2
+          },
+          {
+            "code": "PZ-SE",
+            "name": "Malqa South-East",
+            "nominalBar": 3.8,
+            "diurnalAmplitudeBar": 0.5,
+            "noiseBar": 0.15
+          }
+        ],
+        "alertLikelihoodBump": 1,
+        "rewriteRenderers": true
+      },
+      "visible": true,
+      "useMapWidgetIds": [
+        "w_map_supervisor"
+      ]
+    }
+  },
+  "sections": {},
+  "views": {},
+  "screenGroups": {},
+  "screens": {},
+  "controllerPanels": {},
+  "messageConfigs": {},
+  "widgetsManifest": {},
+  "dataSources": {
+    "dataSource_1": {
+      "id": "dataSource_1",
+      "type": "WEB_MAP",
+      "sourceLabel": "Water Network Risk (public)",
+      "itemId": "{{PUBLIC_WEBMAP_ITEM_ID}}",
+      "portalUrl": "{{PORTAL_URL}}"
+    }
+  },
+  "attributes": {
+    "title": "Water Network Asset Risk Platform",
+    "description": "Asset risk, inspections and work orders for a synthetic water network in Al Malqa, Riyadh. Synthetic data for demonstration.",
+    "portalUrl": "{{PORTAL_URL}}",
+    "clientId": "{{CLIENT_ID}}",
+    "tags": [
+      "water",
+      "asset management",
+      "risk",
+      "synthetic"
+    ]
+  },
+  "forBuilderAttributes": {
+    "lockLayout": false,
+    "viewPortSize": {
+      "MEDIUM": {
+        "width": 768,
+        "height": 1024
+      },
+      "SMALL": {
+        "width": 375,
+        "height": 812
+      }
+    }
+  }
+}

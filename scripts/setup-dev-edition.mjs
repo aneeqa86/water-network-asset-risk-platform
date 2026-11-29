@@ -53,7 +53,7 @@ async function download (target) {
 function extract (zip, dest) {
   log(`extracting into "${dest}"`)
   if (process.platform === 'win32') {
-    execFileSync('tar', ['-xf', zip, '-C', dest], { stdio: 'inherit' })
+    execFileSync(path.join(process.env.SystemRoot || 'C:/Windows', 'System32', 'tar.exe'), ['-xf', zip, '-C', dest], { stdio: 'inherit' })
   } else {
     execFileSync('unzip', ['-q', '-o', zip, '-d', dest], { stdio: 'inherit' })
   }

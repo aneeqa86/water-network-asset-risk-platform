@@ -5,6 +5,10 @@ System.register([], function (_export) {
       _export({
         _widgetLabel: 'مصفوفة المخاطر',
         rmTitle: 'مصفوفة المخاطر',
+        rmTitleZones: 'المخاطر حسب منطقة الضغط',
+        rmZone: 'المنطقة',
+        rmZoneTotal: 'الإجمالي',
+        rmZoneFilter: 'التصفية حسب المنطقة {zone}',
         rmLikelihood: 'الاحتمالية',
         rmConsequence: 'العواقب',
         rmAll: 'الكل',

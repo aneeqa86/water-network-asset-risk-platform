@@ -72,6 +72,7 @@ def test_webmap_has_arcade_renderers_popups_and_tables():
     assert types[:2] == ["expression", "expression"] and types.count("relationship") == 3
     assert [t["title"] for t in wm["tables"]] == ["BreakHistory", "Inspections", "WorkOrders"]
     assert json.dumps(wm).count("services.arcgisonline.com") == 1
+    assert wm["applicationProperties"]["viewing"]["search"]["disablePlaceFinder"] is True  # no geocoding credits
 
 
 def test_env_and_id_helpers():

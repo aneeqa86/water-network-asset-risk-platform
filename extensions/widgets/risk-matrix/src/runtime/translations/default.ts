@@ -1,6 +1,10 @@
 export default {
   _widgetLabel: 'Risk Matrix',
   rmTitle: 'Risk matrix',
+  rmTitleZones: 'Risk by pressure zone',
+  rmZone: 'Zone',
+  rmZoneTotal: 'Total',
+  rmZoneFilter: 'Filter to zone {zone}',
   rmLikelihood: 'Likelihood',
   rmConsequence: 'Consequence',
   rmAll: 'All',

@@ -151,6 +151,12 @@ export default function Setting (props: AllWidgetSettingProps<IMConfig>): React.
       </SettingSection>
 
       <SettingSection title={translate('rmsOptions')}>
+        <SettingRow flow='wrap' label={translate('rmsDisplay')}>
+          <Select size='sm' value={config.display ?? 'matrix'} aria-label={translate('rmsDisplay')} onChange={e => { setConfig('display', e.target.value) }}>
+            <Option value='matrix'>{translate('rmsDisplayMatrix')}</Option>
+            <Option value='zones'>{translate('rmsDisplayZones')}</Option>
+          </Select>
+        </SettingRow>
         <SettingRow label={translate('rmsApplyTelemetry')}>
           <Switch checked={!!config.applyTelemetry} aria-label={translate('rmsApplyTelemetry')} onChange={(_e, checked) => { setConfig('applyTelemetry', checked) }} />
         </SettingRow>

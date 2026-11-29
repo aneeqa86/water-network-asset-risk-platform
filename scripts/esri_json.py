@@ -259,7 +259,7 @@ def build_webmap(schema: dict, service_url: str, item_id: str, arcade_dir: Path,
         "authoringApp": "water-network-asset-risk-platform",
         "authoringAppVersion": "1.0.0",
         "version": "2.31",
-        "applicationProperties": {"viewing": {"search": {"enabled": True, "disablePlaceFinder": False, "layers": [
+        "applicationProperties": {"viewing": {"search": {"enabled": True, "disablePlaceFinder": True, "layers": [
             {"id": "wn-pipes", "field": {"name": "asset_id", "exactMatch": False}},
             {"id": "wn-valves", "field": {"name": "asset_id", "exactMatch": False}},
             {"id": "wn-hydrants", "field": {"name": "asset_id", "exactMatch": False}},

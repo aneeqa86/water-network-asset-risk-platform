@@ -87,3 +87,25 @@ describe('sql helpers', () => {
     expect(() => assertField('1abc')).toThrow()
   })
 })
+
+describe('bandsByZone and zonesWhere', () => {
+  const rows = [
+    { likelihood: 3, consequence: 4, zone: 'PZ-SW', count: 4 },
+    { likelihood: 1, consequence: 1, zone: 'PZ-SW', count: 6 },
+    { likelihood: 2, consequence: 2, zone: 'PZ-NE', count: 5 },
+    { likelihood: 2, consequence: 2, zone: null, count: 1 }
+  ]
+  it('summarises bands per zone, unknown zone last', async () => {
+    const { bandsByZone } = await import('../extensions/widgets/shared-code/lib/water/matrix')
+    const s = bandsByZone(rows, T)
+    expect(s.map(z => z.zone)).toEqual(['PZ-NE', 'PZ-SW', ''])
+    expect(s[1]).toEqual({ zone: 'PZ-SW', total: 10, byBand: { Low: 6, Moderate: 0, High: 4, Critical: 0 } })
+    const bumped = bandsByZone(rows, T, { 'PZ-SW': 1 })
+    expect(bumped[1].byBand.Critical).toBe(4)
+  })
+  it('builds a zone filter', async () => {
+    const { zonesWhere } = await import('../extensions/widgets/shared-code/lib/water/matrix')
+    expect(zonesWhere([], 'pressure_zone')).toBe('1=1')
+    expect(zonesWhere(['PZ-SW', 'PZ-NE'], 'pressure_zone')).toBe("pressure_zone IN ('PZ-NE', 'PZ-SW')")
+  })
+})
