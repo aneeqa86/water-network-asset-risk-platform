@@ -15,7 +15,7 @@ function fail (msg) {
   process.exit(1)
 }
 
-if (!fs.existsSync(exbClient)) fail(`Developer Edition not found at "${exbClient}". Run: pnpm setup`)
+if (!fs.existsSync(exbClient)) fail(`Developer Edition not found at "${exbClient}". Run: pnpm exb:setup`)
 if (!fs.existsSync(repoWidgets)) fail(`No widgets at "${repoWidgets}".`)
 
 const skip = new Set(['node_modules', 'dist', '.DS_Store'])

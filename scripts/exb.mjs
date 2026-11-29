@@ -16,7 +16,7 @@ if (!tasks.includes(task)) {
   process.exit(2)
 }
 if (!fs.existsSync(path.join(exbClient, 'node_modules'))) {
-  console.error('exb: Developer Edition client is not installed. Run: pnpm setup')
+  console.error('exb: Developer Edition client is not installed. Run: pnpm exb:setup')
   process.exit(1)
 }
 

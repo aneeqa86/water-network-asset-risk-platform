@@ -11,7 +11,7 @@
     "node": ">=22"
   },
   "scripts": {
-    "setup": "node scripts/setup-dev-edition.mjs",
+    "exb:setup": "node scripts/setup-dev-edition.mjs",
     "sync": "node scripts/sync-extensions.mjs",
     "codegen": "node scripts/codegen.mjs",
     "check:ids": "node scripts/check-hardcoded-ids.mjs",

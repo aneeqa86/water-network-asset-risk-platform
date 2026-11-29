@@ -85,7 +85,7 @@ def validate_values(values: dict[str, str], allow_missing: bool) -> list[str]:
 
 def install_local(config_text: str, app_id: str) -> Path | None:
     if not APPS_DIR.parent.parent.exists():
-        print(f"Developer Edition not installed ({APPS_DIR.parent.parent}); skipped local install. Run: pnpm setup")
+        print(f"Developer Edition not installed ({APPS_DIR.parent.parent}); skipped local install. Run: pnpm exb:setup")
         return None
     target = APPS_DIR / app_id
     target.mkdir(parents=True, exist_ok=True)
