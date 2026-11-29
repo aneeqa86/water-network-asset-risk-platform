@@ -23,7 +23,7 @@ Last updated 2026-11-29.
 1. **Create and deploy the Vercel project** from `deploy/site` (already built with this org's IDs; settings in [docs/DEPLOY.md](docs/DEPLOY.md), step 4).
 2. **Add the Vercel domain** as a redirect URI:
    ```powershell
-   & 'C:\Program Files\ArcGIS\Proin\Python\envsrcgispro-py3\python.exe' scriptsuild_experience.py --app-url https://<your-domain>
+   & 'C:\Program Files\ArcGIS\Pro\bin\Python\envs\arcgispro-py3\python.exe' scripts\build_experience.py --app-url https://<your-domain>
    ```
    (or add `<URL>` and `<URL>/` in the Application item > Settings > Registered app). The client ID does not change, so no repackage is needed.
 3. **Smoke test the deployed site:** `scripts\smoke_test_org.py --app-url https://<your-domain>`.
