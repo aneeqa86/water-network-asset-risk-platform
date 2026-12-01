@@ -1,5 +1,5 @@
 import { describe, expect, it, vi } from 'vitest'
-import { DemoDataService, LiveDataService, selectServiceMode, type ReadOnlyTable, type WritableTable } from '../extensions/widgets/shared-code/lib/water/data-access'
+import { DemoDataService, LiveDataService, selectServiceMode, waitForValue, type ReadOnlyTable, type WritableTable } from '../extensions/widgets/shared-code/lib/water/data-access'
 import type { Inspection, WorkOrder } from '../extensions/widgets/shared-code/lib/water/workorders'
 
 const NOW = Date.UTC(2026, 10, 29)
@@ -78,5 +78,22 @@ describe('LiveDataService', () => {
     const svc = new LiveDataService(wos, wos)
     await svc.listWorkOrders({ assetId: "A'1", statuses: ['OPEN', 'ASSIGNED'] })
     expect((wos.query as ReturnType<typeof vi.fn>).mock.calls[0][0].where).toBe("(asset_id = 'A''1') AND (status IN ('OPEN', 'ASSIGNED'))")
+  })
+})
+
+describe('waitForValue', () => {
+  it('waits until the value exists (data source created after the first query)', async () => {
+    let calls = 0
+    const sleep = vi.fn(async () => {})
+    const v = await waitForValue(() => (++calls >= 4 ? 'ds' : undefined), { sleep })
+    expect(v).toBe('ds')
+    expect(sleep).toHaveBeenCalledTimes(3)
+  })
+  it('returns at once when the value is there, and null after the last try', async () => {
+    const sleep = vi.fn(async () => {})
+    expect(await waitForValue(() => 0, { sleep })).toBe(0)
+    expect(sleep).not.toHaveBeenCalled()
+    expect(await waitForValue(() => null, { tries: 2, sleep })).toBeNull()
+    expect(sleep).toHaveBeenCalledTimes(2)
   })
 })

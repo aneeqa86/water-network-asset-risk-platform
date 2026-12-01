@@ -1,6 +1,6 @@
 import { React, SessionManager, DataSourceManager, type QueriableDataSource, type QueryParams } from 'jimu-core'
 import {
-  DemoDataService, LiveDataService, createRestTable, probeEditAccess, selectServiceMode,
+  DemoDataService, LiveDataService, createRestTable, probeEditAccess, selectServiceMode, waitForValue,
   type ReadOnlyTable, type SelectionReason, type WaterDataService
 } from 'widgets/shared-code/water'
 import type { IMConfig } from '../config'
@@ -16,8 +16,12 @@ function dsTable (dataSourceId: string): ReadOnlyTable | null {
   if (!dataSourceId) return null
   return {
     async query (q) {
-      const ds = DataSourceManager.getInstance().getDataSource(dataSourceId) as QueriableDataSource
-      if (!ds?.query) return []
+      // The table's data source is created by this widget's DataSourceComponent, possibly after the first query.
+      const ds = await waitForValue(() => {
+        const d = DataSourceManager.getInstance().getDataSource(dataSourceId) as QueriableDataSource
+        return d?.query ? d : null
+      })
+      if (!ds) return []
       const res = await ds.query({ where: q.where, outFields: q.outFields ?? ['*'], orderByFields: q.orderBy, pageSize: q.max ?? 500, page: 1, returnGeometry: false } as QueryParams)
       return (res.records ?? []).map(r => r.getData())
     }

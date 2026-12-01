@@ -180,3 +180,21 @@ export function selectServiceMode (a: EditAccess): { mode: ServiceMode, reason: 
   if (!(caps.includes('editing') || caps.includes('create'))) return { mode: 'demo', reason: 'layer-not-editable' }
   return { mode: 'live', reason: 'editor' }
 }
+
+/**
+ * Polls `get` until it returns a value (or gives up and returns null). Experience Builder creates data
+ * sources asynchronously: a widget that queries a table on first render can run before the table's data
+ * source exists, and would otherwise read nothing (the Supervisor board showed 0 work orders on a fresh load).
+ */
+export async function waitForValue<T> (
+  get: () => T | null | undefined,
+  { tries = 150, intervalMs = 200, sleep = (ms: number) => new Promise<void>(resolve => setTimeout(resolve, ms)) }:
+  { tries?: number, intervalMs?: number, sleep?: (ms: number) => Promise<void> } = {}
+): Promise<T | null> {
+  for (let i = 0; ; i++) {
+    const v = get()
+    if (v != null) return v
+    if (i >= tries) return null
+    await sleep(intervalMs)
+  }
+}
