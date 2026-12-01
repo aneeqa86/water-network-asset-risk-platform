@@ -105,11 +105,19 @@ def widgets() -> dict:
         "w_title": w("w_title", "widgets/common/text/", "Title", {
             "text": "<p><strong>Water Network Asset Risk Platform</strong> <span style=\"opacity:.8\">· Al Malqa, Riyadh · Synthetic data for demonstration</span></p>",
             "style": {"wrap": False}}),
-        "w_menu": w("w_menu", "widgets/common/menu/", "Pages", {"type": "nav", "vertical": False}),
+        # Explicit link colours: the default theme draws menu links black (active: brand blue) on the blue header,
+        # about 2:1 contrast. White text with a translucent highlight passes WCAG AA.
+        "w_menu": w("w_menu", "widgets/common/menu/", "Pages", {
+            "type": "nav", "vertical": False, "menuStyle": "default", "advanced": True,
+            "variant": {"item": {
+                "default": {"color": "#FFFFFF", "bg": "transparent"},
+                "hover": {"color": "#FFFFFF", "bg": "rgba(255,255,255,0.14)"},
+                "active": {"color": "#FFFFFF", "bg": "rgba(255,255,255,0.22)", "bold": True},
+            }}}),
         "w_about_btn": w("w_about_btn", "widgets/common/button/", "About", {
             "functionConfig": {"text": "About", "toolTip": "About this app, data sources and the synthetic data notice",
                                "linkParam": {"linkType": "DIALOG", "value": "dialog_about"}},
-            "styleConfig": {"themeStyle": {"quickStyleType": "tertiary"}}}),
+            "styleConfig": {"themeStyle": {"quickStyleType": "default"}}}),  # tertiary is black text on the blue header
         "w_lang": w("w_lang", "widgets/common/language-switcher/", "Language", {"type": "dropdown", "useIcon": True}),
         "w_login": w("w_login", "widgets/common/login/", "Sign in", {}),
         "w_about_text": w("w_about_text", "widgets/common/text/", "About text", {"text": ABOUT_HTML, "style": {"wrap": True}}),
@@ -166,10 +174,10 @@ def layouts() -> dict:
     # header: title | pages | about | language | sign in
     L["layout_header"] = fixed("layout_header", [
         item("w_title", "1%", "0%", "38%", "100%"),
-        item("w_menu", "40%", "10%", "34%", "80%"),
-        item("w_about_btn", "75%", "15%", "7%", "70%"),
-        item("w_lang", "83%", "15%", "8%", "70%"),
-        item("w_login", "92%", "10%", "7%", "80%"),
+        item("w_menu", "40%", "10%", "30%", "80%"),
+        item("w_about_btn", "71%", "15%", "7%", "70%"),
+        item("w_lang", "79%", "15%", "9%", "70%"),
+        item("w_login", "89%", "10%", "10%", "80%"),  # 7% truncated "Sign in" to "S." at 1440 px
     ])
     L["layout_header_sm"] = fixed("layout_header_sm", [
         item("w_menu", "1%", "5%", "62%", "90%"),

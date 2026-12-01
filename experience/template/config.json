@@ -180,7 +180,7 @@
           "bbox": {
             "left": "40%",
             "top": "10%",
-            "width": "34%",
+            "width": "30%",
             "height": "80%"
           },
           "setting": {
@@ -194,7 +194,7 @@
           "type": "WIDGET",
           "widgetId": "w_about_btn",
           "bbox": {
-            "left": "75%",
+            "left": "71%",
             "top": "15%",
             "width": "7%",
             "height": "70%"
@@ -210,9 +210,9 @@
           "type": "WIDGET",
           "widgetId": "w_lang",
           "bbox": {
-            "left": "83%",
+            "left": "79%",
             "top": "15%",
-            "width": "8%",
+            "width": "9%",
             "height": "70%"
           },
           "setting": {
@@ -226,9 +226,9 @@
           "type": "WIDGET",
           "widgetId": "w_login",
           "bbox": {
-            "left": "92%",
+            "left": "89%",
             "top": "10%",
-            "width": "7%",
+            "width": "10%",
             "height": "80%"
           },
           "setting": {
@@ -700,7 +700,26 @@
       "version": "1.21.0",
       "config": {
         "type": "nav",
-        "vertical": false
+        "vertical": false,
+        "menuStyle": "default",
+        "advanced": true,
+        "variant": {
+          "item": {
+            "default": {
+              "color": "#FFFFFF",
+              "bg": "transparent"
+            },
+            "hover": {
+              "color": "#FFFFFF",
+              "bg": "rgba(255,255,255,0.14)"
+            },
+            "active": {
+              "color": "#FFFFFF",
+              "bg": "rgba(255,255,255,0.22)",
+              "bold": true
+            }
+          }
+        }
       },
       "visible": true
     },
@@ -720,7 +739,7 @@
         },
         "styleConfig": {
           "themeStyle": {
-            "quickStyleType": "tertiary"
+            "quickStyleType": "default"
           }
         }
       },
