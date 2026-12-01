@@ -1,9 +1,10 @@
 // Repository guards: no hard-coded org values, generated code is fresh.
 import fs from 'node:fs'
+import os from 'node:os'
 import path from 'node:path'
 import { describe, expect, it } from 'vitest'
 // @ts-expect-error plain JS module
-import { isAllowed, scanRepo, scanText } from '../scripts/lib/hardcoded-ids.mjs'
+import { isAllowed, listFiles, scanRepo, scanText } from '../scripts/lib/hardcoded-ids.mjs'
 // @ts-expect-error plain JS module
 import { allOutputs } from '../scripts/lib/codegen-lib.mjs'
 
@@ -29,6 +30,18 @@ describe('hard-coded ID check', () => {
     expect(isAllowed('experience/template/config.json')).toBe(true)
     expect(isAllowed('extensions/widgets/risk-matrix/src/runtime/widget.tsx')).toBe(false)
     expect(isAllowed('scripts/publish_content.py')).toBe(false)
+  })
+  it('skips the in-project pnpm store and other dependency folders', () => {
+    const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'ids-'))
+    for (const dir of ['.pnpm-store/v11/files', 'node_modules/x', 'src']) fs.mkdirSync(path.join(tmp, dir), { recursive: true })
+    fs.writeFileSync(path.join(tmp, '.pnpm-store/v11/files/a.js'), `'${ID}'`)
+    fs.writeFileSync(path.join(tmp, 'node_modules/x/b.js'), `'${ID}'`)
+    fs.writeFileSync(path.join(tmp, 'src/c.js'), 'ok')
+    try {
+      expect(listFiles(tmp)).toEqual(['src/c.js'])
+    } finally {
+      fs.rmSync(tmp, { recursive: true, force: true })
+    }
   })
   it('the repository is clean', () => {
     expect(scanRepo(root)).toEqual([])

@@ -19,7 +19,7 @@ export const ALLOW = [
 ]
 
 const SKIP_DIRS = new Set([
-  '.git', 'node_modules', 'experience-builder', 'dist', 'deploy', 'coverage',
+  '.git', 'node_modules', '.pnpm-store', 'experience-builder', 'dist', 'deploy', 'coverage', '.vercel',
   '__pycache__', '.venv', 'venv', '.pytest_cache', '.ruff_cache'
 ])
 const SKIP_PATHS = [/^data\/raw\//, /^data\/cache\//, /^data\/out\//, /^experience\/out\//]
